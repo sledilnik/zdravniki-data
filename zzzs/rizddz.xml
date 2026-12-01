@@ -2,10 +2,10 @@
 <bpi xmlns="http://zzzs.si/b2b/bpi" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemalocation="http://zzzs.si/b2b/bpi bpi.xsd">
  <posiljka>
   <verzijaposiljke>
-   5075
+   5076
   </verzijaposiljke>
   <datumposiljke>
-   2026-11-30
+   2026-12-01
   </datumposiljke>
   <verzijasheme>
    1.0
@@ -156009,6 +156009,9 @@
   <veljaod>
    2024-02-24
   </veljaod>
+  <veljado>
+   2026-05-09
+  </veljado>
   <vzd>
    <sifravzd>
     706
@@ -156019,6 +156022,9 @@
    <veljaod>
     2024-02-24
    </veljaod>
+   <veljado>
+    2026-05-09
+   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -156077,6 +156083,9 @@
   <veljaod>
    2024-03-16
   </veljaod>
+  <veljado>
+   2026-05-09
+  </veljado>
   <vzd>
    <sifravzd>
     302
@@ -156087,6 +156096,9 @@
    <veljaod>
     2024-03-16
    </veljaod>
+   <veljado>
+    2026-05-09
+   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -239951,77 +239963,6 @@
  </ivzizvajalec>
  <ivzizvajalec>
   <sifraivzizvajalca>
-   3363
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   3110714
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    3363
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    MARTINA KLANJŠČEK MAG.FARM. - LEKARNA TOLMIN
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    TRG MARŠALA TITA 11
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    5220 TOLMIN
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    5
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    LEKARNA
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    128
-   </obcinasifra>
-   <obcinanaziv>
-    TOLMIN
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   1994-01-24
-  </veljaod>
-  <veljado>
-   2023-11-30
-  </veljado>
-  <vzd>
-   <sifravzd>
-    743
-   </sifravzd>
-   <opisvzd>
-    Lekarniška dejavnost
-   </opisvzd>
-   <veljaod>
-    1994-01-24
-   </veljaod>
-   <veljado>
-    2023-11-30
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
    3364
   </sifraivzizvajalca>
   <sifralokacije>
@@ -320270,77 +320211,6 @@
    <veljaod>
     1995-10-01
    </veljaod>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   20131
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   2063720
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    20131
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    LEKARNA LAH - LAH MAGDALENA
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    GORKEGA ULICA 18
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    2000 MARIBOR
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    5
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    LEKARNA
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    70
-   </obcinasifra>
-   <obcinanaziv>
-    MARIBOR
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   1995-01-25
-  </veljaod>
-  <veljado>
-   2023-11-30
-  </veljado>
-  <vzd>
-   <sifravzd>
-    743
-   </sifravzd>
-   <opisvzd>
-    Lekarniška dejavnost
-   </opisvzd>
-   <veljaod>
-    1995-01-25
-   </veljaod>
-   <veljado>
-    2023-11-30
-   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
