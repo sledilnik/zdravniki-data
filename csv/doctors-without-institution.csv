@@ -1,2 +1,93 @@
 doctor,type,id_inst,accepts,availability,load
-Eršte Božena,den,,y,0.58,75.5
+Ajdnik Sabina,den,,y,1.0,77.09
+Belšak Sok Andreja,den,,n,0.7,125.24
+Belšak Sok Andreja,den-y,,n,0.3,132.58
+Božič Metka,,,n,1.0,2384.88
+Bradač Ana,den-y,,y,0.5,150.86
+Cvek Nina,gp,,n,1.0,1435.87
+Drev Lovro,den,,n,1.0,114.54
+Dukić Jasminka,gp,,n,1.0,1500.7
+Ebenšpanger Dejan,den,,n,1.0,168.35
+Eršte Božena,den,,y,0.58,75.45
+Faganel Bavcon Erika,gp,,n,1.0,1804.23
+Filipič Irena,den,,n,0.5,141.56
+Fodor Gustav,ped,,y,0.75,1095.91
+Golčer Jožef,den,,n,0.2,137.17
+Grabar Krajnc Milena,den,,n,1.0,167.52
+Gregorič Kovačič Mojca,den,,n,0.7,176.2
+Gregorič Kovačič Mojca,den-y,,n,0.3,163.19
+Hasaj Matej,den,,n,0.75,118.79
+Horvat Alenka,ped,,n,0.75,2575.05
+Horvat Marko,den,,n,1.0,121.63
+Hussein Jasna,den-y,,n,0.92,133.39
+Kardoš Horvat Nina,gp,,n,0.6,1950.67
+Kerec Medeja,den,,n,1.0,117.7
+Kolarić Davorin,gp,,n,1.0,1578.53
+Komel Jakob,gp,,n,1.0,2257.81
+Komes Ivana,den,,y,1.0,97.26
+Kordić Antonio,den,,n,0.88,117.83
+Kornakov Kiril,den,,y,1.0,95.09
+Kovačič Miroslav,den,,n,0.6,195.82
+Kovačič Miroslav,den-y,,n,0.4,121.33
+Košar Mojca,den,,y,1.0,98.98
+Kralj Tomaž,den,,n,1.0,112.76
+Kramberger Vladimir,den,,y,1.0,104.47
+Kulčar Rihard,den,,y,1.0,97.26
+Köveš Dean,gp,,n,1.0,2281.19
+Lang Leon,,,y,1.2,1792.6
+Lazarević Vedran,den,,y,1.0,66.62
+Lazarević Željko,den,,n,0.75,185.26
+Lazarević Željko,den-y,,y,0.25,103.37
+Letnik Breda,den,,n,1.0,116.67
+Male Rene,den,,y,1.0,109.6
+Marič Veit Bojana,gp,,n,0.8,1675.56
+Markon Kaučič Sara,gp,,y,1.0,177.13
+Misleta Ternar Mira,ped,,n,0.75,1878.61
+Mlinar Nevenka,gp,,n,1.0,2077.21
+Norčič Berce Andreja,den,,n,1.0,127.06
+Ocepek Andrej,den,,n,0.7,189.03
+Ocepek Andrej,den-y,,y,0.3,101.98
+Omerzel Topalovič Andreja,den,,y,0.6,99.11
+Ostaševski Pozne Maša,den,,n,0.92,126.82
+Pavlin Klemenc Maja,gp,,n,1.0,2137.02
+Pavlović Darja,den,,y,0.5,77.09
+Pereza Ivan,den,,n,0.39,376.52
+Petrović Foltin Mirjana,den,,y,1.0,101.92
+Petrovič Mirjana,den,,y,0.9,109.76
+Petrovič Mirjana,den-y,,y,0.1,58.99
+Pirher Rebernik Barbara,den,,n,1.0,118.06
+Pirher Saša,den,,n,1.0,121.95
+Potočnik Petek Jerneja,den,,n,0.4,127.23
+Prešern Darja,den,,n,0.35,287.65
+Prešern Darja,den-y,,y,0.57,104.68
+Puhan Bojan,den,,n,1.0,142.37
+Radak Suzana,den-y,,y,1.0,60.49
+Radić Marina,den,,y,0.9,86.22
+Radić Terezija,den,,n,0.1,184.43
+Raduha Samanta,den-y,,y,0.5,105.67
+Reljič Robert,gp,,n,1.0,2059.94
+Richter Marko,den,,y,0.9,59.05
+Richter Marko,den-y,,y,0.1,32.4
+Rihtaršič Irena,gp,,n,1.0,1550.55
+Rodošek Bojana,den-y,,y,1.0,106.48
+Rojko Jasmina,den,,y,1.0,62.83
+Serafimov Angel,den,,y,1.0,65.92
+Sitar Klara,den,,y,0.8,81.28
+Sok Nejc,den,,n,0.7,126.61
+Soršak Karin,den-y,,y,1.0,53.38
+Trajanovski Zoran,den,,y,1.0,95.02
+Treiber Pleh Estera,den,,y,1.0,87.43
+Trojnar Budak Irena,gp,,n,1.0,1718.51
+Vidovič Alenka,den,,n,0.85,145.37
+Vočanec Bojana,den,,y,1.0,188.27
+Vukan Jože,den,,n,0.9,132.87
+Vukan Jože,den-y,,n,0.1,190.07
+Vurcer Mohorko Branka,den,,n,0.1,111.68
+Vurcer Nuša,den,,n,0.9,164.45
+Zorko Tjaša,gp,,n,0.2,5194.9
+Čopi Simona,gyn,,n,1.0,104.1
+Šepić Nenad,gyn,,y,1.0,74.74
+Šitum Rečnik Urška,den,,y,1.0,113.92
+Škorić Mojca,den,,y,1.0,77.16
+Šterman Tina,gp,,n,0.5,1494.68
+Šučur Verica,den,,n,1.0,120.37
