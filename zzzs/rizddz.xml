@@ -2,10 +2,10 @@
 <bpi xmlns="http://zzzs.si/b2b/bpi" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemalocation="http://zzzs.si/b2b/bpi bpi.xsd">
  <posiljka>
   <verzijaposiljke>
-   5080
+   5081
   </verzijaposiljke>
   <datumposiljke>
-   2026-12-05
+   2026-12-06
   </datumposiljke>
   <verzijasheme>
    1.0
@@ -164401,10 +164401,10 @@
     URŠKA ŠAJNOVIĆ S.P.
    </nazivorganizacijskeenote>
    <ulicaorganizacijskeenote>
-    PRUŠNIKOVA ULICA 18
+    BRODARJEV TRG 7
    </ulicaorganizacijskeenote>
    <postaorganizacijskeenote>
-    2000 MARIBOR
+    1000 LJUBLJANA
    </postaorganizacijskeenote>
   </nazivinnaslov>
   <pravnistatus>
