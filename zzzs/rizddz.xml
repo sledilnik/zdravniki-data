@@ -2,10 +2,10 @@
 <bpi xmlns="http://zzzs.si/b2b/bpi" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemalocation="http://zzzs.si/b2b/bpi bpi.xsd">
  <posiljka>
   <verzijaposiljke>
-   5081
+   5082
   </verzijaposiljke>
   <datumposiljke>
-   2026-12-06
+   2026-12-07
   </datumposiljke>
   <verzijasheme>
    1.0
@@ -202400,6 +202400,9 @@
   <veljaod>
    2025-05-05
   </veljaod>
+  <veljado>
+   2026-07-31
+  </veljado>
   <vzd>
    <sifravzd>
     714
@@ -202410,6 +202413,9 @@
    <veljaod>
     2025-05-05
    </veljaod>
+   <veljado>
+    2026-07-31
+   </veljado>
   </vzd>
   <vzd>
    <sifravzd>
@@ -202421,6 +202427,9 @@
    <veljaod>
     2025-05-05
    </veljaod>
+   <veljado>
+    2026-07-31
+   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -326918,77 +326927,6 @@
    </veljaod>
    <veljado>
     2024-05-31
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   20373
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   3445498
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    20373
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    DOKTOR MEDICINE - LOVREC ANDREJ
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    PUPINOVA ULICA 2
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    2000 MARIBOR
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    70
-   </obcinasifra>
-   <obcinanaziv>
-    MARIBOR
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2000-07-01
-  </veljaod>
-  <veljado>
-   2023-12-06
-  </veljado>
-  <vzd>
-   <sifravzd>
-    302
-   </sifravzd>
-   <opisvzd>
-    Splošna in družinska medicina
-   </opisvzd>
-   <veljaod>
-    2000-07-01
-   </veljaod>
-   <veljado>
-    2023-12-06
    </veljado>
   </vzd>
  </ivzizvajalec>
