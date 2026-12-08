@@ -2,10 +2,10 @@
 <bpi xmlns="http://zzzs.si/b2b/bpi" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemalocation="http://zzzs.si/b2b/bpi bpi.xsd">
  <posiljka>
   <verzijaposiljke>
-   5082
+   5083
   </verzijaposiljke>
   <datumposiljke>
-   2026-12-07
+   2026-12-08
   </datumposiljke>
   <verzijasheme>
    1.0
@@ -59926,6 +59926,74 @@
  </ivzizvajalec>
  <ivzizvajalec>
   <sifraivzizvajalca>
+   497
+  </sifraivzizvajalca>
+  <sifralokacije>
+   1
+  </sifralokacije>
+  <zzzsstevilka>
+   10128852
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    497
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    OFTAGEN, ZDRAVSTVENE STORITVE, D.O.O.
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA BARVARSKA
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    BARVARSKA STEZA 4
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    1000 LJUBLJANA
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    7
+   </pravnistatussifra>
+   <pravnistatusopis>
+    GOSPODARSKA DRUŽBA - BREZ AMBULANTE
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    2
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    SPECIALISTIČNA AMBULANTA
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    61
+   </obcinasifra>
+   <obcinanaziv>
+    LJUBLJANA
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   1900-01-01
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    220
+   </sifravzd>
+   <opisvzd>
+    Oftalmologija v spec. ZunajBolDej
+   </opisvzd>
+   <veljaod>
+    2021-05-01
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
    498
   </sifraivzizvajalca>
   <sifralokacije>
@@ -61365,6 +61433,278 @@
    </opisvzd>
    <veljaod>
     2021-01-11
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   524
+  </sifraivzizvajalca>
+  <sifralokacije>
+   1
+  </sifralokacije>
+  <zzzsstevilka>
+   10128883
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    524
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    NINO MIRNIK, S.P., SVETOVANJE
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA GREGORČIČEVA CESTA ILIRSKA BISTRICA
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    GREGORČIČEVA CESTA 8
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    6250 ILIRSKA BISTRICA
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    6
+   </pravnistatussifra>
+   <pravnistatusopis>
+    SAMOSTOJNI PODJETNIK - BREZ AMBULANTE
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    2
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    SPECIALISTIČNA AMBULANTA
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    38
+   </obcinasifra>
+   <obcinanaziv>
+    ILIRSKA BISTRICA
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   2021-01-11
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    222
+   </sifravzd>
+   <opisvzd>
+    Ortopedska kirurgija v spec. ZunajBolDej
+   </opisvzd>
+   <veljaod>
+    2021-01-11
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   524
+  </sifraivzizvajalca>
+  <sifralokacije>
+   2
+  </sifralokacije>
+  <zzzsstevilka>
+   10100933
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    524
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    NINO MIRNIK, S.P., SVETOVANJE
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA ČOPOVA ULICA CELJE
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    ČOPOVA ULICA 20
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    3000 CELJE
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    6
+   </pravnistatussifra>
+   <pravnistatusopis>
+    SAMOSTOJNI PODJETNIK - BREZ AMBULANTE
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    2
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    SPECIALISTIČNA AMBULANTA
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    11
+   </obcinasifra>
+   <obcinanaziv>
+    CELJE
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   2025-11-18
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    222
+   </sifravzd>
+   <opisvzd>
+    Ortopedska kirurgija v spec. ZunajBolDej
+   </opisvzd>
+   <veljaod>
+    2025-11-18
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   524
+  </sifraivzizvajalca>
+  <sifralokacije>
+   3
+  </sifralokacije>
+  <zzzsstevilka>
+   10101440
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    524
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    NINO MIRNIK, S.P., SVETOVANJE
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA CESTA NA ROGLO ZREČE
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    CESTA NA ROGLO 15
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    3214 ZREČE
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    6
+   </pravnistatussifra>
+   <pravnistatusopis>
+    SAMOSTOJNI PODJETNIK - BREZ AMBULANTE
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    2
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    SPECIALISTIČNA AMBULANTA
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    144
+   </obcinasifra>
+   <obcinanaziv>
+    ZREČE
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   2025-11-18
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    222
+   </sifravzd>
+   <opisvzd>
+    Ortopedska kirurgija v spec. ZunajBolDej
+   </opisvzd>
+   <veljaod>
+    2025-11-18
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   524
+  </sifraivzizvajalca>
+  <sifralokacije>
+   4
+  </sifralokacije>
+  <zzzsstevilka>
+   10103011
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    524
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    NINO MIRNIK, S.P., SVETOVANJE
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA ZDRAVILIŠKA CESTA LAŠKO
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    ZDRAVILIŠKA CESTA 6
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    3270 LAŠKO
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    6
+   </pravnistatussifra>
+   <pravnistatusopis>
+    SAMOSTOJNI PODJETNIK - BREZ AMBULANTE
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    2
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    SPECIALISTIČNA AMBULANTA
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    57
+   </obcinasifra>
+   <obcinanaziv>
+    LAŠKO
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   2025-11-18
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    222
+   </sifravzd>
+   <opisvzd>
+    Ortopedska kirurgija v spec. ZunajBolDej
+   </opisvzd>
+   <veljaod>
+    2025-11-18
    </veljaod>
   </vzd>
  </ivzizvajalec>
@@ -65302,6 +65642,74 @@
    </sifravzd>
    <opisvzd>
     Urejanje zdr.,iz.,kult., drugih soc.st.
+   </opisvzd>
+   <veljaod>
+    2020-07-24
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   565
+  </sifraivzizvajalca>
+  <sifralokacije>
+   1
+  </sifralokacije>
+  <zzzsstevilka>
+   10103042
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    565
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    ZOBOZDRAVSTVENA DEJAVNOST, KARMEN VOLK GAŠPERŠIČ S.P.
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA KOGOVŠKOVA
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    KOGOVŠKOVA ULICA 1
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    1000 LJUBLJANA
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    5
+   </pravnistatussifra>
+   <pravnistatusopis>
+    SAMOSTOJNI PODJETNIK
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    1
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    OSNOVNO ZDRAVSTVO
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    61
+   </obcinasifra>
+   <obcinanaziv>
+    LJUBLJANA
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   1900-01-01
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    404
+   </sifravzd>
+   <opisvzd>
+    Splošno zobozdravstvo
    </opisvzd>
    <veljaod>
     2020-07-24
@@ -164425,10 +164833,10 @@
   </tipizvajalca>
   <obcina>
    <obcinasifra>
-    70
+    61
    </obcinasifra>
    <obcinanaziv>
-    MARIBOR
+    LJUBLJANA
    </obcinanaziv>
   </obcina>
   <veljaod>
@@ -229988,6 +230396,9 @@
   <veljaod>
    2026-06-03
   </veljaod>
+  <veljado>
+   2026-10-16
+  </veljado>
   <vzd>
    <sifravzd>
     507
@@ -229998,6 +230409,9 @@
    <veljaod>
     2026-06-03
    </veljaod>
+   <veljado>
+    2026-10-16
+   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -356155,77 +356569,6 @@
    <veljaod>
     2001-05-01
    </veljaod>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   24296
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   3579790
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    24296
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    JUDITA CVELBAR - ZASEBNA ZOBOZDRAVSTVENA ORDINACIJA
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    CESTA 6. MAJA 11
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    1360 VRHNIKA
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    140
-   </obcinasifra>
-   <obcinanaziv>
-    VRHNIKA
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2001-07-01
-  </veljaod>
-  <veljado>
-   2023-12-07
-  </veljado>
-  <vzd>
-   <sifravzd>
-    404
-   </sifravzd>
-   <opisvzd>
-    Splošno zobozdravstvo
-   </opisvzd>
-   <veljaod>
-    2001-07-01
-   </veljaod>
-   <veljado>
-    2023-12-07
-   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
