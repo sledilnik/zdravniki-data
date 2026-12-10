@@ -2,10 +2,10 @@
 <bpi xmlns="http://zzzs.si/b2b/bpi" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemalocation="http://zzzs.si/b2b/bpi bpi.xsd">
  <posiljka>
   <verzijaposiljke>
-   5084
+   5085
   </verzijaposiljke>
   <datumposiljke>
-   2026-12-09
+   2026-12-10
   </datumposiljke>
   <verzijasheme>
    1.0
@@ -5632,6 +5632,17 @@
     2025-11-22
    </veljaod>
   </vzd>
+  <vzd>
+   <sifravzd>
+    507
+   </sifravzd>
+   <opisvzd>
+    Fizioterapija
+   </opisvzd>
+   <veljaod>
+    2026-10-28
+   </veljaod>
+  </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
   <sifraivzizvajalca>
@@ -7370,6 +7381,17 @@
    </opisvzd>
    <veljaod>
     2025-11-28
+   </veljaod>
+  </vzd>
+  <vzd>
+   <sifravzd>
+    302
+   </sifravzd>
+   <opisvzd>
+    Splošna in družinska medicina
+   </opisvzd>
+   <veljaod>
+    2026-09-28
    </veljaod>
   </vzd>
  </ivzizvajalec>
@@ -70735,6 +70757,210 @@
    </opisvzd>
    <veljaod>
     2019-06-13
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   631
+  </sifraivzizvajalca>
+  <sifralokacije>
+   2
+  </sifralokacije>
+  <zzzsstevilka>
+   10131010
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    631
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    ZOBODRAVSTVENE STORITVE, TJAŠA ŽITNIK KADIVNIK S.P.
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA KOPRSKA
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    KOPRSKA ULICA 94 A
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    1000 LJUBLJANA
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    6
+   </pravnistatussifra>
+   <pravnistatusopis>
+    SAMOSTOJNI PODJETNIK - BREZ AMBULANTE
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    1
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    OSNOVNO ZDRAVSTVO
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    61
+   </obcinasifra>
+   <obcinanaziv>
+    LJUBLJANA
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   1900-01-01
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    404
+   </sifravzd>
+   <opisvzd>
+    Splošno zobozdravstvo
+   </opisvzd>
+   <veljaod>
+    2019-06-13
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   631
+  </sifraivzizvajalca>
+  <sifralokacije>
+   3
+  </sifralokacije>
+  <zzzsstevilka>
+   10105148
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    631
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    ZOBODRAVSTVENE STORITVE, TJAŠA ŽITNIK KADIVNIK S.P.
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA LUKOVICA
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    KRAŠNJA 57 A
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    1225 LUKOVICA
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    6
+   </pravnistatussifra>
+   <pravnistatusopis>
+    SAMOSTOJNI PODJETNIK - BREZ AMBULANTE
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    1
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    OSNOVNO ZDRAVSTVO
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    68
+   </obcinasifra>
+   <obcinanaziv>
+    LUKOVICA
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   2023-12-20
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    404
+   </sifravzd>
+   <opisvzd>
+    Splošno zobozdravstvo
+   </opisvzd>
+   <veljaod>
+    2023-12-20
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   631
+  </sifraivzizvajalca>
+  <sifralokacije>
+   4
+  </sifralokacije>
+  <zzzsstevilka>
+   10131040
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    631
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    ZOBODRAVSTVENE STORITVE, TJAŠA ŽITNIK KADIVNIK S.P.
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA VIR
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    ŠARANOVIČEVA CESTA 25 A
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    1230 DOMŽALE
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    6
+   </pravnistatussifra>
+   <pravnistatusopis>
+    SAMOSTOJNI PODJETNIK - BREZ AMBULANTE
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    1
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    OSNOVNO ZDRAVSTVO
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    23
+   </obcinasifra>
+   <obcinanaziv>
+    DOMŽALE
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   2023-12-20
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    404
+   </sifravzd>
+   <opisvzd>
+    Splošno zobozdravstvo
+   </opisvzd>
+   <veljaod>
+    2023-12-20
    </veljaod>
   </vzd>
  </ivzizvajalec>
@@ -237818,6 +238044,17 @@
    </opisvzd>
    <veljaod>
     2026-10-12
+   </veljaod>
+  </vzd>
+  <vzd>
+   <sifravzd>
+    507
+   </sifravzd>
+   <opisvzd>
+    Fizioterapija
+   </opisvzd>
+   <veljaod>
+    2026-10-20
    </veljaod>
   </vzd>
  </ivzizvajalec>
@@ -414132,6 +414369,9 @@
   <veljaod>
    1996-10-01
   </veljaod>
+  <veljado>
+   2026-06-30
+  </veljado>
   <vzd>
    <sifravzd>
     404
@@ -414142,6 +414382,9 @@
    <veljaod>
     1996-10-01
    </veljaod>
+   <veljado>
+    2026-06-30
+   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -416572,6 +416815,9 @@
   <veljaod>
    1999-01-01
   </veljaod>
+  <veljado>
+   2026-08-31
+  </veljado>
   <vzd>
    <sifravzd>
     714
@@ -416582,6 +416828,9 @@
    <veljaod>
     1999-01-01
    </veljaod>
+   <veljado>
+    2026-08-31
+   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
