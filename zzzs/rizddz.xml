@@ -2,10 +2,10 @@
 <bpi xmlns="http://zzzs.si/b2b/bpi" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemalocation="http://zzzs.si/b2b/bpi bpi.xsd">
  <posiljka>
   <verzijaposiljke>
-   5089
+   5090
   </verzijaposiljke>
   <datumposiljke>
-   2026-12-14
+   2026-12-15
   </datumposiljke>
   <verzijasheme>
    1.0
@@ -142608,6 +142608,9 @@
   <veljaod>
    2024-01-19
   </veljaod>
+  <veljado>
+   2026-11-20
+  </veljado>
   <vzd>
    <sifravzd>
     706
@@ -142618,6 +142621,9 @@
    <veljaod>
     2024-01-19
    </veljaod>
+   <veljado>
+    2026-11-20
+   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -142676,6 +142682,9 @@
   <veljaod>
    1900-01-01
   </veljaod>
+  <veljado>
+   2026-11-20
+  </veljado>
   <vzd>
    <sifravzd>
     302
@@ -142686,6 +142695,9 @@
    <veljaod>
     2024-01-23
    </veljaod>
+   <veljado>
+    2026-11-20
+   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -142744,6 +142756,9 @@
   <veljaod>
    1900-01-01
   </veljaod>
+  <veljado>
+   2026-11-20
+  </veljado>
   <vzd>
    <sifravzd>
     302
@@ -142754,6 +142769,9 @@
    <veljaod>
     2024-01-23
    </veljaod>
+   <veljado>
+    2026-11-20
+   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -142812,6 +142830,9 @@
   <veljaod>
    1900-01-01
   </veljaod>
+  <veljado>
+   2026-11-20
+  </veljado>
   <vzd>
    <sifravzd>
     302
@@ -142822,6 +142843,9 @@
    <veljaod>
     2024-01-23
    </veljaod>
+   <veljado>
+    2026-11-20
+   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -239368,6 +239392,139 @@
    </opisvzd>
    <veljaod>
     2025-01-01
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   2731
+  </sifraivzizvajalca>
+  <sifralokacije>
+   0
+  </sifralokacije>
+  <zzzsstevilka>
+   10051765
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    2731
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    ULTRA HIGIENA, DANIJELA KOVAČIČ S.P.
+   </nazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    CESTA NA LAZE 14
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    1000 LJUBLJANA
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    5
+   </pravnistatussifra>
+   <pravnistatusopis>
+    SAMOSTOJNI PODJETNIK
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    1
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    OSNOVNO ZDRAVSTVO
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    61
+   </obcinasifra>
+   <obcinanaziv>
+    LJUBLJANA
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   2026-11-11
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    706
+   </sifravzd>
+   <opisvzd>
+    Urejanje zdr.,iz.,kult., drugih soc.st.
+   </opisvzd>
+   <veljaod>
+    2026-11-11
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   2731
+  </sifraivzizvajalca>
+  <sifralokacije>
+   1
+  </sifralokacije>
+  <zzzsstevilka>
+   10059542
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    2731
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    ULTRA HIGIENA, DANIJELA KOVAČIČ S.P.
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    PODRUŽNICA FLOSSY DENT
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    BRAJNIKOVA ULICA 20
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    1000 LJUBLJANA
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    5
+   </pravnistatussifra>
+   <pravnistatusopis>
+    SAMOSTOJNI PODJETNIK
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    1
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    OSNOVNO ZDRAVSTVO
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    61
+   </obcinasifra>
+   <obcinanaziv>
+    LJUBLJANA
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   2026-11-11
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    550
+   </sifravzd>
+   <opisvzd>
+    Ustna higiena
+   </opisvzd>
+   <veljaod>
+    2026-11-11
    </veljaod>
   </vzd>
  </ivzizvajalec>
