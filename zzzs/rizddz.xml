@@ -2,10 +2,10 @@
 <bpi xmlns="http://zzzs.si/b2b/bpi" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemalocation="http://zzzs.si/b2b/bpi bpi.xsd">
  <posiljka>
   <verzijaposiljke>
-   5091
+   5092
   </verzijaposiljke>
   <datumposiljke>
-   2026-12-16
+   2026-12-17
   </datumposiljke>
   <verzijasheme>
    1.0
@@ -56731,6 +56731,9 @@
   <veljaod>
    2021-08-25
   </veljaod>
+  <veljado>
+   2026-08-14
+  </veljado>
   <vzd>
    <sifravzd>
     706
@@ -56741,6 +56744,9 @@
    <veljaod>
     2021-08-25
    </veljaod>
+   <veljado>
+    2026-08-14
+   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -56799,6 +56805,9 @@
   <veljaod>
    2021-08-25
   </veljaod>
+  <veljado>
+   2026-08-14
+  </veljado>
   <vzd>
    <sifravzd>
     222
@@ -56809,6 +56818,9 @@
    <veljaod>
     2021-08-25
    </veljaod>
+   <veljado>
+    2026-08-14
+   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -71144,6 +71156,9 @@
   <veljaod>
    2019-06-14
   </veljaod>
+  <veljado>
+   2026-10-29
+  </veljado>
   <vzd>
    <sifravzd>
     706
@@ -71154,6 +71169,9 @@
    <veljaod>
     2019-06-14
    </veljaod>
+   <veljado>
+    2026-10-29
+   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -71212,6 +71230,9 @@
   <veljaod>
    2019-06-14
   </veljaod>
+  <veljado>
+   2026-10-29
+  </veljado>
   <vzd>
    <sifravzd>
     230
@@ -71222,6 +71243,9 @@
    <veljaod>
     2019-06-14
    </veljaod>
+   <veljado>
+    2026-10-29
+   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -73201,6 +73225,85 @@
    </sifravzd>
    <opisvzd>
     Urejanje zdr.,iz.,kult., drugih soc.st.
+   </opisvzd>
+   <veljaod>
+    2019-09-24
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   654
+  </sifraivzizvajalca>
+  <sifralokacije>
+   1
+  </sifralokacije>
+  <zzzsstevilka>
+   10134979
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    654
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    STOMADENT, ZOBNA KLINIKA D.O.O.
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA OB STUDENCU
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    OB STUDENCU 9
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    1260 LJUBLJANA - POLJE
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    2
+   </pravnistatussifra>
+   <pravnistatusopis>
+    GOSPODARSKA DRUŽBA / ZASEBNI ZAVOD
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    1
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    OSNOVNO ZDRAVSTVO
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    61
+   </obcinasifra>
+   <obcinanaziv>
+    LJUBLJANA
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   1900-01-01
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    404
+   </sifravzd>
+   <opisvzd>
+    Splošno zobozdravstvo
+   </opisvzd>
+   <veljaod>
+    2019-09-24
+   </veljaod>
+  </vzd>
+  <vzd>
+   <sifravzd>
+    405
+   </sifravzd>
+   <opisvzd>
+    Stomatološka protetika
    </opisvzd>
    <veljaod>
     2019-09-24
@@ -76625,6 +76728,74 @@
    </opisvzd>
    <veljaod>
     2018-08-17
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   709
+  </sifraivzizvajalca>
+  <sifralokacije>
+   1
+  </sifralokacije>
+  <zzzsstevilka>
+   10107230
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    709
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    DINAMIKA, ZAVOD ZA POMOČ, PODPORO IN SVETOVANJE S PODROČJA P
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA DUNAJSKA
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    DUNAJSKA CESTA 158
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    1000 LJUBLJANA
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    7
+   </pravnistatussifra>
+   <pravnistatusopis>
+    GOSPODARSKA DRUŽBA - BREZ AMBULANTE
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    2
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    SPECIALISTIČNA AMBULANTA
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    61
+   </obcinasifra>
+   <obcinanaziv>
+    LJUBLJANA
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   1900-01-01
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    230
+   </sifravzd>
+   <opisvzd>
+    Psihiatrija v spec. ZunajBolDej
+   </opisvzd>
+   <veljaod>
+    2018-08-27
    </veljaod>
   </vzd>
  </ivzizvajalec>
@@ -80273,6 +80444,74 @@
    </opisvzd>
    <veljaod>
     2022-03-16
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   765
+  </sifraivzizvajalca>
+  <sifralokacije>
+   1
+  </sifralokacije>
+  <zzzsstevilka>
+   10108620
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    765
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    PREVENTIVNE ZDRAVSTVENE, IZOBRAŽEVALNE IN KULTURNE DEJAVNOST
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA PERIČEVA
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    PERIČEVA ULICA 35
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    1000 LJUBLJANA
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    6
+   </pravnistatussifra>
+   <pravnistatusopis>
+    SAMOSTOJNI PODJETNIK - BREZ AMBULANTE
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    2
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    SPECIALISTIČNA AMBULANTA
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    61
+   </obcinasifra>
+   <obcinanaziv>
+    LJUBLJANA
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   1900-01-01
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    231
+   </sifravzd>
+   <opisvzd>
+    Radiologija v spec. ZunajBolDej
+   </opisvzd>
+   <veljaod>
+    2022-03-22
    </veljaod>
   </vzd>
  </ivzizvajalec>
@@ -159808,7 +160047,7 @@
   </organizacijskastruktura>
   <nazivinnaslov>
    <nazivorganizacijskeenote>
-    REHAB RELAX, ANJA TURK S.P.
+    REHAB RELAX, ANJA TURK MERNIK S.P.
    </nazivorganizacijskeenote>
    <ulicaorganizacijskeenote>
     VEŠENIK 16 F
@@ -160175,6 +160414,9 @@
   <veljaod>
    2024-05-29
   </veljaod>
+  <veljado>
+   2026-10-30
+  </veljado>
   <vzd>
    <sifravzd>
     544
@@ -160185,6 +160427,9 @@
    <veljaod>
     2024-05-29
    </veljaod>
+   <veljado>
+    2026-10-30
+   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -240052,6 +240297,17 @@
     2014-11-10
    </veljaod>
   </vzd>
+  <vzd>
+   <sifravzd>
+    509
+   </sifravzd>
+   <opisvzd>
+    Logopedija
+   </opisvzd>
+   <veljaod>
+    2026-12-14
+   </veljaod>
+  </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
   <sifraivzizvajalca>
@@ -240173,6 +240429,17 @@
    </opisvzd>
    <veljaod>
     2024-06-07
+   </veljaod>
+  </vzd>
+  <vzd>
+   <sifravzd>
+    509
+   </sifravzd>
+   <opisvzd>
+    Logopedija
+   </opisvzd>
+   <veljaod>
+    2026-12-14
    </veljaod>
   </vzd>
  </ivzizvajalec>
@@ -375303,6 +375570,9 @@
   <veljaod>
    1994-05-25
   </veljaod>
+  <veljado>
+   2026-10-13
+  </veljado>
   <vzd>
    <sifravzd>
     404
@@ -375313,6 +375583,9 @@
    <veljaod>
     1998-01-01
    </veljaod>
+   <veljado>
+    2026-10-13
+   </veljado>
   </vzd>
   <vzd>
    <sifravzd>
@@ -375324,6 +375597,9 @@
    <veljaod>
     1994-05-26
    </veljaod>
+   <veljado>
+    2026-10-13
+   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -390990,6 +391266,9 @@
   <veljaod>
    1995-10-01
   </veljaod>
+  <veljado>
+   2026-09-30
+  </veljado>
   <vzd>
    <sifravzd>
     714
@@ -391000,6 +391279,9 @@
    <veljaod>
     1995-10-01
    </veljaod>
+   <veljado>
+    2026-09-30
+   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -391055,6 +391337,9 @@
   <veljaod>
    1995-10-01
   </veljaod>
+  <veljado>
+   2026-10-11
+  </veljado>
   <vzd>
    <sifravzd>
     714
@@ -391065,6 +391350,9 @@
    <veljaod>
     1995-10-01
    </veljaod>
+   <veljado>
+    2026-10-11
+   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -403174,6 +403462,9 @@
   <veljaod>
    2013-07-01
   </veljaod>
+  <veljado>
+   2025-01-10
+  </veljado>
   <vzd>
    <sifravzd>
     229
@@ -403184,6 +403475,9 @@
    <veljaod>
     2013-07-01
    </veljaod>
+   <veljado>
+    2025-01-10
+   </veljado>
   </vzd>
   <vzd>
    <sifravzd>
@@ -403195,6 +403489,9 @@
    <veljaod>
     2013-07-01
    </veljaod>
+   <veljado>
+    2025-01-10
+   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
