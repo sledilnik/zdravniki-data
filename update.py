@@ -195,7 +195,7 @@ def append_overrides():
     def deduplicate_overrides(overrides):
         """Merge duplicate override rows per doctor position into a single effective override row."""
         index_columns = ['doctor', 'type', 'id_inst']
-        merge_columns = ['accepts_override', 'availability_override', 'address', 'city', 'post', 'phone', 'website', 'email', 'orderform']
+        merge_columns = ['note_override', 'accepts_override', 'availability_override', 'address', 'city', 'post', 'phone', 'website', 'email', 'orderform']
         address_columns = ['address', 'city', 'post']
         merged_rows = []
         merged_indexes = []
