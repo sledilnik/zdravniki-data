@@ -1,1 +1,113 @@
 doctor,type,id_inst,accepts,availability,load
+Al Mahdawi Leyla,gyn,,n,0.1,115.71
+Antonić Babnik Jasmina,gyn,,n,1.0,109.95
+Anzeljc Veronika,gyn,,n,0.1,109.6
+Bali Robert,gyn,,n,0.1,108.58
+Bandelj Klančar Dušanka,gyn,,n,1.0,108.92
+Bonča Barbara,gyn,,n,0.1,113.95
+Bosilj Damijana,gyn,,n,0.21,156.74
+Bricl Špela,gyn,,n,0.2,140.76
+Brus Nataša,gyn,,y,0.5,109.55
+Cokan Andrej,gyn,,y,0.1,84.52
+Crnobrnja Bojana,gyn,,y,0.1,82.9
+Di Bon Nika,gyn,,y,0.1,51.27
+Djukanović Saša,gyn,,n,0.1,156.67
+Dovnik Andraž,gyn,,y,0.1,70.91
+Dražić Katarina,gyn,,y,0.5,84.91
+Drozg Miha,gyn,,y,0.18,69.65
+Franić Damir,gyn,,n,1.0,100.02
+Franić-Ivanišević Maja,gyn,,y,1.0,21.13
+Frelih Fabjan Anita,gyn,,y,0.8,86.31
+Gavrić Lovrec Vida,gyn,,n,0.1,123.24
+Gjakov Boban,gyn,,y,0.18,37.05
+Glavan Suzana,gyn,,y,0.2,98.08
+Gradecki Mirjam,gyn,,n,0.2,134.89
+Holc Lea,gyn,,n,0.2,121.1
+Jerman Katarina,gyn,,y,1.0,99.3
+Jernejšek Anamarija,gyn,,y,0.1,96.46
+Jovič Mirko,gyn,,y,0.8,85.45
+Juvan Katja,gyn,,y,0.2,95.28
+Kerkoč Rudolf Barbara,gyn,,y,0.14,85.95
+Keršič Maruša,gyn,,n,0.1,123.52
+Keršič Matej,gyn,,y,0.1,80.11
+Klanjšček Jure,gyn,,y,0.11,106.85
+Knez Jure,gyn,,y,0.1,78.13
+Kocić Zorana,gyn,,n,0.1,277.37
+Komac Andreja,gyn,,n,0.1,278.99
+Kostadinović Helena,gyn,,y,0.1,95.7
+Kovač Vilma,gyn,,y,0.1,99.24
+Kovačik Brina,gyn,,y,0.5,90.54
+Kozar Nejc,gyn,,y,0.1,71.42
+Kozinc Špela,gyn,,y,0.15,44.29
+Kočnar Nataša,gyn,,y,0.43,99.98
+Koželj Damjana,gyn,,n,0.2,109.35
+Krajnc Petra,gyn,,y,0.18,84.7
+Kranjc Strnad Mateja,gyn,,n,0.18,147.98
+Križaj Ziljana,gyn,,y,1.0,72.67
+Kuder Lucija,gyn,,n,0.1,180.37
+Kukovica Barbarič Iva,gyn,,y,0.43,9.95
+Kužnik Marko,gyn,,n,0.13,108.59
+Lampelj Maja,gyn,,n,0.1,154.73
+Lašič Nina,gyn,,y,0.1,91.3
+Levak Hozjan Sonja,gyn,,y,1.0,95.36
+Likar Anja,gyn,,y,0.13,72.25
+Lovšin Boštjan,gyn,,n,0.2,147.57
+Lukež Podgornik Maša,gyn,,n,0.15,103.81
+Lužnik Marijan,gyn,,n,0.1,106.19
+Lužnik Marijan,gyn,,n,0.2,133.09
+Macun Eva,gyn,,y,0.4,80.73
+Marčec Mateja,gyn,,y,0.18,99.49
+Mikluš Milena,gyn,,y,0.1,95.75
+Mlakar Lea,gyn,,n,0.1,104.96
+Mlinarič Marko,gyn,,y,1.04,95.19
+Mrkajić Mladen,gyn,,n,1.0,109.79
+Mugerli Sara,gyn,,n,0.1,103.78
+Mujezinović Faris,gyn,,y,0.1,88.7
+Palancsai Šiftar Janka,gyn,,n,0.1,160.57
+Pavlica Maja,gyn,,y,0.18,71.42
+Pogačnik Andrej,gyn,,n,0.2,190.73
+Preskar Aljoša,gyn,,n,1.13,132.69
+Prša Gregor,gyn,,y,0.1,27.1
+Pukl Batistić Julija,gyn,,n,0.1,112.23
+Rabzelj Špela,gyn,,y,0.18,52.28
+Rajterič Brečko Tina,gyn,,n,0.18,111.32
+Rakić Ksenija,gyn,,n,0.1,102.64
+Ranc Ana,gyn,,n,0.2,106.71
+Rant Hafner Sava,gyn,,y,0.5,94.53
+Rebolj Stare Marija,gyn,,n,0.1,143.11
+Reljič Milan,gyn,,y,0.1,60.14
+Resman Lucija,gyn,,y,0.5,91.73
+Reš Muravec Uršula,gyn,,y,0.55,99.24
+Rojnik Barbara,gyn,,y,1.0,90.16
+Rosič Dušan,gyn,,n,0.1,244.01
+Rosič Maja,gyn,,y,1.1,99.38
+Samojlenko Maša,gyn,,y,0.18,93.27
+Serdinšek Tamara,gyn,,n,0.1,104.29
+Simetinger Gabrijela,gyn,,n,0.2,143.74
+Simoniti Filip,gyn,,y,1.2,109.88
+Sotenšek Urška,gyn,,n,0.2,173.85
+Stražar Peter,gyn,,n,1.02,128.41
+Takač Iztok,gyn,,y,0.1,46.98
+Tašner Rajtmajer Tanja,gyn,,n,0.18,115.5
+Torkar Eva,gyn,,y,1.0,78.26
+Trpkovska Valentina,gyn,,n,0.1,107.63
+Venier Barbara,gyn,,n,0.12,110.46
+Verdnik Golob Branka,gyn,,y,0.2,77.65
+Vidanova Snezhana,gyn,,n,0.1,108.45
+Vigali Tomas,gyn,,y,0.11,8.88
+Vostrueva Irina,gyn,,y,1.0,92.76
+Vukmanič Pohar Mateja,gyn,,n,0.43,114.55
+Zavrtanik Čelan Alenka,gyn,,n,0.13,137.38
+Završnik Mihič Renata,gyn,,n,1.2,127.26
+Zver Skomina Janja,gyn,,n,0.1,216.45
+Čopi Simona,gyn,,n,1.0,103.77
+Šadl Barbara,gyn,,y,0.1,38.24
+Šavc Helena,gyn,,n,0.2,111.34
+Šibli Ina,gyn,,y,0.1,78.74
+Šket Petra,gyn,,y,0.1,68.63
+Šket Petra,gyn,,y,0.6,63.73
+Škreblin Mateja,gyn,,n,0.5,108.68
+Šoštarič Zvonko,gyn,,y,0.2,54.18
+Špes Sara,gyn,,n,0.26,113.43
+Šumak Rok,gyn,,y,0.1,93.71
+Žegura Andrić Branka,gyn,,y,0.1,93.01
