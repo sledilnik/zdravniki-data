@@ -70,15 +70,17 @@ jobs:
         git status
         git diff
 
-    # Git commit + push, see https://github.com/github-actions-x/commit
+    # Git commit + push (uses the GITHUB_TOKEN credentials persisted by actions/checkout)
     - name: "Publish ZZZS doctors' availability data changes to git"
       if: github.ref == 'refs/heads/main'
-      uses: github-actions-x/commit@v2.9
-      with:
-        github-token: ${{ secrets.GITHUB_TOKEN }}
-        push-branch: 'main'
-        commit-message: "ZZZS doctors' availability data update 🤖"
-        rebase: 'true' # pull and rebase before commit
-        files: zzzs/* csv/* gurs/*
-        name: Sledilnik data scrape bot 🤖
-        email: info@sledilnik.org
+      run: |
+        git config user.name "Sledilnik data scrape bot 🤖"
+        git config user.email "info@sledilnik.org"
+        git add -A zzzs csv gurs
+        if git diff --cached --quiet; then
+          echo "No data changes to publish."
+          exit 0
+        fi
+        git commit -m "ZZZS doctors' availability data update 🤖"
+        git pull --rebase --autostash origin main # pick up commits pushed while this job was running
+        git push origin HEAD:main
