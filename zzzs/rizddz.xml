@@ -2,10 +2,10 @@
 <bpi xmlns="http://zzzs.si/b2b/bpi" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemalocation="http://zzzs.si/b2b/bpi bpi.xsd">
  <posiljka>
   <verzijaposiljke>
-   5093
+   5094
   </verzijaposiljke>
   <datumposiljke>
-   2026-12-18
+   2026-12-19
   </datumposiljke>
   <verzijasheme>
    1.0
@@ -4546,10 +4546,10 @@
   </nazivinnaslov>
   <pravnistatus>
    <pravnistatussifra>
-    2
+    5
    </pravnistatussifra>
    <pravnistatusopis>
-    GOSPODARSKA DRUŽBA / ZASEBNI ZAVOD
+    SAMOSTOJNI PODJETNIK
    </pravnistatusopis>
   </pravnistatus>
   <tipizvajalca>
@@ -57867,6 +57867,9 @@
   <veljaod>
    2021-06-14
   </veljaod>
+  <veljado>
+   2026-06-24
+  </veljado>
   <vzd>
    <sifravzd>
     550
@@ -57877,6 +57880,9 @@
    <veljaod>
     2021-06-14
    </veljaod>
+   <veljado>
+    2026-06-24
+   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -238331,10 +238337,10 @@
     HEMA INTERNA, FROSINA KRSTANOSKA S.P.
    </nazivorganizacijskeenote>
    <ulicaorganizacijskeenote>
-    ŠMARTNO PRI SL GRADCU 73 D
+    TRG 4. JULIJA 46
    </ulicaorganizacijskeenote>
    <postaorganizacijskeenote>
-    2383 ŠMARTNO PRI SLOVENJ GRADC
+    2370 DRAVOGRAD
    </postaorganizacijskeenote>
   </nazivinnaslov>
   <pravnistatus>
