@@ -24,6 +24,7 @@ type_map = {
     'SPLOŠNA DEJAVNOST - SPLOŠNA AMBULANTA': 'gp',
     'Splošna dejavnost - splošna ambulanta': 'gp',
     'Amb. specializanta družinske medicine': 'gp',
+    'Splošna ambulanta - dodatno 0,5 DMS': 'gp',
     # 'SPLOŠNA AMB. - BOLJŠA DOSTOPNOST DO IOZ': 'gp-x',
     'SPLOŠNA AMBULANTA - DODATNA AMBULANTA': 'gp-f',
     # 'SPLOŠNA AMB. ZA NEOPREDELJENE ZAV. OSEBE': 'gp-f', 
@@ -38,6 +39,7 @@ type_map = {
 
 typeid_map = {
     302001: 'gp',
+    302070: 'gp', # Splošna ambulanta - dodatno 0,5 DMS
     302064: 'gp-x',
     302067: 'gp-f', 
     327009: 'ped',
