@@ -137,7 +137,7 @@ flowchart TD
 
 ```mermaid
 erDiagram
-    institutions |o--|{ doctors : "id_inst"
+    institutions }o--|{ doctors : "id_inst"
     dict_doctors |o--o{ doctors : "type"
     doctors |o--o| overrides_deduplicated : "doctor, type, id_inst"
     overrides_deduplicated ||--|{ overrides : "združitev po ključu"
@@ -148,7 +148,7 @@ erDiagram
     doctors {
         string doctor PK
         enum type PK, FK
-        string id_inst PK, FK
+        string id_inst PK, FK "lahko prazen"
         enum accepts
         decimal availability
         decimal load
@@ -169,7 +169,7 @@ erDiagram
         decimal lon
     }
     institutions {
-        string id_inst PK
+        string id_inst "ni vedno enoličen"
         int zzzsSt
         string name
         string unit
@@ -234,8 +234,10 @@ erDiagram
 
 * Polne črte so ključi v objavljenih datotekah `csv/`, črtkane so združevanja med obdelavo po nazivu oziroma naslovu.
 * Imena entitet ustrezajo datotekam: `doctors` je [csv/doctors.csv](csv/doctors.csv), `gurs_addresses` je [gurs/addresses.csv](gurs/addresses.csv), `zzzs_institutions_by_category` je [zzzs/institutions-by-category.csv](zzzs/institutions-by-category.csv) in tako naprej.
-* `overrides_deduplicated` ima iste stolpce kot `overrides`, le eno vrstico na ključ: novejše neprazne vrednosti prepišejo starejše.
+* `overrides_deduplicated` ima iste stolpce kot `overrides`, le eno vrstico na ključ: novejše neprazne vrednosti prepišejo starejše. Izjemi sta dve: `note_override` ostane iz najstarejše vrstice, `address`, `city` in `post` pa se prevzamejo skupaj iz novejše vrstice, če je v njej izpolnjen vsaj eden, zato lahko prazno polje izbriše starejšo vrednost.
 * `id_inst` je niz: ZZZS številka ali ročna koda za razdeljene izvajalce (`ozgkr`, `zdlce` …).
+* V `doctors.csv` je `doctor`, `type`, `id_inst` logični ključ, po katerem `update.py` združuje popravke. `id_inst` je prazen, kadar se naziv ustanove ne ujema z API-jem; takrat kombinacija ni nujno enolična.
+* V `institutions.csv` `id_inst` ni vedno enoličen: izvajalec, ki je v xlsx naveden z več enotami ali naslovi, ima več vrstic (na primer `179839` in `4431237`). Zdravnik s takim `id_inst` se zato ujema z več vrsticami ustanove.
 * `type` lahko vsebuje `gp-f` (dodatna ambulanta), ki je ni v `dict-doctors.csv`.
 
 ### Inštitucije
@@ -244,7 +246,7 @@ Struktura datoteke [institutions.csv](csv/institutions.csv):
 
 | Stolpec            | Pomen                                 | Tip     | NULL?    | Vir                 | Opomba                                      |
 |--------------------|---------------------------------------|---------|----------|---------------------|---------------------------------------------|
-| `id_inst`          | :key:ID, PK                           | string  | NOT NULL | ZZZS API            | zzzsSt iz ZZZS API-ja (ali nadomestek)      |
+| `id_inst`          | :key:ID                               | string  | NOT NULL | ZZZS API            | zzzsSt iz ZZZS API-ja (ali nadomestek). Ni vedno enoličen: več enot ali naslovov istega izvajalca |
 | `zzzsSt`           | ZZZS ID                               | int     | NULL     | ZZZS API            | Nekateri vnosi ga še nimajo                 |
 | `name`             | Ime inštitucije                       | string  | NOT NULL | NIJZ xlsx           |                                             |
 | `unit`             | ZZZS enota                            | string  | NOT NULL | NIJZ xlsx           | ni uporabljen, bo verjetno opuščen          |
@@ -266,7 +268,7 @@ Struktura datoteke [doctors.csv](csv/doctors.csv):
 |-------------------------|--------------------------------------------|---------|----------|-----------|---------------------------------------------|
 | `doctor`                | :key:Ime zdravnika                         | string  | NOT NULL | ZZZS xlsx | ALL CAPS pretvorjen v `.title()` case. Pri *Ambulantah za neopredeljene* hardcoded |
 | `type`                  | :key:Vrsta zdravnika FK `dict-doctors.csv` | enum    | NOT NULL | ZZZS xlsx |                                             |
-| `id_inst`               | :key:ID, FK na `institutions.csv`          | string  | NOT NULL |           | zzsSt iz ZZZS API-ja                        |
+| `id_inst`               | :key:ID, FK na `institutions.csv`          | string  | NULL     |           | zzzsSt iz ZZZS API-ja. Prazen, če se naziv ustanove ne ujema z API-jem |
 | `accepts`               | Ali sprejema nove paciente (y/n)           | enum    | NOT NULL | ZZZS xlsx |                                             |
 | `availability`          | Obseg zaposlitve (delež v tej ambulanti)   | decimal | NOT NULL | ZZZS xlsx |                                             |
 | `load`                  | Glavarinski količnik                       | decimal | NOT NULL | ZZZS xlsx | Preračunan na 100% obseg zaposlitve. Pri *Ambulantah za neopredeljene* število oseb |
