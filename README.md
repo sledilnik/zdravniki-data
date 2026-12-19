@@ -55,6 +55,10 @@ flowchart TD
         outInst[("institutions.csv")]
     end
 
+    subgraph odjemalci["Odjemalci"]
+        web["Spletno mesto zdravniki.sledilnik.org<br/>(sledilnik/zdravniki)"]
+    end
+
     srcXlsx -->|download_zzzs_xlsx_files| rawXlsx
     srcRiz -->|download_zzzs_RIZDDZ| rawRiz
     srcBook -->|download_zzzs_address_book| rawBook
@@ -88,6 +92,10 @@ flowchart TD
     geodata -->|"ustanove"| apiData(["add_zzzs_api_data"])
     rawCat -->|"zzzsSt, telefon, splet"| apiData
     apiData --> outInst
+
+    outDoctors -->|"raw.githubusercontent.com, veja main"| web
+    outInst --> web
+    web -.->|"Sporoči napako (Google obrazec)"| srcSheet
 ```
 
 * `doctors.csv` in `institutions.csv` se med obdelavo večkrat prepišeta na mestu; diagram kaže logično zaporedje, ne vsakega zapisa na disk.
@@ -96,6 +104,7 @@ flowchart TD
 * `rizddz.xml` se samo arhivira; `institutions-all.csv` in `address-book.csv` prispevata le naslove za geokodiranje.
 * Če orodje `geocode` ni nameščeno (workflow ga ne namešča), se geokodiranje preskoči in se uporabita obstoječi datoteki v `gurs/`.
 * Ob spremembi vsebine se zapišeta `csv/doctors.csv.timestamp` in `csv/institutions.csv.timestamp`.
+* Spletno mesto [zdravniki.sledilnik.org](https://zdravniki.sledilnik.org) (koda v [sledilnik/zdravniki](https://github.com/sledilnik/zdravniki)) bere `doctors.csv`, `institutions.csv` in obe datoteki `.timestamp` neposredno z veje `main`, zato je vsak commit bota takoj viden uporabnikom. Prijave prek »Sporoči napako« pošilja z Google obrazcem; od tam pridejo popravki v list Overrides.
 
 ## Viri
 
@@ -234,11 +243,12 @@ erDiagram
 
 * Polne črte so ključi v objavljenih datotekah `csv/`, črtkane so združevanja med obdelavo po nazivu oziroma naslovu.
 * Imena entitet ustrezajo datotekam: `doctors` je [csv/doctors.csv](csv/doctors.csv), `gurs_addresses` je [gurs/addresses.csv](gurs/addresses.csv), `zzzs_institutions_by_category` je [zzzs/institutions-by-category.csv](zzzs/institutions-by-category.csv) in tako naprej.
-* `overrides_deduplicated` ima iste stolpce kot `overrides`, le eno vrstico na ključ: novejše neprazne vrednosti prepišejo starejše. Izjemi sta dve: `note_override` ostane iz najstarejše vrstice, `address`, `city` in `post` pa se prevzamejo skupaj iz novejše vrstice, če je v njej izpolnjen vsaj eden, zato lahko prazno polje izbriše starejšo vrednost.
+* `overrides_deduplicated` ima iste stolpce kot `overrides`, le eno vrstico na ključ: novejše neprazne vrednosti prepišejo starejše. Izjema so `address`, `city` in `post`: prevzamejo se skupaj iz novejše vrstice, če je v njej izpolnjen vsaj eden, zato lahko prazno polje izbriše starejšo vrednost.
 * `id_inst` je niz: ZZZS številka ali ročna koda za razdeljene izvajalce (`ozgkr`, `zdlce` …).
 * V `doctors.csv` je `doctor`, `type`, `id_inst` logični ključ, po katerem `update.py` združuje popravke. `id_inst` je prazen, kadar se naziv ustanove ne ujema z API-jem; takrat kombinacija ni nujno enolična.
 * V `institutions.csv` `id_inst` ni vedno enoličen: izvajalec, ki je v xlsx naveden z več enotami ali naslovi, ima več vrstic (na primer `179839` in `4431237`). Zdravnik s takim `id_inst` se zato ujema z več vrsticami ustanove.
 * `type` lahko vsebuje `gp-f` (dodatna ambulanta), ki je ni v `dict-doctors.csv`.
+* Spletno mesto od teh datotek bere samo `doctors.csv` in `institutions.csv` (ter njuni datoteki `.timestamp`).
 
 ### Inštitucije
 
