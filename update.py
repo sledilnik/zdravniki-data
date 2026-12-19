@@ -417,6 +417,9 @@ def get_zzzs_id_map():
         # 'DOLINAR- KRESE HERMINA - ZASEBNA OTROŠKA IN ŠOLSKA ORDINACIJA': "8524237",
         #'ZASEBNI ŠOLSKI DISPANZER JELKA HOSTNIK, DR. MED., SPEC. ŠOL. MED.': "", # TODO
 
+        # removed from ZZZS API on 2025-06-02 (retired), but still listed in .xlsx with assigned patients:
+        'ERŠTE BOŽENA - ZASEBNA STOMATOLOŠKA ORDINACIJA': 3136510,
+
         # larger, split providers
         'OSNOVNO ZDRAVSTVO GORENJSKE, OE ZDRAVSTVENI DOM BLED, ZDRAVSTVENI DOM BOHINJ': 'ozgbb',
         'OSNOVNO ZDRAVSTVO GORENJSKE, OE ZDRAVSTVENI DOM JESENICE': 'ozgje',
