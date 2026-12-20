@@ -57,19 +57,8 @@ flowchart TD
 
     subgraph odjemalci["Odjemalci"]
         web["Spletno mesto <a href='https://zdravniki.sledilnik.org'>zdravniki.sledilnik.org</a><br/>(<a href='https://github.com/sledilnik/zdravniki'>sledilnik/zdravniki</a>)"]
-        zenodo["<a href='https://doi.org/10.5281/zenodo.10935172'>Zenodo</a><br/>(arhiv izdaje)"]
+        zenodo["<a href='https://doi.org/10.5281/zenodo.10935172'>Zenodo</a><br/>(arhiv <a href='https://github.com/sledilnik/zdravniki-data/releases'>izdaj</a> celotnega repozitorija)"]
     end
-
-    subgraph test["TEST povezav (začasno)"]
-        f1["<a href='https://github.com/sledilnik/zdravniki-data/blob/main/update.py#:~:text=def%20download_zzzs_RIZDDZ'>f1: a</a>"]
-        f2["f2: click"]
-        f3["f3: click _blank"]
-        f4["<a href='https://github.com/sledilnik/zdravniki-data/blob/main/update.py#:~:text=def%20download_zzzs_RIZDDZ' target='_blank'>f4: a _blank</a>"]
-        f5["<a href='https://github.com/sledilnik/zdravniki-data/blob/main/update.py#:~:text=def%20download_zzzs_RIZDDZ' target='_top'><span>f5: a _top + span</span></a>"]
-        f6["<a href='https://github.com/sledilnik/zdravniki-data/blob/main/update.py#:~:text=def%20download_zzzs_RIZDDZ' target='_blank'><span>f6: a _blank + span</span></a>"]
-    end
-    click f2 href "https://github.com/sledilnik/zdravniki-data/blob/main/update.py#:~:text=def%20download_zzzs_RIZDDZ"
-    click f3 href "https://github.com/sledilnik/zdravniki-data/blob/main/update.py#:~:text=def%20download_zzzs_RIZDDZ" _blank
 
     srcXlsx -->|"<a href='https://github.com/sledilnik/zdravniki-data/blob/main/update.py#:~:text=def%20download_zzzs_xlsx_files'>download_zzzs_xlsx_files</a>"| rawXlsx
     srcRiz -->|"<a href='https://github.com/sledilnik/zdravniki-data/blob/main/update.py#:~:text=def%20download_zzzs_RIZDDZ'>download_zzzs_RIZDDZ</a>"| rawRiz
@@ -107,8 +96,9 @@ flowchart TD
 
     outDoctors -->|"raw.githubusercontent.com, veja main"| web
     outInst --> web
-    web -.->|"Sporoči napako (Google obrazec)"| srcSheet
-    izhod -.->|"<a href='https://github.com/sledilnik/zdravniki-data/releases/tag/2024.04.06'>izdaja 2024.04.06</a>"| zenodo
+    web ==>|"<b>Povratna zanka:</b> Sporoči napako (Google obrazec)"| srcSheet
+
+    linkStyle 31 stroke:#d6336c,stroke-width:5px,color:#d6336c
 ```
 
 * `doctors.csv` in `institutions.csv` se med obdelavo večkrat prepišeta na mestu; diagram kaže logično zaporedje, ne vsakega zapisa na disk.
@@ -118,8 +108,8 @@ flowchart TD
 * Če orodje `geocode` ni nameščeno (workflow ga ne namešča), se geokodiranje preskoči in se uporabita obstoječi datoteki v `gurs/`.
 * Ob spremembi vsebine se zapišeta `csv/doctors.csv.timestamp` in `csv/institutions.csv.timestamp`.
 * Spletno mesto [zdravniki.sledilnik.org](https://zdravniki.sledilnik.org) (koda v [sledilnik/zdravniki](https://github.com/sledilnik/zdravniki)) bere `doctors.csv`, `institutions.csv` in obe datoteki `.timestamp` neposredno z veje `main`, zato je vsak commit bota takoj viden uporabnikom. Prijave prek »Sporoči napako« pošilja z Google obrazcem; od tam pridejo popravki v list Overrides.
-* [Zenodo](https://doi.org/10.5281/zenodo.10935172) hrani posnetek repozitorija ob izdaji [2024.04.06](https://github.com/sledilnik/zdravniki-data/releases/tag/2024.04.06). To je enkraten arhiv, ne sprotni odjemalec.
-* Imena v diagramu so povezave. Vodijo v izvorni repozitorij na vejo `main`; funkcije se odprejo v `update.py` pri svoji definiciji (v brskalnikih, ki podpirajo besedilne fragmente). Iste povezave v relativni obliki, ki deluje tudi na forkih, drugih vejah in lokalno:
+* [Zenodo](https://doi.org/10.5281/zenodo.10935172) arhivira celoten repozitorij ob vsaki [izdaji](https://github.com/sledilnik/zdravniki-data/releases), zato v diagramu nima puščic. To je arhiv, ne sprotni odjemalec.
+* Imena v diagramu so povezave. Vodijo v izvorni repozitorij na vejo `main`, ker GitHub relativnih povezav v diagramih ne podpira. Povezave na funkcije skočijo na definicijo v `update.py`, če jih odpreš v novem zavihku; ob navadnem kliku se datoteka odpre na vrhu. Iste povezave v relativni obliki, ki deluje tudi na forkih, drugih vejah in lokalno:
   * Mape: [zzzs/](zzzs), [csv/](csv), [gurs/](gurs)
   * Datoteke: [zzzs/institutions-by-category.csv](zzzs/institutions-by-category.csv), [zzzs/institutions-all.csv](zzzs/institutions-all.csv), [zzzs/rizddz.xml](zzzs/rizddz.xml), [csv/address-book.csv](csv/address-book.csv), [csv/overrides.csv](csv/overrides.csv), [csv/overrides-deduplicated.csv](csv/overrides-deduplicated.csv), [csv/doctors-without-institution.csv](csv/doctors-without-institution.csv), [gurs/addresses.csv](gurs/addresses.csv), [gurs/addresses-overrides-geocoded.csv](gurs/addresses-overrides-geocoded.csv), [csv/doctors.csv](csv/doctors.csv), [csv/institutions.csv](csv/institutions.csv)
   * Funkcije v [update.py](update.py): [download_zzzs_xlsx_files](./update.py#:~:text=def%20download_zzzs_xlsx_files), [download_zzzs_RIZDDZ](./update.py#:~:text=def%20download_zzzs_RIZDDZ), [download_zzzs_address_book](./update.py#:~:text=def%20download_zzzs_address_book), [get_zzzs_api_data_all](./update.py#:~:text=def%20get_zzzs_api_data_all), [get_zzzs_api_data_by_category](./update.py#:~:text=def%20get_zzzs_api_data_by_category), [get_zzzs_id_map](./update.py#:~:text=def%20get_zzzs_id_map), [convert_to_csv](./update.py#:~:text=def%20convert_to_csv), [append_overrides](./update.py#:~:text=def%20append_overrides), [geocode_addresses](./update.py#:~:text=def%20geocode_addresses), [add_gurs_geodata](./update.py#:~:text=def%20add_gurs_geodata), [add_zzzs_api_data](./update.py#:~:text=def%20add_zzzs_api_data)
