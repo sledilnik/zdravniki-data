@@ -40,7 +40,8 @@ flowchart TD
 
     subgraph pomozne["<a href='https://github.com/sledilnik/zdravniki-data/tree/main/csv'>csv/</a> – pomožne datoteke"]
         outBook[("<a href='https://github.com/sledilnik/zdravniki-data/blob/main/csv/address-book.csv'>address-book.csv</a>")]
-        outOver[("<a href='https://github.com/sledilnik/zdravniki-data/blob/main/csv/overrides.csv'>overrides.csv</a><br/><a href='https://github.com/sledilnik/zdravniki-data/blob/main/csv/overrides-deduplicated.csv'>overrides-deduplicated.csv</a>")]
+        outOver[("<a href='https://github.com/sledilnik/zdravniki-data/blob/main/csv/overrides.csv'>overrides.csv</a>")]
+        outOverDedup[("<a href='https://github.com/sledilnik/zdravniki-data/blob/main/csv/overrides-deduplicated.csv'>overrides-deduplicated.csv</a>")]
         outNoInst[("<a href='https://github.com/sledilnik/zdravniki-data/blob/main/csv/doctors-without-institution.csv'>doctors-without-institution.csv</a>")]
         outStats[("<a href='https://github.com/sledilnik/zdravniki-data/tree/main/csv'>stats-overrides*.csv</a>")]
     end
@@ -75,6 +76,7 @@ flowchart TD
 
     outOver --> overrides(["<a href='https://github.com/sledilnik/zdravniki-data/blob/main/update.py#:~:text=def%20append_overrides'>append_overrides</a>"])
     convert -->|"zdravniki"| overrides
+    overrides -->|"<a href='https://github.com/sledilnik/zdravniki-data/blob/main/update.py#:~:text=def%20deduplicate_overrides'>deduplicate_overrides</a>"| outOverDedup
     overrides --> outStats
 
     convert -->|"naslovi ustanov"| geocode(["<a href='https://github.com/sledilnik/zdravniki-data/blob/main/update.py#:~:text=def%20geocode_addresses'>geocode_addresses</a>"])
@@ -96,9 +98,10 @@ flowchart TD
 
     outDoctors -->|"raw.githubusercontent.com, veja main"| web
     outInst --> web
-    web ==>|"<b>Povratna zanka:</b> Sporoči napako (Google obrazec)"| srcSheet
+    web povratnaZanka@==>|"<b>Povratna zanka:</b> Sporoči napako (Google obrazec)"| srcSheet
 
-    linkStyle 31 stroke:#d6336c,stroke-width:5px,color:#d6336c
+    classDef poudarjeno stroke:#d6336c,stroke-width:5px,color:#d6336c
+    class povratnaZanka poudarjeno
 ```
 
 * `doctors.csv` in `institutions.csv` se med obdelavo večkrat prepišeta na mestu; diagram kaže logično zaporedje, ne vsakega zapisa na disk.
