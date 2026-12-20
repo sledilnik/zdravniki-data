@@ -19,6 +19,10 @@ ___
 Obdelavo požene workflow [update.yaml](.github/workflows/update.yaml): štirikrat dnevno, ob spremembi `update.py` in ročno. Skripta [update.py](update.py) prenese vire, jih združi in zapiše rezultate, bot pa nato commita spremembe v `zzzs/`, `csv/` in `gurs/`.
 
 ```mermaid
+---
+config:
+  layout: elk
+---
 flowchart TD
     subgraph viri["Zunanji viri"]
         srcXlsx["<a href='https://zavarovanec.zzzs.si/izbira-in-zamenjava-osebnega-zdravnika/seznami-zdravnikov/'>ZZZS: seznami zdravnikov (xlsx)</a>"]
