@@ -102,10 +102,11 @@ flowchart TD
 
     outDoctors -->|"raw.githubusercontent.com, veja main"| web
     outInst --> web
-    web povratnaZanka@==>|"<b>Povratna zanka:</b> Sporoči napako (Google obrazec)"| srcSheet
+    web povratnaZanka@==>|"<b>Povratna zanka:</b> Sporoči napako (Google obrazec)"| pregled[/"Ročni pregled prijav<br/>(list Form Responses 1)"\]
+    pregled potrjeniPopravki@==>|"potrjeni popravki"| srcSheet
 
     classDef poudarjeno stroke:#d6336c,stroke-width:5px,color:#d6336c
-    class povratnaZanka poudarjeno
+    class povratnaZanka,potrjeniPopravki poudarjeno
 ```
 
 * `doctors.csv` in `institutions.csv` se med obdelavo večkrat prepišeta na mestu; diagram kaže logično zaporedje, ne vsakega zapisa na disk.
@@ -114,7 +115,7 @@ flowchart TD
 * `rizddz.xml` se samo arhivira; `institutions-all.csv` in `address-book.csv` prispevata le naslove za geokodiranje.
 * Če orodje `geocode` ni nameščeno (workflow ga ne namešča), se geokodiranje preskoči in se uporabita obstoječi datoteki v `gurs/`.
 * Ob spremembi vsebine se zapišeta `csv/doctors.csv.timestamp` in `csv/institutions.csv.timestamp`.
-* Spletno mesto [zdravniki.sledilnik.org](https://zdravniki.sledilnik.org) (koda v [sledilnik/zdravniki](https://github.com/sledilnik/zdravniki)) bere `doctors.csv`, `institutions.csv` in obe datoteki `.timestamp` neposredno z veje `main`, zato so spremembe po commitu bota vidne ob naslednjem nalaganju strani. Že odprta stran podatkov ne osveži sama, `raw.githubusercontent.com` pa jih predpomni do 5 minut. Prijave prek »Sporoči napako« pošilja z Google obrazcem; od tam pridejo popravki v list Overrides.
+* Spletno mesto [zdravniki.sledilnik.org](https://zdravniki.sledilnik.org) (koda v [sledilnik/zdravniki](https://github.com/sledilnik/zdravniki)) bere `doctors.csv`, `institutions.csv` in obe datoteki `.timestamp` neposredno z veje `main`, zato so spremembe po commitu bota vidne ob naslednjem nalaganju strani. Že odprta stran podatkov ne osveži sama, `raw.githubusercontent.com` pa jih predpomni do 5 minut. Prijave prek »Sporoči napako« pošilja z Google obrazcem v list Form Responses 1 iste preglednice. V list Overrides, ki ga bere `update.py`, jih po ročnem pregledu prepiše urednik; prijava se torej ne objavi samodejno.
 * [Zenodo](https://doi.org/10.5281/zenodo.10935172) arhivira celoten repozitorij ob vsaki [izdaji](https://github.com/sledilnik/zdravniki-data/releases), zato v diagramu nima puščic. To je arhiv, ne sprotni odjemalec.
 * Imena v diagramu so povezave. Vodijo v izvorni repozitorij na vejo `main`, ker GitHub relativnih povezav v diagramih ne podpira. Povezave na funkcije skočijo na definicijo le v novem zavihku.
 
