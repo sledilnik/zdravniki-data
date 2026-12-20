@@ -114,7 +114,7 @@ flowchart TD
 * `rizddz.xml` se samo arhivira; `institutions-all.csv` in `address-book.csv` prispevata le naslove za geokodiranje.
 * Če orodje `geocode` ni nameščeno (workflow ga ne namešča), se geokodiranje preskoči in se uporabita obstoječi datoteki v `gurs/`.
 * Ob spremembi vsebine se zapišeta `csv/doctors.csv.timestamp` in `csv/institutions.csv.timestamp`.
-* Spletno mesto [zdravniki.sledilnik.org](https://zdravniki.sledilnik.org) (koda v [sledilnik/zdravniki](https://github.com/sledilnik/zdravniki)) bere `doctors.csv`, `institutions.csv` in obe datoteki `.timestamp` neposredno z veje `main`, zato je vsak commit bota takoj viden uporabnikom. Prijave prek »Sporoči napako« pošilja z Google obrazcem; od tam pridejo popravki v list Overrides.
+* Spletno mesto [zdravniki.sledilnik.org](https://zdravniki.sledilnik.org) (koda v [sledilnik/zdravniki](https://github.com/sledilnik/zdravniki)) bere `doctors.csv`, `institutions.csv` in obe datoteki `.timestamp` neposredno z veje `main`, zato so spremembe po commitu bota vidne ob naslednjem nalaganju strani. Že odprta stran podatkov ne osveži sama, `raw.githubusercontent.com` pa jih predpomni do 5 minut. Prijave prek »Sporoči napako« pošilja z Google obrazcem; od tam pridejo popravki v list Overrides.
 * [Zenodo](https://doi.org/10.5281/zenodo.10935172) arhivira celoten repozitorij ob vsaki [izdaji](https://github.com/sledilnik/zdravniki-data/releases), zato v diagramu nima puščic. To je arhiv, ne sprotni odjemalec.
 * Imena v diagramu so povezave. Vodijo v izvorni repozitorij na vejo `main`, ker GitHub relativnih povezav v diagramih ne podpira. Povezave na funkcije skočijo na definicijo le v novem zavihku.
 
@@ -161,15 +161,15 @@ erDiagram
     institutions }o--|{ doctors : "id_inst"
     dict_doctors |o--o{ doctors : "type"
     doctors |o--o| overrides_deduplicated : "doctor, type, id_inst"
-    overrides_deduplicated ||--|{ overrides : "združitev po ključu"
-    zzzs_institutions_by_category |o..o| institutions : "naziv = name"
+    overrides_deduplicated |o--|{ overrides : "združitev po ključu"
+    zzzs_institutions_by_category |o..o{ institutions : "naziv = name"
     gurs_addresses |o..o{ institutions : "pošta in naslov iz xlsx"
     gurs_addresses_overrides_geocoded |o..o{ doctors : "post, address, city iz popravka"
 
     doctors["<a href='https://github.com/sledilnik/zdravniki-data/blob/main/csv/doctors.csv'>doctors</a>"] {
-        string doctor PK
-        enum type PK, FK
-        string id_inst PK, FK "lahko prazen"
+        string doctor "logični ključ"
+        enum type FK "logični ključ"
+        string id_inst FK "logični ključ, lahko prazen"
         enum accepts
         decimal availability
         decimal load
@@ -255,9 +255,9 @@ erDiagram
 
 * Polne črte so ključi v objavljenih datotekah `csv/`, črtkane so združevanja med obdelavo po nazivu oziroma naslovu.
 * Imena entitet so povezave na datoteke, po katerih so poimenovane: `doctors` je [csv/doctors.csv](csv/doctors.csv), `gurs_addresses` je [gurs/addresses.csv](gurs/addresses.csv) in tako naprej.
-* `overrides_deduplicated` ima iste stolpce kot `overrides`, le eno vrstico na ključ: novejše neprazne vrednosti prepišejo starejše. Izjema so `address`, `city` in `post`: prevzamejo se skupaj iz novejše vrstice, če je v njej izpolnjen vsaj eden, zato lahko prazno polje izbriše starejšo vrednost.
+* `overrides_deduplicated` ima iste stolpce kot `overrides`, le eno vrstico na ključ: novejše neprazne vrednosti prepišejo starejše. Popravek s praznim `type` ali `id_inst` se v to datoteko ne prenese. Izjema so `address`, `city` in `post`: prevzamejo se skupaj iz novejše vrstice, če je v njej izpolnjen vsaj eden, zato lahko prazno polje izbriše starejšo vrednost.
 * `id_inst` je niz: ZZZS številka ali ročna koda za razdeljene izvajalce (`ozgkr`, `zdlce` …).
-* V `doctors.csv` je `doctor`, `type`, `id_inst` logični ključ, po katerem `update.py` združuje popravke. `id_inst` je prazen, kadar se naziv ustanove ne ujema z API-jem; takrat kombinacija ni nujno enolična.
+* V `doctors.csv` je `doctor`, `type`, `id_inst` logični ključ, po katerem `update.py` združuje popravke. `id_inst` je prazen, kadar se naziv ustanove ne ujema z API-jem; takrat kombinacija ni nujno enolična, zato v diagramu ni označena kot `PK`.
 * V `institutions.csv` `id_inst` ni vedno enoličen: izvajalec, ki je v xlsx naveden z več enotami ali naslovi, ima več vrstic (na primer `179839` in `4431237`). Zdravnik s takim `id_inst` se zato ujema z več vrsticami ustanove.
 * `type` lahko vsebuje `gp-f` (dodatna ambulanta), ki je ni v `dict-doctors.csv`.
 * Spletno mesto od teh datotek bere samo `doctors.csv` in `institutions.csv` (ter njuni datoteki `.timestamp`).
