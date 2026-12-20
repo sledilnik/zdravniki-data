@@ -247,7 +247,7 @@ erDiagram
 ```
 
 * Polne črte so ključi v objavljenih datotekah `csv/`, črtkane so združevanja med obdelavo po nazivu oziroma naslovu.
-* Imena entitet ustrezajo datotekam: `doctors` je [csv/doctors.csv](csv/doctors.csv), `institutions` je [csv/institutions.csv](csv/institutions.csv), `dict_doctors` je [csv/dict-doctors.csv](csv/dict-doctors.csv), `overrides` je [csv/overrides.csv](csv/overrides.csv), `overrides_deduplicated` je [csv/overrides-deduplicated.csv](csv/overrides-deduplicated.csv), `zzzs_institutions_by_category` je [zzzs/institutions-by-category.csv](zzzs/institutions-by-category.csv), `gurs_addresses` je [gurs/addresses.csv](gurs/addresses.csv), `gurs_addresses_overrides_geocoded` je [gurs/addresses-overrides-geocoded.csv](gurs/addresses-overrides-geocoded.csv).
+* Imena entitet so povezave na datoteke, po katerih so poimenovane: `doctors` je [csv/doctors.csv](csv/doctors.csv), `gurs_addresses` je [gurs/addresses.csv](gurs/addresses.csv) in tako naprej.
 * `overrides_deduplicated` ima iste stolpce kot `overrides`, le eno vrstico na ključ: novejše neprazne vrednosti prepišejo starejše. Izjema so `address`, `city` in `post`: prevzamejo se skupaj iz novejše vrstice, če je v njej izpolnjen vsaj eden, zato lahko prazno polje izbriše starejšo vrednost.
 * `id_inst` je niz: ZZZS številka ali ročna koda za razdeljene izvajalce (`ozgkr`, `zdlce` …).
 * V `doctors.csv` je `doctor`, `type`, `id_inst` logični ključ, po katerem `update.py` združuje popravke. `id_inst` je prazen, kadar se naziv ustanove ne ujema z API-jem; takrat kombinacija ni nujno enolična.
