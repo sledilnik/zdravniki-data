@@ -61,15 +61,15 @@ flowchart TD
     end
 
     subgraph test["TEST povezav (začasno)"]
-        t1["<a href='csv/doctors.csv'>relativna: csv/doctors.csv</a>"]
-        t2["<a href='./csv/doctors.csv'>relativna s piko: ./csv/doctors.csv</a>"]
-        t3["<a href='/sledilnik/zdravniki-data/blob/main/csv/doctors.csv'>od korena: /sledilnik/zdravniki-data/blob/…</a>"]
-        t4["<a href='https://github.com/sledilnik/zdravniki-data/blob/main/csv/doctors.csv'>absolutna (kontrola)</a>"]
-        t5["click href _blank"]
-        t6["click href brez tarče"]
+        f1["<a href='https://github.com/sledilnik/zdravniki-data/blob/main/update.py#:~:text=def%20download_zzzs_RIZDDZ'>f1: a</a>"]
+        f2["f2: click"]
+        f3["f3: click _blank"]
+        f4["<a href='https://github.com/sledilnik/zdravniki-data/blob/main/update.py#:~:text=def%20download_zzzs_RIZDDZ' target='_blank'>f4: a _blank</a>"]
+        f5["<a href='https://github.com/sledilnik/zdravniki-data/blob/main/update.py#:~:text=def%20download_zzzs_RIZDDZ' target='_top'><span>f5: a _top + span</span></a>"]
+        f6["<a href='https://github.com/sledilnik/zdravniki-data/blob/main/update.py#:~:text=def%20download_zzzs_RIZDDZ' target='_blank'><span>f6: a _blank + span</span></a>"]
     end
-    click t5 href "https://github.com/sledilnik/zdravniki-data/blob/main/csv/doctors.csv" _blank
-    click t6 href "https://github.com/sledilnik/zdravniki-data/blob/main/csv/doctors.csv"
+    click f2 href "https://github.com/sledilnik/zdravniki-data/blob/main/update.py#:~:text=def%20download_zzzs_RIZDDZ"
+    click f3 href "https://github.com/sledilnik/zdravniki-data/blob/main/update.py#:~:text=def%20download_zzzs_RIZDDZ" _blank
 
     srcXlsx -->|"<a href='https://github.com/sledilnik/zdravniki-data/blob/main/update.py#:~:text=def%20download_zzzs_xlsx_files'>download_zzzs_xlsx_files</a>"| rawXlsx
     srcRiz -->|"<a href='https://github.com/sledilnik/zdravniki-data/blob/main/update.py#:~:text=def%20download_zzzs_RIZDDZ'>download_zzzs_RIZDDZ</a>"| rawRiz
@@ -122,7 +122,7 @@ flowchart TD
 * Imena v diagramu so povezave. Vodijo v izvorni repozitorij na vejo `main`; funkcije se odprejo v `update.py` pri svoji definiciji (v brskalnikih, ki podpirajo besedilne fragmente). Iste povezave v relativni obliki, ki deluje tudi na forkih, drugih vejah in lokalno:
   * Mape: [zzzs/](zzzs), [csv/](csv), [gurs/](gurs)
   * Datoteke: [zzzs/institutions-by-category.csv](zzzs/institutions-by-category.csv), [zzzs/institutions-all.csv](zzzs/institutions-all.csv), [zzzs/rizddz.xml](zzzs/rizddz.xml), [csv/address-book.csv](csv/address-book.csv), [csv/overrides.csv](csv/overrides.csv), [csv/overrides-deduplicated.csv](csv/overrides-deduplicated.csv), [csv/doctors-without-institution.csv](csv/doctors-without-institution.csv), [gurs/addresses.csv](gurs/addresses.csv), [gurs/addresses-overrides-geocoded.csv](gurs/addresses-overrides-geocoded.csv), [csv/doctors.csv](csv/doctors.csv), [csv/institutions.csv](csv/institutions.csv)
-  * Funkcije v [update.py](update.py): [download_zzzs_xlsx_files](update.py#:~:text=def%20download_zzzs_xlsx_files), [download_zzzs_RIZDDZ](update.py#:~:text=def%20download_zzzs_RIZDDZ), [download_zzzs_address_book](update.py#:~:text=def%20download_zzzs_address_book), [get_zzzs_api_data_all](update.py#:~:text=def%20get_zzzs_api_data_all), [get_zzzs_api_data_by_category](update.py#:~:text=def%20get_zzzs_api_data_by_category), [get_zzzs_id_map](update.py#:~:text=def%20get_zzzs_id_map), [convert_to_csv](update.py#:~:text=def%20convert_to_csv), [append_overrides](update.py#:~:text=def%20append_overrides), [geocode_addresses](update.py#:~:text=def%20geocode_addresses), [add_gurs_geodata](update.py#:~:text=def%20add_gurs_geodata), [add_zzzs_api_data](update.py#:~:text=def%20add_zzzs_api_data)
+  * Funkcije v [update.py](update.py): [download_zzzs_xlsx_files](./update.py#:~:text=def%20download_zzzs_xlsx_files), [download_zzzs_RIZDDZ](./update.py#:~:text=def%20download_zzzs_RIZDDZ), [download_zzzs_address_book](./update.py#:~:text=def%20download_zzzs_address_book), [get_zzzs_api_data_all](./update.py#:~:text=def%20get_zzzs_api_data_all), [get_zzzs_api_data_by_category](./update.py#:~:text=def%20get_zzzs_api_data_by_category), [get_zzzs_id_map](./update.py#:~:text=def%20get_zzzs_id_map), [convert_to_csv](./update.py#:~:text=def%20convert_to_csv), [append_overrides](./update.py#:~:text=def%20append_overrides), [geocode_addresses](./update.py#:~:text=def%20geocode_addresses), [add_gurs_geodata](./update.py#:~:text=def%20add_gurs_geodata), [add_zzzs_api_data](./update.py#:~:text=def%20add_zzzs_api_data)
 
 ## Viri
 
