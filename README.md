@@ -162,7 +162,7 @@ erDiagram
     dict_doctors |o--o{ doctors : "type"
     doctors |o--o| overrides_deduplicated : "doctor, type, id_inst"
     overrides_deduplicated |o--|{ overrides : "združitev po ključu"
-    zzzs_institutions_by_category |o..o{ institutions : "naziv = name"
+    zzzs_institutions_by_category }o..o{ institutions : "naziv = name"
     gurs_addresses |o..o{ institutions : "pošta in naslov iz xlsx"
     gurs_addresses_overrides_geocoded |o..o{ doctors : "post, address, city iz popravka"
 
@@ -259,6 +259,7 @@ erDiagram
 * `id_inst` je niz: ZZZS številka ali ročna koda za razdeljene izvajalce (`ozgkr`, `zdlce` …).
 * V `doctors.csv` je `doctor`, `type`, `id_inst` logični ključ, po katerem `update.py` združuje popravke. `id_inst` je prazen, kadar se naziv ustanove ne ujema z API-jem; takrat kombinacija ni nujno enolična, zato v diagramu ni označena kot `PK`.
 * V `institutions.csv` `id_inst` ni vedno enoličen: izvajalec, ki je v xlsx naveden z več enotami ali naslovi, ima več vrstic (na primer `179839` in `4431237`). Zdravnik s takim `id_inst` se zato ujema z več vrsticami ustanove.
+* Tudi `naziv` v `zzzs/institutions-by-category.csv` ni zagotovljeno enoličen: poleti 2023 sta imela dva izvajalca isti naziv. Ustanova s takim nazivom se pri združevanju podvoji.
 * `type` lahko vsebuje `gp-f` (dodatna ambulanta), ki je ni v `dict-doctors.csv`.
 * Spletno mesto od teh datotek bere samo `doctors.csv` in `institutions.csv` (ter njuni datoteki `.timestamp`).
 
