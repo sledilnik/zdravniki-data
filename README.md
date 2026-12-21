@@ -16,7 +16,7 @@ ___
 
 ## Potek obdelave
 
-Obdelavo požene workflow [update.yaml](.github/workflows/update.yaml): štirikrat dnevno, ob spremembi `update.py` in ročno. Skripta [update.py](update.py) prenese vire, jih združi in zapiše rezultate, bot pa nato commita spremembe v `zzzs/`, `csv/` in `gurs/`.
+Obdelavo požene workflow [update.yaml](.github/workflows/update.yaml): štirikrat dnevno, ob spremembi [`update.py`](update.py) in ročno. Skripta [update.py](update.py) prenese vire, jih združi in zapiše rezultate, bot pa nato commita spremembe v [`zzzs/`](zzzs/), [`csv/`](csv/) in [`gurs/`](gurs/).
 
 ```mermaid
 ---
@@ -109,13 +109,13 @@ flowchart TD
     class povratnaZanka,potrjeniPopravki poudarjeno
 ```
 
-* `doctors.csv` in `institutions.csv` se med obdelavo večkrat prepišeta na mestu; diagram kaže logično zaporedje, ne vsakega zapisa na disk.
-* Zdravnik dobi `id_inst` samo prek ujemanja naziva ustanove iz xlsx z nazivom v API-ju ali z ročnim vnosom v `missing_zzzsid`. Brez ujemanja pristane v `doctors-without-institution.csv`.
+* [`doctors.csv`](csv/doctors.csv) in [`institutions.csv`](csv/institutions.csv) se med obdelavo večkrat prepišeta na mestu; diagram kaže logično zaporedje, ne vsakega zapisa na disk.
+* Zdravnik dobi `id_inst` samo prek ujemanja naziva ustanove iz xlsx z nazivom v API-ju ali z ročnim vnosom v [`missing_zzzsid`](update.py). Brez ujemanja pristane v [`doctors-without-institution.csv`](csv/doctors-without-institution.csv).
 * Uporabi se najnovejši xlsx vsake od skupin `zdravniki`, `zobozdravniki`, `ginekologi` in `v-dodatnih-ambulantah`.
-* `rizddz.xml` se samo arhivira; `institutions-all.csv` in `address-book.csv` prispevata le naslove za geokodiranje.
-* Če orodje `geocode` ni nameščeno (workflow ga ne namešča), se geokodiranje preskoči in se uporabita obstoječi datoteki v `gurs/`.
-* Ob spremembi vsebine se zapišeta `csv/doctors.csv.timestamp` in `csv/institutions.csv.timestamp`.
-* Spletno mesto [zdravniki.sledilnik.org](https://zdravniki.sledilnik.org) (koda v [sledilnik/zdravniki](https://github.com/sledilnik/zdravniki)) bere `doctors.csv`, `institutions.csv` in obe datoteki `.timestamp` neposredno z veje `main`, zato so spremembe po commitu bota vidne ob naslednjem nalaganju strani. Že odprta stran podatkov ne osveži sama, `raw.githubusercontent.com` pa jih predpomni do 5 minut. Prijave prek »Sporoči napako« pošilja z Google obrazcem v list Form Responses 1 iste preglednice. V list Overrides, ki ga bere `update.py`, jih po ročnem pregledu prepiše urednik; prijava se torej ne objavi samodejno.
+* [`rizddz.xml`](zzzs/rizddz.xml) se samo arhivira; [`institutions-all.csv`](zzzs/institutions-all.csv) in [`address-book.csv`](csv/address-book.csv) prispevata le naslove za geokodiranje.
+* Če orodje [`geocode`](gurs/README.md) ni nameščeno (workflow ga ne namešča), se geokodiranje preskoči in se uporabita obstoječi datoteki v [`gurs/`](gurs/).
+* Ob spremembi vsebine se zapišeta [`csv/doctors.csv.timestamp`](csv/doctors.csv.timestamp) in [`csv/institutions.csv.timestamp`](csv/institutions.csv.timestamp).
+* Spletno mesto [zdravniki.sledilnik.org](https://zdravniki.sledilnik.org) (koda v [sledilnik/zdravniki](https://github.com/sledilnik/zdravniki)) bere [`doctors.csv`](csv/doctors.csv), [`institutions.csv`](csv/institutions.csv) in obe datoteki `.timestamp` neposredno z veje `main`, zato so spremembe po commitu bota vidne ob naslednjem nalaganju strani. Že odprta stran podatkov ne osveži sama, `raw.githubusercontent.com` pa jih predpomni do 5 minut. Prijave prek »Sporoči napako« pošilja z Google obrazcem v list Form Responses 1 iste preglednice. V list Overrides, ki ga bere [`update.py`](update.py), jih po ročnem pregledu prepiše urednik; prijava se torej ne objavi samodejno.
 * [Zenodo](https://doi.org/10.5281/zenodo.10935172) arhivira celoten repozitorij ob vsaki [izdaji](https://github.com/sledilnik/zdravniki-data/releases), zato v diagramu nima puščic. To je arhiv, ne sprotni odjemalec.
 * Imena v diagramu so povezave. Vodijo v izvorni repozitorij na vejo `main`, ker GitHub relativnih povezav v diagramih ne podpira. Povezave na funkcije skočijo na definicijo le v novem zavihku.
 
@@ -254,15 +254,15 @@ erDiagram
     }
 ```
 
-* Polne črte so ključi v objavljenih datotekah `csv/`, črtkane so združevanja med obdelavo po nazivu oziroma naslovu.
+* Polne črte so ključi v objavljenih datotekah [`csv/`](csv/), črtkane so združevanja med obdelavo po nazivu oziroma naslovu.
 * Imena entitet so povezave na datoteke, po katerih so poimenovane: `doctors` je [csv/doctors.csv](csv/doctors.csv), `gurs_addresses` je [gurs/addresses.csv](gurs/addresses.csv) in tako naprej.
-* `overrides_deduplicated` ima iste stolpce kot `overrides`, le eno vrstico na ključ: novejše neprazne vrednosti prepišejo starejše. Popravek s praznim `type` ali `id_inst` se v to datoteko ne prenese. Izjema so `address`, `city` in `post`: prevzamejo se skupaj iz novejše vrstice, če je v njej izpolnjen vsaj eden, zato lahko prazno polje izbriše starejšo vrednost.
+* [`overrides_deduplicated`](csv/overrides-deduplicated.csv) ima iste stolpce kot [`overrides`](csv/overrides.csv), le eno vrstico na ključ: novejše neprazne vrednosti prepišejo starejše. Popravek s praznim `type` ali `id_inst` se v to datoteko ne prenese. Izjema so `address`, `city` in `post`: prevzamejo se skupaj iz novejše vrstice, če je v njej izpolnjen vsaj eden, zato lahko prazno polje izbriše starejšo vrednost.
 * `id_inst` je niz: ZZZS številka ali ročna koda za razdeljene izvajalce (`ozgkr`, `zdlce` …).
-* V `doctors.csv` je `doctor`, `type`, `id_inst` logični ključ, po katerem `update.py` združuje popravke. `id_inst` je prazen, kadar se naziv ustanove ne ujema z API-jem; takrat kombinacija ni nujno enolična, zato v diagramu ni označena kot `PK`.
-* V `institutions.csv` `id_inst` ni vedno enoličen: izvajalec, ki je v xlsx naveden z več enotami ali naslovi, ima več vrstic (na primer `179839` in `4431237`). Zdravnik s takim `id_inst` se zato ujema z več vrsticami ustanove.
-* Tudi `naziv` v `zzzs/institutions-by-category.csv` ni zagotovljeno enoličen: poleti 2023 sta imela dva izvajalca isti naziv. Ustanova s takim nazivom se pri združevanju podvoji.
-* `type` lahko vsebuje `gp-f` (dodatna ambulanta), ki je ni v `dict-doctors.csv`.
-* Spletno mesto od teh datotek bere samo `doctors.csv` in `institutions.csv` (ter njuni datoteki `.timestamp`).
+* V [`doctors.csv`](csv/doctors.csv) je `doctor`, `type`, `id_inst` logični ključ, po katerem [`update.py`](update.py) združuje popravke. `id_inst` je prazen, kadar se naziv ustanove ne ujema z API-jem; takrat kombinacija ni nujno enolična, zato v diagramu ni označena kot `PK`.
+* V [`institutions.csv`](csv/institutions.csv) `id_inst` ni vedno enoličen: izvajalec, ki je v xlsx naveden z več enotami ali naslovi, ima več vrstic (na primer `179839` in `4431237`). Zdravnik s takim `id_inst` se zato ujema z več vrsticami ustanove.
+* Tudi `naziv` v [`zzzs/institutions-by-category.csv`](zzzs/institutions-by-category.csv) ni zagotovljeno enoličen: poleti 2023 sta imela dva izvajalca isti naziv. Ustanova s takim nazivom se pri združevanju podvoji.
+* `type` lahko vsebuje `gp-f` (dodatna ambulanta), ki je ni v [`dict-doctors.csv`](csv/dict-doctors.csv).
+* Spletno mesto od teh datotek bere samo [`doctors.csv`](csv/doctors.csv) in [`institutions.csv`](csv/institutions.csv) (ter njuni datoteki `.timestamp`).
 
 ### Inštitucije
 
@@ -291,8 +291,8 @@ Struktura datoteke [doctors.csv](csv/doctors.csv):
 | Stolpec                 | Pomen                                      | Tip     | NULL?    | Vir       | Opomba                                      |
 |-------------------------|--------------------------------------------|---------|----------|-----------|---------------------------------------------|
 | `doctor`                | :key:Ime zdravnika                         | string  | NOT NULL | ZZZS xlsx | ALL CAPS pretvorjen v `.title()` case. Pri *Ambulantah za neopredeljene* hardcoded |
-| `type`                  | :key:Vrsta zdravnika FK `dict-doctors.csv` | enum    | NOT NULL | ZZZS xlsx |                                             |
-| `id_inst`               | :key:ID, FK na `institutions.csv`          | string  | NULL     |           | zzzsSt iz ZZZS API-ja. Prazen, če se naziv ustanove ne ujema z API-jem |
+| `type`                  | :key:Vrsta zdravnika FK [`dict-doctors.csv`](csv/dict-doctors.csv) | enum    | NOT NULL | ZZZS xlsx |                                             |
+| `id_inst`               | :key:ID, FK na [`institutions.csv`](csv/institutions.csv)          | string  | NULL     |           | zzzsSt iz ZZZS API-ja. Prazen, če se naziv ustanove ne ujema z API-jem |
 | `accepts`               | Ali sprejema nove paciente (y/n)           | enum    | NOT NULL | ZZZS xlsx |                                             |
 | `availability`          | Obseg zaposlitve (delež v tej ambulanti)   | decimal | NOT NULL | ZZZS xlsx |                                             |
 | `load`                  | Glavarinski količnik                       | decimal | NOT NULL | ZZZS xlsx | Preračunan na 100% obseg zaposlitve. Pri *Ambulantah za neopredeljene* število oseb |
