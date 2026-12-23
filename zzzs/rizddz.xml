@@ -2,10 +2,10 @@
 <bpi xmlns="http://zzzs.si/b2b/bpi" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemalocation="http://zzzs.si/b2b/bpi bpi.xsd">
  <posiljka>
   <verzijaposiljke>
-   5097
+   5098
   </verzijaposiljke>
   <datumposiljke>
-   2026-12-22
+   2026-12-23
   </datumposiljke>
   <verzijasheme>
    1.0
@@ -59326,7 +59326,7 @@
     PULMEDICO D.O.O.
    </nazivorganizacijskeenote>
    <ulicaorganizacijskeenote>
-    ZALOŠKA CESTA 69
+    TBILISIJSKA ULICA 59
    </ulicaorganizacijskeenote>
    <postaorganizacijskeenote>
     1000 LJUBLJANA
@@ -80523,6 +80523,74 @@
  </ivzizvajalec>
  <ivzizvajalec>
   <sifraivzizvajalca>
+   765
+  </sifraivzizvajalca>
+  <sifralokacije>
+   2
+  </sifralokacije>
+  <zzzsstevilka>
+   10109551
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    765
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    PREVENTIVNE ZDRAVSTVENE, IZOBRAŽEVALNE IN KULTURNE DEJAVNOST
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA PRIJATELJEVA
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    PRIJATELJEVA ULICA 2
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    1000 LJUBLJANA
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    6
+   </pravnistatussifra>
+   <pravnistatusopis>
+    SAMOSTOJNI PODJETNIK - BREZ AMBULANTE
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    2
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    SPECIALISTIČNA AMBULANTA
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    61
+   </obcinasifra>
+   <obcinanaziv>
+    LJUBLJANA
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   1900-01-01
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    231
+   </sifravzd>
+   <opisvzd>
+    Radiologija v spec. ZunajBolDej
+   </opisvzd>
+   <veljaod>
+    2022-03-22
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
    767
   </sifraivzizvajalca>
   <sifralokacije>
@@ -81058,6 +81126,74 @@
    </opisvzd>
    <veljaod>
     2022-04-05
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   771
+  </sifraivzizvajalca>
+  <sifralokacije>
+   1
+  </sifralokacije>
+  <zzzsstevilka>
+   10108040
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    771
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    GEMED, DRUŽBA ZA ZDRAVSTVENE, DRUGE STORITVE IN SVETOVANJE,
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA TROJIŠKI TRG
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    TROJIŠKI TRG 26
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    2235 SV. TROJICA V SLOV. GORIC
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    2
+   </pravnistatussifra>
+   <pravnistatusopis>
+    GOSPODARSKA DRUŽBA / ZASEBNI ZAVOD
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    1
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    OSNOVNO ZDRAVSTVO
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    204
+   </obcinasifra>
+   <obcinanaziv>
+    SV. TROJICA V SLOV. GORICAH
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   1900-01-01
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    302
+   </sifravzd>
+   <opisvzd>
+    Splošna in družinska medicina
+   </opisvzd>
+   <veljaod>
+    2022-03-23
    </veljaod>
   </vzd>
  </ivzizvajalec>
@@ -85832,6 +85968,74 @@
    </opisvzd>
    <veljaod>
     2022-05-11
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   815
+  </sifraivzizvajalca>
+  <sifralokacije>
+   1
+  </sifralokacije>
+  <zzzsstevilka>
+   10109582
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    815
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    SPECIALISTIČNA ZUNAJBOLNIŠNIČNA ZDRAVSTVENA DEJAVNOST, ANGEL
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA BANIJA
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    BANIJA 4
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    1292 IG
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    6
+   </pravnistatussifra>
+   <pravnistatusopis>
+    SAMOSTOJNI PODJETNIK - BREZ AMBULANTE
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    1
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    OSNOVNO ZDRAVSTVO
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    37
+   </obcinasifra>
+   <obcinanaziv>
+    IG
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   1900-01-01
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    302
+   </sifravzd>
+   <opisvzd>
+    Splošna in družinska medicina
+   </opisvzd>
+   <veljaod>
+    2022-05-16
    </veljaod>
   </vzd>
  </ivzizvajalec>
@@ -214739,10 +214943,10 @@
   </nazivinnaslov>
   <pravnistatus>
    <pravnistatussifra>
-    6
+    5
    </pravnistatussifra>
    <pravnistatusopis>
-    SAMOSTOJNI PODJETNIK - BREZ AMBULANTE
+    SAMOSTOJNI PODJETNIK
    </pravnistatusopis>
   </pravnistatus>
   <tipizvajalca>
@@ -214807,10 +215011,10 @@
   </nazivinnaslov>
   <pravnistatus>
    <pravnistatussifra>
-    6
+    5
    </pravnistatussifra>
    <pravnistatusopis>
-    SAMOSTOJNI PODJETNIK - BREZ AMBULANTE
+    SAMOSTOJNI PODJETNIK
    </pravnistatusopis>
   </pravnistatus>
   <tipizvajalca>
@@ -214875,10 +215079,10 @@
   </nazivinnaslov>
   <pravnistatus>
    <pravnistatussifra>
-    6
+    5
    </pravnistatussifra>
    <pravnistatusopis>
-    SAMOSTOJNI PODJETNIK - BREZ AMBULANTE
+    SAMOSTOJNI PODJETNIK
    </pravnistatusopis>
   </pravnistatus>
   <tipizvajalca>
@@ -214943,10 +215147,10 @@
   </nazivinnaslov>
   <pravnistatus>
    <pravnistatussifra>
-    6
+    5
    </pravnistatussifra>
    <pravnistatusopis>
-    SAMOSTOJNI PODJETNIK - BREZ AMBULANTE
+    SAMOSTOJNI PODJETNIK
    </pravnistatusopis>
   </pravnistatus>
   <tipizvajalca>
@@ -214977,6 +215181,85 @@
    </opisvzd>
    <veljaod>
     2025-08-09
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   2396
+  </sifraivzizvajalca>
+  <sifralokacije>
+   4
+  </sifralokacije>
+  <zzzsstevilka>
+   10110818
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    2396
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    ZOBKARIJA, ANDREJA KRAŠOVEC JERAŠA S.P.
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    PE ZOBKARIJA, ANDREJA KRAŠOVEC JERAŠA S.P.
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    KRANJČEVA ULICA 28
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    1000 LJUBLJANA
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    5
+   </pravnistatussifra>
+   <pravnistatusopis>
+    SAMOSTOJNI PODJETNIK
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    1
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    OSNOVNO ZDRAVSTVO
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    61
+   </obcinasifra>
+   <obcinanaziv>
+    LJUBLJANA
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   2026-10-27
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    402
+   </sifravzd>
+   <opisvzd>
+    Otroško in preventivno zobozdravstvo
+   </opisvzd>
+   <veljaod>
+    2026-10-27
+   </veljaod>
+  </vzd>
+  <vzd>
+   <sifravzd>
+    404
+   </sifravzd>
+   <opisvzd>
+    Splošno zobozdravstvo
+   </opisvzd>
+   <veljaod>
+    2026-10-27
    </veljaod>
   </vzd>
  </ivzizvajalec>
@@ -237734,6 +238017,71 @@
  </ivzizvajalec>
  <ivzizvajalec>
   <sifraivzizvajalca>
+   2689
+  </sifraivzizvajalca>
+  <sifralokacije>
+   0
+  </sifralokacije>
+  <zzzsstevilka>
+   9993341
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    2689
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    RB DIAGNOSTIKA D.O.O.
+   </nazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    MALTEŠKA CESTA 57
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    3313 POLZELA
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    7
+   </pravnistatussifra>
+   <pravnistatusopis>
+    GOSPODARSKA DRUŽBA - BREZ AMBULANTE
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    2
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    SPECIALISTIČNA AMBULANTA
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    173
+   </obcinasifra>
+   <obcinanaziv>
+    POLZELA
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   2026-09-18
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    706
+   </sifravzd>
+   <opisvzd>
+    Urejanje zdr.,iz.,kult., drugih soc.st.
+   </opisvzd>
+   <veljaod>
+    2026-09-18
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
    2691
   </sifraivzizvajalca>
   <sifralokacije>
@@ -238440,10 +238788,10 @@
   </tipizvajalca>
   <obcina>
    <obcinasifra>
-    112
+    25
    </obcinasifra>
    <obcinanaziv>
-    SLOVENJ GRADEC
+    DRAVOGRAD
    </obcinanaziv>
   </obcina>
   <veljaod>
@@ -239985,6 +240333,71 @@
    </opisvzd>
    <veljaod>
     2026-04-29
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   2733
+  </sifraivzizvajalca>
+  <sifralokacije>
+   0
+  </sifralokacije>
+  <zzzsstevilka>
+   9880480
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    2733
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    ICTEHNIKA D.O.O.
+   </nazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    MLAŠKA CESTA 109
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    4000 KRANJ
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    2
+   </pravnistatussifra>
+   <pravnistatusopis>
+    GOSPODARSKA DRUŽBA / ZASEBNI ZAVOD
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    1
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    OSNOVNO ZDRAVSTVO
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    52
+   </obcinasifra>
+   <obcinanaziv>
+    KRANJ
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   2026-12-04
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    714
+   </sifravzd>
+   <opisvzd>
+    Zobotehnika
+   </opisvzd>
+   <veljaod>
+    2026-12-04
    </veljaod>
   </vzd>
  </ivzizvajalec>
@@ -275620,6 +276033,17 @@
     2003-04-01
    </veljaod>
   </vzd>
+  <vzd>
+   <sifravzd>
+    147
+   </sifravzd>
+   <opisvzd>
+    Podaljšano bol.  zdravljenje v BolDej
+   </opisvzd>
+   <veljaod>
+    2026-10-01
+   </veljaod>
+  </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
   <sifraivzizvajalca>
@@ -300515,6 +300939,17 @@
    </opisvzd>
    <veljaod>
     2025-01-01
+   </veljaod>
+  </vzd>
+  <vzd>
+   <sifravzd>
+    254
+   </sifravzd>
+   <opisvzd>
+    Mrliško pregl.služba v spec.ZunajBolDej
+   </opisvzd>
+   <veljaod>
+    2026-12-24
    </veljaod>
   </vzd>
  </ivzizvajalec>
