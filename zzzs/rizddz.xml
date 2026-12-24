@@ -2,10 +2,10 @@
 <bpi xmlns="http://zzzs.si/b2b/bpi" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemalocation="http://zzzs.si/b2b/bpi bpi.xsd">
  <posiljka>
   <verzijaposiljke>
-   5098
+   5099
   </verzijaposiljke>
   <datumposiljke>
-   2026-12-23
+   2026-12-24
   </datumposiljke>
   <verzijasheme>
    1.0
@@ -92335,6 +92335,9 @@
   <veljaod>
    2014-11-20
   </veljaod>
+  <veljado>
+   2026-07-27
+  </veljado>
   <vzd>
    <sifravzd>
     218
@@ -92345,6 +92348,9 @@
    <veljaod>
     2014-11-20
    </veljaod>
+   <veljado>
+    2026-07-27
+   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -146580,6 +146586,9 @@
   <veljaod>
    2023-09-01
   </veljaod>
+  <veljado>
+   2026-07-20
+  </veljado>
   <vzd>
    <sifravzd>
     706
@@ -146590,6 +146599,9 @@
    <veljaod>
     2023-09-01
    </veljaod>
+   <veljado>
+    2026-07-20
+   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -146648,6 +146660,9 @@
   <veljaod>
    2023-09-01
   </veljaod>
+  <veljado>
+   2026-07-20
+  </veljado>
   <vzd>
    <sifravzd>
     218
@@ -146658,6 +146673,9 @@
    <veljaod>
     2023-09-01
    </veljaod>
+   <veljado>
+    2026-07-20
+   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -146716,6 +146734,9 @@
   <veljaod>
    2024-02-27
   </veljaod>
+  <veljado>
+   2026-07-20
+  </veljado>
   <vzd>
    <sifravzd>
     218
@@ -146726,6 +146747,9 @@
    <veljaod>
     2024-02-27
    </veljaod>
+   <veljado>
+    2026-07-20
+   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -204498,6 +204522,9 @@
   <veljaod>
    2025-08-19
   </veljaod>
+  <veljado>
+   2026-12-21
+  </veljado>
   <vzd>
    <sifravzd>
     714
@@ -204508,6 +204535,9 @@
    <veljaod>
     2025-08-19
    </veljaod>
+   <veljado>
+    2026-12-21
+   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -229716,6 +229746,210 @@
  </ivzizvajalec>
  <ivzizvajalec>
   <sifraivzizvajalca>
+   2552
+  </sifraivzizvajalca>
+  <sifralokacije>
+   1
+  </sifralokacije>
+  <zzzsstevilka>
+   10111463
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    2552
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    PSIHIATRIČNE STORITVE IN IZVEDENSTVO, MATEJA STRBAD S.P.
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA PRISTANIŠKA ULICA KOPER
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    PRISTANIŠKA ULICA 47
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    6000 KOPER - CAPODISTRIA
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    5
+   </pravnistatussifra>
+   <pravnistatusopis>
+    SAMOSTOJNI PODJETNIK
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    2
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    SPECIALISTIČNA AMBULANTA
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    50
+   </obcinasifra>
+   <obcinanaziv>
+    KOPER
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   2026-04-10
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    230
+   </sifravzd>
+   <opisvzd>
+    Psihiatrija v spec. ZunajBolDej
+   </opisvzd>
+   <veljaod>
+    2026-04-10
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   2552
+  </sifraivzizvajalca>
+  <sifralokacije>
+   2
+  </sifralokacije>
+  <zzzsstevilka>
+   10112225
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    2552
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    PSIHIATRIČNE STORITVE IN IZVEDENSTVO, MATEJA STRBAD S.P.
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA ULICA ISTRSKEGA ODREDA KOPER
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    ULICA ISTRSKEGA ODREDA 1
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    6000 KOPER - CAPODISTRIA
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    5
+   </pravnistatussifra>
+   <pravnistatusopis>
+    SAMOSTOJNI PODJETNIK
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    2
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    SPECIALISTIČNA AMBULANTA
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    50
+   </obcinasifra>
+   <obcinanaziv>
+    KOPER
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   2026-04-10
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    230
+   </sifravzd>
+   <opisvzd>
+    Psihiatrija v spec. ZunajBolDej
+   </opisvzd>
+   <veljaod>
+    2026-04-10
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   2552
+  </sifraivzizvajalca>
+  <sifralokacije>
+   3
+  </sifralokacije>
+  <zzzsstevilka>
+   10112256
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    2552
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    PSIHIATRIČNE STORITVE IN IZVEDENSTVO, MATEJA STRBAD S.P.
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA TLAKA GORNJI GRAD
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    TLAKA 283342
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    3342 GORNJI GRAD
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    5
+   </pravnistatussifra>
+   <pravnistatusopis>
+    SAMOSTOJNI PODJETNIK
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    2
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    SPECIALISTIČNA AMBULANTA
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    30
+   </obcinasifra>
+   <obcinanaziv>
+    GORNJI GRAD
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   2026-04-10
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    230
+   </sifravzd>
+   <opisvzd>
+    Psihiatrija v spec. ZunajBolDej
+   </opisvzd>
+   <veljaod>
+    2026-04-10
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
    2553
   </sifraivzizvajalca>
   <sifralokacije>
@@ -230927,7 +231161,7 @@
   </organizacijskastruktura>
   <nazivinnaslov>
    <nazivorganizacijskeenote>
-    KATJA PONIKVAR S.P.
+    STATERA CENTER, KATJA PONIKVAR S.P.
    </nazivorganizacijskeenote>
    <ulicaorganizacijskeenote>
     ŠENTJOŠT 17 B
@@ -282931,6 +283165,17 @@
   </vzd>
   <vzd>
    <sifravzd>
+    229
+   </sifravzd>
+   <opisvzd>
+    Pnevmologija v spec. ZunajBolDej
+   </opisvzd>
+   <veljaod>
+    1984-01-01
+   </veljaod>
+  </vzd>
+  <vzd>
+   <sifravzd>
     231
    </sifravzd>
    <opisvzd>
@@ -282938,6 +283183,17 @@
    </opisvzd>
    <veljaod>
     1984-01-01
+   </veljaod>
+  </vzd>
+  <vzd>
+   <sifravzd>
+    249
+   </sifravzd>
+   <opisvzd>
+    Endokr. diab. in tir. v spec.ZunajBolDej
+   </opisvzd>
+   <veljaod>
+    1991-09-12
    </veljaod>
   </vzd>
   <vzd>
@@ -283161,6 +283417,17 @@
    </opisvzd>
    <veljaod>
     2025-01-01
+   </veljaod>
+  </vzd>
+  <vzd>
+   <sifravzd>
+    209
+   </sifravzd>
+   <opisvzd>
+    Interna medicina v spec. ZunajBolDej
+   </opisvzd>
+   <veljaod>
+    2027-01-01
    </veljaod>
   </vzd>
  </ivzizvajalec>
