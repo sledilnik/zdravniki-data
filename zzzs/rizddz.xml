@@ -2,10 +2,10 @@
 <bpi xmlns="http://zzzs.si/b2b/bpi" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemalocation="http://zzzs.si/b2b/bpi bpi.xsd">
  <posiljka>
   <verzijaposiljke>
-   5100
+   5101
   </verzijaposiljke>
   <datumposiljke>
-   2026-12-25
+   2026-12-26
   </datumposiljke>
   <verzijasheme>
    1.0
@@ -26545,7 +26545,7 @@
     DENTALNI LABORATORIJ GRANDA D.O.O.
    </nazivorganizacijskeenote>
    <ulicaorganizacijskeenote>
-    HRVATSKA ULICA 4
+    CESTA XIV. DIVIZIJE 73 A
    </ulicaorganizacijskeenote>
    <postaorganizacijskeenote>
     2000 MARIBOR
@@ -122635,10 +122635,10 @@
     INŠTITUT UMBILICA
    </nazivorganizacijskeenote>
    <ulicaorganizacijskeenote>
-    STARA CESTA 49
+    ZDOLE 29
    </ulicaorganizacijskeenote>
    <postaorganizacijskeenote>
-    1354 HORJUL
+    3260 KOZJE
    </postaorganizacijskeenote>
   </nazivinnaslov>
   <pravnistatus>
@@ -122659,10 +122659,10 @@
   </tipizvajalca>
   <obcina>
    <obcinasifra>
-    162
+    51
    </obcinasifra>
    <obcinanaziv>
-    HORJUL
+    KOZJE
    </obcinanaziv>
   </obcina>
   <veljaod>
