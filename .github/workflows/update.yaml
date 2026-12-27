@@ -67,6 +67,7 @@ jobs:
     - name: "Run update.py"
       env:
         GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+        GEOCODECSV_URL: ${{ secrets.GEOCODECSV_URL }} # optional: geocoding is skipped without it
       run: |
         python update.py 
 

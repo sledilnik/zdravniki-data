@@ -31,3 +31,5 @@ Preparing data for forward geocoding...done in 211ms
 2021/11/29 20:25:01 Geocoding error: no street or city "NOVI TRG" with number 999 in postal area 8000
 2021/11/29 20:25:01 Geocoded 99.91% (1154/1155) addresses in 6.81717ms. 1 errors.
 ```
+
+Where the `geocode` tool is not installed, [`update.py`](../update.py) sends the same file to the geocoding REST service configured in `GEOCODECSV_URL` (`POST /geocodecsv`, with the options above as query parameters) and stores its answer, which is the file the tool would write.

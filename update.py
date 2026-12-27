@@ -8,6 +8,7 @@ import os
 import glob
 import pandas as pd
 import subprocess
+import shutil
 import sheet2csv
 import hashlib,time
 from dotenv import load_dotenv
@@ -17,6 +18,8 @@ import email.utils
 
 load_dotenv()
 GOOGLE_API_KEY = os.environ["GOOGLE_API_KEY"]
+# Optional: full URL of the geocodecsv REST endpoint, used when the geocode tool is not installed.
+GEOCODECSV_URL = os.environ.get("GEOCODECSV_URL", "").strip()
 SHEET_OVERRIDES = "1gsIkUsvO-2_atHTsU9UcH2q69Js9PuvskTbtuY3eEWQ"
 RANGE_OVERRIDES = "Overrides!A1:AA"
 
@@ -274,6 +277,69 @@ def append_overrides():
     overrides.groupby(['note_override','accepts_override'])['accepts_override'].count().to_csv('csv/stats-overrides-accepts.csv')
 
 
+def geocode_csv(infile, outfile, zipCol, addressCol, cityCol=None):
+    """Geocode infile into outfile: with the local geocode tool if installed,
+    otherwise with the REST service at GEOCODECSV_URL. If neither is available
+    or the service fails, outfile is left as it is."""
+    cols = {"zipCol": zipCol, "addressCol": addressCol}
+    if cityCol is not None:
+        cols["cityCol"] = cityCol
+
+    if shutil.which("geocode"):
+        args = ["geocode", "csv", "--in", infile, "--out", outfile]
+        for name, col in cols.items():
+            args += [f"--{name}", str(col)]
+        subprocess.run(args + ["--appendAll"])
+        return
+
+    if not GEOCODECSV_URL:
+        print("geocode not found and GEOCODECSV_URL not set, skipping.")
+        return
+
+    with open(infile, "rb") as f:
+        body = f.read()
+
+    # The messages below must not contain the URL: it is a secret.
+    print(f"geocode not found, geocoding {infile} with the REST service.")
+    attempts = 3
+    for attempt in range(1, attempts + 1):
+        try:
+            # The body is the file itself: the service refuses a form upload.
+            r = requests.post(
+                GEOCODECSV_URL,
+                params={**cols, "appendAll": "true"},
+                data=body,
+                headers={"Content-Type": "text/csv"},
+                timeout=(10, 60),
+            )
+        except requests.RequestException as e:
+            print(f"::warning::Geocoding {infile} failed ({type(e).__name__}), keeping existing {outfile}.")
+            return
+        if r.status_code != 503 or attempt == attempts:
+            break
+        try:
+            delay = min(max(int(r.headers.get("Retry-After", "")), 1), 30)
+        except ValueError:
+            delay = 5
+        print(f"Geocoding service is not ready (503), retrying in {delay} s.")
+        time.sleep(delay)
+
+    if r.status_code != 200:
+        reason = r.text.strip().splitlines()[0][:200] if r.text.strip() else ""
+        print(f"::warning::Geocoding {infile} failed (HTTP {r.status_code} {reason}), keeping existing {outfile}.")
+        return
+
+    # A 200 that is not the geocoded file (e.g. a proxy's page) must not replace good data.
+    header = body.splitlines()[0] if body else b""
+    if not r.headers.get("Content-Type", "").startswith("text/csv") or not header or not r.content.startswith(header):
+        print(f"::warning::Geocoding {infile} returned an unexpected answer, keeping existing {outfile}.")
+        return
+
+    with open(outfile, "wb") as f:
+        f.write(r.content)
+    print(f"Geocoded {max(len(r.content.splitlines()) - 1, 0)} rows into {outfile}.")
+
+
 def geocode_addresses():
     xlsxAddresses = pd.read_csv('csv/institutions.csv', usecols=['city','address']).rename(columns={'city':'postZZZS','address':'addressZZZS'})
     apiAddresses = pd.read_csv('zzzs/institutions-all.csv', usecols=['posta','naslov']).rename(columns={'posta':'postZZZS','naslov':'addressZZZS'})
@@ -288,10 +354,7 @@ def geocode_addresses():
 
     addresses.to_csv('gurs/addresses-zzzs.csv')
 
-    try:
-        subprocess.run(["geocode", "csv", "--in", "gurs/addresses-zzzs.csv", "--out", "gurs/addresses.csv", "--zipCol", "1", "--addressCol", "2", "--appendAll"])
-    except FileNotFoundError:
-        print("geocode not found, skipping.")
+    geocode_csv("gurs/addresses-zzzs.csv", "gurs/addresses.csv", zipCol=1, addressCol=2)
 
     addresses = pd.read_csv('csv/doctors.csv', usecols=['post', 'address', 'city']).rename(columns={'post':'postOver', 'address':'addressOver', 'city':'cityOver'}).dropna(subset=['postOver','addressOver'])
     addresses.sort_values(by=['postOver', 'addressOver', 'cityOver'], inplace=True)
@@ -299,10 +362,7 @@ def geocode_addresses():
     addresses.set_index(['postOver', 'addressOver', 'cityOver'], inplace=True)
     addresses.to_csv('gurs/addresses-overrides.csv')
 
-    try:
-        subprocess.run(["geocode", "csv", "--in", "gurs/addresses-overrides.csv", "--out", "gurs/addresses-overrides-geocoded.csv", "--zipCol", "1", "--addressCol", "2", "--cityCol", "3", "--appendAll"])
-    except FileNotFoundError:
-        print("geocode not found, skipping.")
+    geocode_csv("gurs/addresses-overrides.csv", "gurs/addresses-overrides-geocoded.csv", zipCol=1, addressCol=2, cityCol=3)
 
 
 def add_gurs_geodata():
