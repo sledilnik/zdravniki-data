@@ -9,6 +9,8 @@ import glob
 import pandas as pd
 import subprocess
 import shutil
+import csv
+import io
 import sheet2csv
 import hashlib,time
 from dotenv import load_dotenv
@@ -277,6 +279,48 @@ def append_overrides():
     overrides.groupby(['note_override','accepts_override'])['accepts_override'].count().to_csv('csv/stats-overrides-accepts.csv')
 
 
+# Columns of a geocoded file that add_gurs_geodata() reads.
+GEOCODED_COLUMNS = ['lat', 'lon', 'street', 'housenumber', 'housenumberAppendix', 'city', 'municipalityPart', 'municipality', 'zipCode', 'zipName']
+
+
+def geocoded_csv_problem(source, geocoded):
+    """Say why geocoded is not the complete geocoded copy of source (both bytes
+    of a CSV file), or return None if it is: the same rows in the same order,
+    each followed by the geocoding columns. A row that could not be geocoded
+    has those columns empty and is valid."""
+    try:
+        src = list(csv.reader(io.StringIO(source.decode("utf-8"), newline="")))
+        out = list(csv.reader(io.StringIO(geocoded.decode("utf-8"), newline="")))
+    except (UnicodeDecodeError, csv.Error) as e:
+        return f"not a readable CSV ({type(e).__name__})"
+    if not src:
+        return "the input has no header"
+    if not out:
+        return "it is empty"
+    if not geocoded.endswith(b"\n"):
+        return "the last row is cut off"
+
+    keys = len(src[0])
+    header = out[0]
+    if header[:keys] != src[0]:
+        return "the header does not start with the input's columns"
+    missing = [c for c in GEOCODED_COLUMNS if c not in header[keys:]]
+    if missing:
+        return "missing columns: " + ", ".join(missing)
+    if len(out) != len(src):
+        return f"{len(out) - 1} rows for {len(src) - 1} addresses"
+    for n, (s, o) in enumerate(zip(src[1:], out[1:]), start=2):
+        if len(o) != len(header):
+            return f"line {n} has {len(o)} columns, the header has {len(header)}"
+        if o[:keys] != s:
+            return f"line {n} is not the address on line {n} of the input"
+
+    lat, lon = (keys + header[keys:].index(c) for c in ('lat', 'lon'))
+    if len(out) > 1 and not any(o[lat] and o[lon] for o in out[1:]):
+        return "no address has coordinates"
+    return None
+
+
 def geocode_csv(infile, outfile, zipCol, addressCol, cityCol=None):
     """Geocode infile into outfile: with the local geocode tool if installed,
     otherwise with the REST service at GEOCODECSV_URL. If neither is available
@@ -329,10 +373,14 @@ def geocode_csv(infile, outfile, zipCol, addressCol, cityCol=None):
         print(f"::warning::Geocoding {infile} failed (HTTP {r.status_code} {reason}), keeping existing {outfile}.")
         return
 
-    # A 200 that is not the geocoded file (e.g. a proxy's page) must not replace good data.
-    header = body.splitlines()[0] if body else b""
-    if not r.headers.get("Content-Type", "").startswith("text/csv") or not header or not r.content.startswith(header):
-        print(f"::warning::Geocoding {infile} returned an unexpected answer, keeping existing {outfile}.")
+    # A 200 must not replace good data unless it is the whole geocoded file: a proxy's
+    # page, the input sent back, or a part of the file would lose addresses downstream.
+    if not r.headers.get("Content-Type", "").startswith("text/csv"):
+        problem = "it is not text/csv"
+    else:
+        problem = geocoded_csv_problem(body, r.content)
+    if problem:
+        print(f"::warning::Geocoding {infile} returned an unusable answer ({problem}), keeping existing {outfile}.")
         return
 
     with open(outfile, "wb") as f:
