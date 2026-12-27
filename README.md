@@ -31,7 +31,7 @@ flowchart TD
         srcBook["<a href='https://api.zzzs.si/lokacijeOC/LokacijeZdrDelavcevOC.xlsx'>ZZZS: lokacije zdravstvenih delavcev (xlsx)</a>"]
         srcRiz["<a href='https://api.zzzs.si/ZZZS/pao/bpi.nsf/index'>ZZZS: RIZDDZ (bpi.zip)</a>"]
         srcSheet["Google Sheet: Overrides"]
-        srcRn["<a href='https://podatki.gov.si/dataset/register-naslovov'>GURS Register naslovov</a> (<a href='https://github.com/sledilnik/zdravniki-data/blob/main/gurs/README.md'>orodje geocode</a>)"]
+        srcRn["<a href='https://podatki.gov.si/dataset/register-naslovov'>GURS Register naslovov</a> (<a href='https://github.com/sledilnik/zdravniki-data/blob/main/gurs/README.md'>orodje geocode</a> ali spletna storitev)"]
     end
 
     subgraph surovo["<a href='https://github.com/sledilnik/zdravniki-data/tree/main/zzzs'>zzzs/</a> – surovi podatki"]
@@ -113,7 +113,7 @@ flowchart TD
 * Zdravnik dobi `id_inst` samo prek ujemanja naziva ustanove iz xlsx z nazivom v API-ju ali z ročnim vnosom v [`missing_zzzsid`](update.py). Brez ujemanja pristane v [`doctors-without-institution.csv`](csv/doctors-without-institution.csv).
 * Uporabi se najnovejši xlsx vsake od skupin `zdravniki`, `zobozdravniki`, `ginekologi` in `v-dodatnih-ambulantah`.
 * [`rizddz.xml`](zzzs/rizddz.xml) se samo arhivira; [`institutions-all.csv`](zzzs/institutions-all.csv) in [`address-book.csv`](csv/address-book.csv) prispevata le naslove za geokodiranje.
-* Če orodje [`geocode`](gurs/README.md) ni nameščeno (workflow ga ne namešča), se geokodiranje preskoči in se uporabita obstoječi datoteki v [`gurs/`](gurs/).
+* Če orodje [`geocode`](gurs/README.md) ni nameščeno (workflow ga ne namešča), naslove geokodira spletna storitev na naslovu iz skrivnosti `GEOCODECSV_URL`. Če ta ni nastavljena ali storitev ne odgovori, se geokodiranje preskoči in se uporabita obstoječi datoteki v [`gurs/`](gurs/).
 * Ob spremembi vsebine se zapišeta [`csv/doctors.csv.timestamp`](csv/doctors.csv.timestamp) in [`csv/institutions.csv.timestamp`](csv/institutions.csv.timestamp).
 * Spletno mesto [zdravniki.sledilnik.org](https://zdravniki.sledilnik.org) (koda v [sledilnik/zdravniki](https://github.com/sledilnik/zdravniki)) bere [`doctors.csv`](csv/doctors.csv), [`institutions.csv`](csv/institutions.csv) in obe datoteki `.timestamp` neposredno z veje `main`, zato so spremembe po commitu bota vidne ob naslednjem nalaganju strani. Že odprta stran podatkov ne osveži sama, `raw.githubusercontent.com` pa jih predpomni do 5 minut. Prijave prek »Sporoči napako« pošilja z Google obrazcem v list Form Responses 1 iste preglednice. V list Overrides, ki ga bere [`update.py`](update.py), jih po ročnem pregledu prepiše urednik; prijava se torej ne objavi samodejno.
 * [Zenodo](https://doi.org/10.5281/zenodo.10935172) arhivira celoten repozitorij ob vsaki [izdaji](https://github.com/sledilnik/zdravniki-data/releases), zato v diagramu nima puščic. To je arhiv, ne sprotni odjemalec.

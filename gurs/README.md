@@ -29,3 +29,5 @@ $ geocode csv --in addresses-zzzs.csv --out addresses.csv --zipCol 1 --addressCo
 INF Loading address data source="Register of addresses, GURS" from=embedded date=2026-12-26T06:26:12.000+01:00 age=30h35m38s
 INF Geocoded CSV successRate=98.84% success=1362 total=1378 errors=16 time=551.980917ms inputFile=addresses-zzzs.csv outputFile=addresses.csv
 ```
+
+Where the `geocode` tool is not installed, [`update.py`](../update.py) sends the same file to the geocoding REST service configured in `GEOCODECSV_URL` (`POST /geocodecsv`, with the options above as query parameters) and stores its answer, which is the file the tool would write.
