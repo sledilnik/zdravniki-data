@@ -31,7 +31,7 @@ flowchart TD
         srcBook["<a href='https://api.zzzs.si/lokacijeOC/LokacijeZdrDelavcevOC.xlsx'>ZZZS: lokacije zdravstvenih delavcev (xlsx)</a>"]
         srcRiz["<a href='https://api.zzzs.si/ZZZS/pao/bpi.nsf/index'>ZZZS: RIZDDZ (bpi.zip)</a>"]
         srcSheet["Google Sheet: Overrides"]
-        srcRpe["<a href='https://podatki.gov.si/dataset/register-prostorskih-enot'>GURS RPE</a> (<a href='https://github.com/sledilnik/zdravniki-data/blob/main/gurs/README.md'>orodje geocode</a>)"]
+        srcRn["<a href='https://podatki.gov.si/dataset/register-naslovov'>GURS Register naslovov</a> (<a href='https://github.com/sledilnik/zdravniki-data/blob/main/gurs/README.md'>orodje geocode</a>)"]
     end
 
     subgraph surovo["<a href='https://github.com/sledilnik/zdravniki-data/tree/main/zzzs'>zzzs/</a> – surovi podatki"]
@@ -87,7 +87,7 @@ flowchart TD
     overrides -->|"naslovi iz popravkov"| geocode
     rawAll -->|"naslovi"| geocode
     outBook -->|"naslovi"| geocode
-    srcRpe --> geocode
+    srcRn --> geocode
     geocode --> geoInst
     geocode --> geoOver
 
@@ -149,7 +149,7 @@ flowchart TD
 
 ### GURS
 
-* :white_check_mark: [Register Prostorskih Enot (RPE)](https://podatki.gov.si/dataset/register-prostorskih-enot)
+* :white_check_mark: [Register naslovov](https://podatki.gov.si/dataset/register-naslovov) (prenos podatkov: [Javni geodetski podatki](https://ipi.eprostor.gov.si/jgp/data))
   * Extract saved to [gurs/addresses.csv](gurs/addresses.csv)
   * Description [gurs/README.md](gurs/README.md)
 
@@ -268,49 +268,49 @@ erDiagram
 
 Struktura datoteke [institutions.csv](csv/institutions.csv):
 
-| Stolpec            | Pomen                                 | Tip     | NULL?    | Vir                 | Opomba                                      |
-|--------------------|---------------------------------------|---------|----------|---------------------|---------------------------------------------|
-| `id_inst`          | :key:ID                               | string  | NOT NULL | ZZZS API            | zzzsSt iz ZZZS API-ja (ali nadomestek). Ni vedno enoličen: več enot ali naslovov istega izvajalca |
-| `zzzsSt`           | ZZZS ID                               | int     | NULL     | ZZZS API            | Nekateri vnosi ga še nimajo                 |
-| `name`             | Ime inštitucije                       | string  | NOT NULL | NIJZ xlsx           |                                             |
-| `unit`             | ZZZS enota                            | string  | NOT NULL | NIJZ xlsx           | ni uporabljen, bo verjetno opuščen          |
-| `address`          | Naslov sedeža inštitucije             | string  | NOT NULL | NIJZ xlsx, GURS RPE | Ulični naslov. Iz RPE če geocoding uspe, sicer iz xlsx |
-| `post`             | Pošta sedeža inštitucije              | string  | NOT NULL | NIJZ xlsx, GURS RPE | Poštna številka in naziv poštnega okoliše. Iz RPE če geocoding uspe, sicer iz xlsx |
-| `city`             | Naselje sedeža inštitucije            | string  | NULL     | GURS RPE            | Ime naselja, če geocoding uspe              |
-| `municipalityPart` | Del občine sedeža inštitucije         | string  | NULL     | GURS RPE            | Mestna, vaška četrt, krajevna skupnost, če geocoding uspe |
-| `municipality`     | Občina sedeža inštitucije             | string  | NOT NULL | GURS RPE            | Bi šlo lahko v šifrant, če geocoding uspe, sicer "???"    |
-| `lat`              | Geografska širina sedeža inštitucije  | decimal | NULL     | GURS RPE            | 5 decimalk, cca 1m natančnost, če geocoding uspe          |
-| `lon`              | Geografska dolžina sedeža inštitucije | decimal | NULL     | GURS RPE            | 5 decimalk, cca 1m natančnost, če geocoding uspe          |
-| `phone`            | Telefon sedeža inštitucije            | string  | NULL     | ZZZS API            | Lahko jih je več, ločenih z vejicami        |
-| `website`          | Spletno mesto sedeža inštitucije      | string  | NULL     | ZZZS API            | Lahko jih je več, ločenih z vejicami        |
+| Stolpec            | Pomen                                 | Tip     | NULL?    | Vir                               | Opomba                                      |
+|--------------------|---------------------------------------|---------|----------|-----------------------------------|---------------------------------------------|
+| `id_inst`          | :key:ID                               | string  | NOT NULL | ZZZS API                          | zzzsSt iz ZZZS API-ja (ali nadomestek). Ni vedno enoličen: več enot ali naslovov istega izvajalca |
+| `zzzsSt`           | ZZZS ID                               | int     | NULL     | ZZZS API                          | Nekateri vnosi ga še nimajo                 |
+| `name`             | Ime inštitucije                       | string  | NOT NULL | NIJZ xlsx                         |                                             |
+| `unit`             | ZZZS enota                            | string  | NOT NULL | NIJZ xlsx                         | ni uporabljen, bo verjetno opuščen          |
+| `address`          | Naslov sedeža inštitucije             | string  | NOT NULL | NIJZ xlsx, GURS Register naslovov | Ulični naslov. Iz Registra naslovov če geocoding uspe, sicer iz xlsx |
+| `post`             | Pošta sedeža inštitucije              | string  | NOT NULL | NIJZ xlsx, GURS Register naslovov | Poštna številka in naziv poštnega okoliše. Iz Registra naslovov če geocoding uspe, sicer iz xlsx |
+| `city`             | Naselje sedeža inštitucije            | string  | NULL     | GURS Register naslovov            | Ime naselja, če geocoding uspe              |
+| `municipalityPart` | Del občine sedeža inštitucije         | string  | NULL     | GURS Register naslovov            | Mestna, vaška četrt, krajevna skupnost, če geocoding uspe |
+| `municipality`     | Občina sedeža inštitucije             | string  | NOT NULL | GURS Register naslovov            | Bi šlo lahko v šifrant, če geocoding uspe, sicer "???"    |
+| `lat`              | Geografska širina sedeža inštitucije  | decimal | NULL     | GURS Register naslovov            | 5 decimalk, cca 1m natančnost, če geocoding uspe          |
+| `lon`              | Geografska dolžina sedeža inštitucije | decimal | NULL     | GURS Register naslovov            | 5 decimalk, cca 1m natančnost, če geocoding uspe          |
+| `phone`            | Telefon sedeža inštitucije            | string  | NULL     | ZZZS API                          | Lahko jih je več, ločenih z vejicami        |
+| `website`          | Spletno mesto sedeža inštitucije      | string  | NULL     | ZZZS API                          | Lahko jih je več, ločenih z vejicami        |
 
 ### Zdravniki
 
 Struktura datoteke [doctors.csv](csv/doctors.csv):
 
-| Stolpec                 | Pomen                                      | Tip     | NULL?    | Vir       | Opomba                                      |
-|-------------------------|--------------------------------------------|---------|----------|-----------|---------------------------------------------|
-| `doctor`                | :key:Ime zdravnika                         | string  | NOT NULL | ZZZS xlsx | ALL CAPS pretvorjen v `.title()` case. Pri *Ambulantah za neopredeljene* hardcoded |
-| `type`                  | :key:Vrsta zdravnika FK [`dict-doctors.csv`](csv/dict-doctors.csv) | enum    | NOT NULL | ZZZS xlsx |                                             |
-| `id_inst`               | :key:ID, FK na [`institutions.csv`](csv/institutions.csv)          | string  | NULL     |           | zzzsSt iz ZZZS API-ja. Prazen, če se naziv ustanove ne ujema z API-jem |
-| `accepts`               | Ali sprejema nove paciente (y/n)           | enum    | NOT NULL | ZZZS xlsx |                                             |
-| `availability`          | Obseg zaposlitve (delež v tej ambulanti)   | decimal | NOT NULL | ZZZS xlsx |                                             |
-| `load`                  | Glavarinski količnik                       | decimal | NOT NULL | ZZZS xlsx | Preračunan na 100% obseg zaposlitve. Pri *Ambulantah za neopredeljene* število oseb |
-| `date_override`         | Datum popravka preko Sporoči napako        | date    | NULL     | ReportErr |                                             |
-| `note_override`         | Opomba popravka za prikaz                  | string  | NULL     | ReportErr |                                             |
-| `accepts_override`      | Popravek: sprejema paciente                | enum    | NULL     | ReportErr |                                             |
-| `availability_override` | Popravek: obseg zaposlitve/delež v amb.    | decimal | NULL     | ReportErr |                                             |
-| `phone`                 | Telefon ambulante                          | string  | NULL     | ReportErr | Lahko jih je več, ločenih z vejicami        |
-| `website`               | Spletno mesto ambulante/inštitucije        | string  | NULL     | ReportErr | Lahko jih je več, ločenih z vejicami        |
-| `email`                 | E-pošta ambulante                          | string  | NULL     | ReportErr |                                             |
-| `orderform`             | Spletni naslov za naročanje                | string  | NULL     | ReportErr |                                             |
-| `address`               | Naslov ambulante                           | string  | NULL     | ReportErr, GURS RPE | Ulični naslov. Iz RPE če geocoding uspe, sicer iz GSheeta |
-| `post`                  | Pošta ambulante                            | string  | NULL     | ReportErr, GURS RPE | Poštna številka in naziv poštnega okoliše. Iz RPE če geocoding uspe, sicer iz GSheeta |
-| `city`                  | Naselje ambulante                          | string  | NULL     | GURS RPE  | Ime naselja, če geocoding uspe, sicer iz GSheeta |
-| `municipalityPart`      | Del občine ambulante                       | string  | NULL     | GURS RPE  | Mestna, vaška četrt, krajevna skupnost      |
-| `municipality`          | Občina ambulante                           | string  | NULL     | GURS RPE  | Bi šlo lahko v šifrant, če geocoding uspe, sicer "???" |
-| `lat`                   | Geografska širina ambulante                | decimal | NULL     | GURS RPE  | 5 decimalk, cca 1m natančnost               |
-| `lon`                   | Geografska dolžina ambulante               | decimal | NULL     | GURS RPE  | 5 decimalk, cca 1m natančnost               |
+| Stolpec                 | Pomen                                      | Tip     | NULL?    | Vir                               | Opomba                                      |
+|-------------------------|--------------------------------------------|---------|----------|-----------------------------------|---------------------------------------------|
+| `doctor`                | :key:Ime zdravnika                         | string  | NOT NULL | ZZZS xlsx                         | ALL CAPS pretvorjen v `.title()` case. Pri *Ambulantah za neopredeljene* hardcoded |
+| `type`                  | :key:Vrsta zdravnika FK [`dict-doctors.csv`](csv/dict-doctors.csv) | enum    | NOT NULL | ZZZS xlsx                         |                                             |
+| `id_inst`               | :key:ID, FK na [`institutions.csv`](csv/institutions.csv)          | string  | NULL     |                                   | zzzsSt iz ZZZS API-ja. Prazen, če se naziv ustanove ne ujema z API-jem |
+| `accepts`               | Ali sprejema nove paciente (y/n)           | enum    | NOT NULL | ZZZS xlsx                         |                                             |
+| `availability`          | Obseg zaposlitve (delež v tej ambulanti)   | decimal | NOT NULL | ZZZS xlsx                         |                                             |
+| `load`                  | Glavarinski količnik                       | decimal | NOT NULL | ZZZS xlsx                         | Preračunan na 100% obseg zaposlitve. Pri *Ambulantah za neopredeljene* število oseb |
+| `date_override`         | Datum popravka preko Sporoči napako        | date    | NULL     | ReportErr                         |                                             |
+| `note_override`         | Opomba popravka za prikaz                  | string  | NULL     | ReportErr                         |                                             |
+| `accepts_override`      | Popravek: sprejema paciente                | enum    | NULL     | ReportErr                         |                                             |
+| `availability_override` | Popravek: obseg zaposlitve/delež v amb.    | decimal | NULL     | ReportErr                         |                                             |
+| `phone`                 | Telefon ambulante                          | string  | NULL     | ReportErr                         | Lahko jih je več, ločenih z vejicami        |
+| `website`               | Spletno mesto ambulante/inštitucije        | string  | NULL     | ReportErr                         | Lahko jih je več, ločenih z vejicami        |
+| `email`                 | E-pošta ambulante                          | string  | NULL     | ReportErr                         |                                             |
+| `orderform`             | Spletni naslov za naročanje                | string  | NULL     | ReportErr                         |                                             |
+| `address`               | Naslov ambulante                           | string  | NULL     | ReportErr, GURS Register naslovov | Ulični naslov. Iz Registra naslovov če geocoding uspe, sicer iz GSheeta |
+| `post`                  | Pošta ambulante                            | string  | NULL     | ReportErr, GURS Register naslovov | Poštna številka in naziv poštnega okoliše. Iz Registra naslovov če geocoding uspe, sicer iz GSheeta |
+| `city`                  | Naselje ambulante                          | string  | NULL     | GURS Register naslovov            | Ime naselja, če geocoding uspe, sicer iz GSheeta |
+| `municipalityPart`      | Del občine ambulante                       | string  | NULL     | GURS Register naslovov            | Mestna, vaška četrt, krajevna skupnost      |
+| `municipality`          | Občina ambulante                           | string  | NULL     | GURS Register naslovov            | Bi šlo lahko v šifrant, če geocoding uspe, sicer "???" |
+| `lat`                   | Geografska širina ambulante                | decimal | NULL     | GURS Register naslovov            | 5 decimalk, cca 1m natančnost               |
+| `lon`                   | Geografska dolžina ambulante               | decimal | NULL     | GURS Register naslovov            | 5 decimalk, cca 1m natančnost               |
 
 Popravki preko ReportErr se uvozijo iz [overrides.csv](csv/overrides.csv).
 
