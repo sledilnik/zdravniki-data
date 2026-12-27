@@ -284,11 +284,20 @@ def append_overrides():
 GEOCODED_COLUMNS = ['lat', 'lon', 'street', 'housenumber', 'housenumberAppendix', 'city', 'municipalityPart', 'municipality', 'zipCode', 'zipName']
 
 
+DECIMAL_NUMBER = re.compile(r"-?[0-9]+(\.[0-9]+)?")
+
+
+def is_coordinate(text, limit):
+    """Whether text is a plain decimal number of degrees within -limit..limit."""
+    return bool(DECIMAL_NUMBER.fullmatch(text)) and abs(float(text)) <= limit
+
+
 def geocoded_csv_problem(source, geocoded):
     """Say why geocoded is not the complete geocoded copy of source (both bytes
     of a CSV file), or return None if it is: the same rows in the same order,
     each followed by the geocoding columns. A row that could not be geocoded
-    has those columns empty and is valid."""
+    has lat and lon empty and is valid; any other row must have a latitude and
+    a longitude, and at least one row must."""
     try:
         src = list(csv.reader(io.StringIO(source.decode("utf-8"), newline="")))
         # strict: the default reader accepts a quoted field that is never closed, which pandas then refuses.
@@ -318,7 +327,15 @@ def geocoded_csv_problem(source, geocoded):
             return f"line {n} is not the address on line {n} of the input"
 
     lat, lon = (keys + header[keys:].index(c) for c in ('lat', 'lon'))
-    if len(out) > 1 and not any(o[lat] and o[lon] for o in out[1:]):
+    located = 0
+    for n, o in enumerate(out[1:], start=2):
+        if not o[lat] and not o[lon]:
+            continue  # an address that could not be geocoded
+        # Anything else than numbers, e.g. an error text, would be copied into the published files.
+        if not is_coordinate(o[lat], 90) or not is_coordinate(o[lon], 180):
+            return f"line {n} has no valid latitude and longitude"
+        located += 1
+    if len(out) > 1 and not located:
         return "no address has coordinates"
     return None
 
@@ -332,8 +349,21 @@ def store_geocoded(infile, outfile, source, geocoded):
     if problem:
         print(f"::warning::Geocoding {infile} gave an unusable file ({problem}), keeping existing {outfile}.")
         return
-    with open(outfile, "wb") as f:
-        f.write(geocoded)
+
+    # Written beside outfile and then moved over it, so that a write that fails (e.g. a
+    # full disk) cannot leave a part of the file. The name starts with a dot: git ignores it.
+    tmpfile = os.path.join(os.path.dirname(outfile), f".{os.path.basename(outfile)}.tmp")
+    try:
+        with open(tmpfile, "wb") as f:
+            f.write(geocoded)
+        os.replace(tmpfile, outfile)
+    except OSError as e:
+        try:
+            os.remove(tmpfile)
+        except OSError:
+            pass
+        print(f"::warning::Writing {outfile} failed ({type(e).__name__}), keeping the existing file.")
+        return
     print(f"Geocoded {max(len(geocoded.splitlines()) - 1, 0)} rows into {outfile}.")
 
 
