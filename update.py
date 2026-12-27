@@ -290,7 +290,8 @@ def geocoded_csv_problem(source, geocoded):
     has those columns empty and is valid."""
     try:
         src = list(csv.reader(io.StringIO(source.decode("utf-8"), newline="")))
-        out = list(csv.reader(io.StringIO(geocoded.decode("utf-8"), newline="")))
+        # strict: the default reader accepts a quoted field that is never closed, which pandas then refuses.
+        out = list(csv.reader(io.StringIO(geocoded.decode("utf-8"), newline=""), strict=True))
     except (UnicodeDecodeError, csv.Error) as e:
         return f"not a readable CSV ({type(e).__name__})"
     if not src:
