@@ -31,7 +31,7 @@ flowchart TD
         srcBook["<a href='https://api.zzzs.si/lokacijeOC/LokacijeZdrDelavcevOC.xlsx'>ZZZS: lokacije zdravstvenih delavcev (xlsx)</a>"]
         srcRiz["<a href='https://api.zzzs.si/ZZZS/pao/bpi.nsf/index'>ZZZS: RIZDDZ (bpi.zip)</a>"]
         srcSheet["Google Sheet: Overrides"]
-        srcRpe["<a href='https://podatki.gov.si/dataset/register-prostorskih-enot'>GURS RPE</a> (<a href='https://github.com/sledilnik/zdravniki-data/blob/main/gurs/README.md'>orodje geocode</a>)"]
+        srcRpe["<a href='https://podatki.gov.si/dataset/register-prostorskih-enot'>GURS RPE</a> (<a href='https://github.com/sledilnik/zdravniki-data/blob/main/gurs/README.md'>orodje geocode</a> ali spletna storitev)"]
     end
 
     subgraph surovo["<a href='https://github.com/sledilnik/zdravniki-data/tree/main/zzzs'>zzzs/</a> – surovi podatki"]
