@@ -149,7 +149,7 @@ flowchart TD
 
 ### GURS
 
-* :white_check_mark: [Register naslovov](https://podatki.gov.si/dataset/register-naslovov)
+* :white_check_mark: [Register naslovov](https://podatki.gov.si/dataset/register-naslovov) (prenos podatkov: [Javni geodetski podatki](https://ipi.eprostor.gov.si/jgp/data))
   * Extract saved to [gurs/addresses.csv](gurs/addresses.csv)
   * Description [gurs/README.md](gurs/README.md)
 

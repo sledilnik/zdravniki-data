@@ -1,6 +1,6 @@
 # GURS - extract of Address Register (Register naslovov)
 
-[Register naslovov](https://podatki.gov.si/dataset/register-naslovov)
+[Register naslovov](https://podatki.gov.si/dataset/register-naslovov) (prenos podatkov: [Javni geodetski podatki](https://ipi.eprostor.gov.si/jgp/data))
 
 Struktura datoteke [addresses.csv](addresses.csv):
 
