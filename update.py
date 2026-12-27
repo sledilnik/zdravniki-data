@@ -9,6 +9,7 @@ import glob
 import pandas as pd
 import subprocess
 import shutil
+import tempfile
 import csv
 import io
 import sheet2csv
@@ -322,32 +323,59 @@ def geocoded_csv_problem(source, geocoded):
     return None
 
 
+def store_geocoded(infile, outfile, source, geocoded):
+    """Write geocoded (bytes) to outfile if it is the complete geocoded copy of
+    source, the bytes of infile; otherwise warn and leave outfile as it is.
+    The input given back, a part of the file or a malformed one must not
+    replace good data: addresses would be lost downstream."""
+    problem = geocoded_csv_problem(source, geocoded)
+    if problem:
+        print(f"::warning::Geocoding {infile} gave an unusable file ({problem}), keeping existing {outfile}.")
+        return
+    with open(outfile, "wb") as f:
+        f.write(geocoded)
+    print(f"Geocoded {max(len(geocoded.splitlines()) - 1, 0)} rows into {outfile}.")
+
+
 def geocode_csv(infile, outfile, zipCol, addressCol, cityCol=None):
     """Geocode infile into outfile: with the local geocode tool if installed,
-    otherwise with the REST service at GEOCODECSV_URL. If neither is available
-    or the service fails, outfile is left as it is."""
+    otherwise with the REST service at GEOCODECSV_URL. Either way outfile is
+    replaced only by a complete geocoded file (see store_geocoded); if neither
+    is available or the geocoding fails, outfile is left as it is."""
     cols = {"zipCol": zipCol, "addressCol": addressCol}
     if cityCol is not None:
         cols["cityCol"] = cityCol
 
+    with open(infile, "rb") as f:
+        source = f.read()
+
     why = "geocode not found"
     if shutil.which("geocode"):
-        args = ["geocode", "csv", "--in", infile, "--out", outfile]
-        for name, col in cols.items():
-            args += [f"--{name}", str(col)]
-        try:
-            subprocess.run(args + ["--appendAll"])
-            return
-        except OSError as e:
-            # Found, but it cannot be started (e.g. built for another system): go on as if it was not installed.
-            why = f"geocode could not be started ({type(e).__name__})"
+        # The tool writes to a temporary file, outside the repository, so that a run
+        # that fails cannot leave a part of a file in outfile.
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmpfile = os.path.join(tmpdir, "geocoded.csv")
+            args = ["geocode", "csv", "--in", infile, "--out", tmpfile]
+            for name, col in cols.items():
+                args += [f"--{name}", str(col)]
+            try:
+                done = subprocess.run(args + ["--appendAll"])
+            except OSError as e:
+                # Found, but it cannot be started (e.g. built for another system): go on as if it was not installed.
+                why = f"geocode could not be started ({type(e).__name__})"
+            else:
+                if done.returncode != 0:
+                    print(f"::warning::Geocoding {infile} failed (geocode exited with code {done.returncode}), keeping existing {outfile}.")
+                elif not os.path.isfile(tmpfile):
+                    print(f"::warning::Geocoding {infile} failed (geocode wrote no file), keeping existing {outfile}.")
+                else:
+                    with open(tmpfile, "rb") as f:
+                        store_geocoded(infile, outfile, source, f.read())
+                return
 
     if not GEOCODECSV_URL:
         print(f"{why} and GEOCODECSV_URL not set, skipping.")
         return
-
-    with open(infile, "rb") as f:
-        body = f.read()
 
     # The messages below must not contain the URL: it is a secret.
     print(f"{why}, geocoding {infile} with the REST service.")
@@ -358,7 +386,7 @@ def geocode_csv(infile, outfile, zipCol, addressCol, cityCol=None):
             r = requests.post(
                 GEOCODECSV_URL,
                 params={**cols, "appendAll": "true"},
-                data=body,
+                data=source,
                 headers={"Content-Type": "text/csv"},
                 timeout=(10, 60),
             )
@@ -379,19 +407,11 @@ def geocode_csv(infile, outfile, zipCol, addressCol, cityCol=None):
         print(f"::warning::Geocoding {infile} failed (HTTP {r.status_code} {reason}), keeping existing {outfile}.")
         return
 
-    # A 200 must not replace good data unless it is the whole geocoded file: a proxy's
-    # page, the input sent back, or a part of the file would lose addresses downstream.
+    # A 200 can still be something else than the geocoded file, e.g. a proxy's page.
     if not r.headers.get("Content-Type", "").startswith("text/csv"):
-        problem = "it is not text/csv"
-    else:
-        problem = geocoded_csv_problem(body, r.content)
-    if problem:
-        print(f"::warning::Geocoding {infile} returned an unusable answer ({problem}), keeping existing {outfile}.")
+        print(f"::warning::Geocoding {infile} failed (the answer is not text/csv), keeping existing {outfile}.")
         return
-
-    with open(outfile, "wb") as f:
-        f.write(r.content)
-    print(f"Geocoded {max(len(r.content.splitlines()) - 1, 0)} rows into {outfile}.")
+    store_geocoded(infile, outfile, source, r.content)
 
 
 def geocode_addresses():
