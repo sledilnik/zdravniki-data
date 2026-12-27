@@ -26,6 +26,6 @@ It is generated from the list of ZZZS addresses in [addresses-zzzs.csv](addresse
 
 ```
 $ geocode csv --in addresses-zzzs.csv --out addresses.csv --zipCol 1 --addressCol 2 --appendAll
-...
-INF Geocoded CSV successRate=98.84% success=1362 total=1378 errors=16 time=696.918917ms ...
+INF Loading address data source="Register of addresses, GURS" from=embedded date=2026-12-26T06:26:12.000+01:00 age=30h35m38s
+INF Geocoded CSV successRate=98.84% success=1362 total=1378 errors=16 time=551.980917ms inputFile=addresses-zzzs.csv outputFile=addresses.csv
 ```
