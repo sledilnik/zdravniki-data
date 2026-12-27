@@ -367,6 +367,43 @@ def store_geocoded(infile, outfile, source, geocoded):
     print(f"Geocoded {max(len(geocoded.splitlines()) - 1, 0)} rows into {outfile}.")
 
 
+class GeocodeNotStarted(Exception):
+    """The local geocode tool is there but cannot be started."""
+
+
+def run_geocode_tool(infile, cols):
+    """Geocode infile with the local geocode tool. Return (the bytes of the
+    file it wrote, None), or (None, what went wrong) if there is no such file.
+    Raise GeocodeNotStarted if the tool cannot be started.
+
+    The tool writes into a temporary directory, outside the repository, so
+    that a run that fails cannot leave a part of a file in gurs/."""
+    try:
+        tmpdir = tempfile.mkdtemp()
+    except OSError as e:
+        return None, f"no temporary directory ({type(e).__name__})"
+    try:
+        tmpfile = os.path.join(tmpdir, "geocoded.csv")
+        args = ["geocode", "csv", "--in", infile, "--out", tmpfile]
+        for name, col in cols.items():
+            args += [f"--{name}", str(col)]
+        try:
+            done = subprocess.run(args + ["--appendAll"])
+        except OSError as e:
+            # e.g. built for another system, or a script whose interpreter is missing
+            raise GeocodeNotStarted(type(e).__name__) from e
+        if done.returncode != 0:
+            return None, f"geocode exited with code {done.returncode}"
+        if not os.path.isfile(tmpfile):
+            return None, "geocode wrote no file"
+        with open(tmpfile, "rb") as f:
+            return f.read(), None
+    except OSError as e:
+        return None, f"the file geocode wrote cannot be read ({type(e).__name__})"
+    finally:
+        shutil.rmtree(tmpdir, ignore_errors=True)  # a directory left behind must not stop the update
+
+
 def geocode_csv(infile, outfile, zipCol, addressCol, cityCol=None):
     """Geocode infile into outfile: with the local geocode tool if installed,
     otherwise with the REST service at GEOCODECSV_URL. Either way outfile is
@@ -376,32 +413,26 @@ def geocode_csv(infile, outfile, zipCol, addressCol, cityCol=None):
     if cityCol is not None:
         cols["cityCol"] = cityCol
 
-    with open(infile, "rb") as f:
-        source = f.read()
+    try:
+        with open(infile, "rb") as f:
+            source = f.read()
+    except OSError as e:
+        print(f"::warning::Geocoding {infile} failed (it cannot be read: {type(e).__name__}), keeping existing {outfile}.")
+        return
 
     why = "geocode not found"
     if shutil.which("geocode"):
-        # The tool writes to a temporary file, outside the repository, so that a run
-        # that fails cannot leave a part of a file in outfile.
-        with tempfile.TemporaryDirectory() as tmpdir:
-            tmpfile = os.path.join(tmpdir, "geocoded.csv")
-            args = ["geocode", "csv", "--in", infile, "--out", tmpfile]
-            for name, col in cols.items():
-                args += [f"--{name}", str(col)]
-            try:
-                done = subprocess.run(args + ["--appendAll"])
-            except OSError as e:
-                # Found, but it cannot be started (e.g. built for another system): go on as if it was not installed.
-                why = f"geocode could not be started ({type(e).__name__})"
+        try:
+            geocoded, problem = run_geocode_tool(infile, cols)
+        except GeocodeNotStarted as e:
+            # Go on as if it was not installed.
+            why = f"geocode could not be started ({e})"
+        else:
+            if problem:
+                print(f"::warning::Geocoding {infile} failed ({problem}), keeping existing {outfile}.")
             else:
-                if done.returncode != 0:
-                    print(f"::warning::Geocoding {infile} failed (geocode exited with code {done.returncode}), keeping existing {outfile}.")
-                elif not os.path.isfile(tmpfile):
-                    print(f"::warning::Geocoding {infile} failed (geocode wrote no file), keeping existing {outfile}.")
-                else:
-                    with open(tmpfile, "rb") as f:
-                        store_geocoded(infile, outfile, source, f.read())
-                return
+                store_geocoded(infile, outfile, source, geocoded)
+            return
 
     if not GEOCODECSV_URL:
         print(f"{why} and GEOCODECSV_URL not set, skipping.")
