@@ -329,22 +329,27 @@ def geocode_csv(infile, outfile, zipCol, addressCol, cityCol=None):
     if cityCol is not None:
         cols["cityCol"] = cityCol
 
+    why = "geocode not found"
     if shutil.which("geocode"):
         args = ["geocode", "csv", "--in", infile, "--out", outfile]
         for name, col in cols.items():
             args += [f"--{name}", str(col)]
-        subprocess.run(args + ["--appendAll"])
-        return
+        try:
+            subprocess.run(args + ["--appendAll"])
+            return
+        except OSError as e:
+            # Found, but it cannot be started (e.g. built for another system): go on as if it was not installed.
+            why = f"geocode could not be started ({type(e).__name__})"
 
     if not GEOCODECSV_URL:
-        print("geocode not found and GEOCODECSV_URL not set, skipping.")
+        print(f"{why} and GEOCODECSV_URL not set, skipping.")
         return
 
     with open(infile, "rb") as f:
         body = f.read()
 
     # The messages below must not contain the URL: it is a secret.
-    print(f"geocode not found, geocoding {infile} with the REST service.")
+    print(f"{why}, geocoding {infile} with the REST service.")
     attempts = 3
     for attempt in range(1, attempts + 1):
         try:
