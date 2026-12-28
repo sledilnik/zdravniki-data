@@ -2,10 +2,10 @@
 <bpi xmlns="http://zzzs.si/b2b/bpi" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemalocation="http://zzzs.si/b2b/bpi bpi.xsd">
  <posiljka>
   <verzijaposiljke>
-   5102
+   5103
   </verzijaposiljke>
   <datumposiljke>
-   2026-12-27
+   2026-12-28
   </datumposiljke>
   <verzijasheme>
    1.0
@@ -482447,20 +482447,6 @@
   <veljado>
    2024-01-18
   </veljado>
-  <vzd>
-   <sifravzd>
-    406
-   </sifravzd>
-   <opisvzd>
-    Zobne bolezni in endodontija
-   </opisvzd>
-   <veljaod>
-    2023-12-27
-   </veljaod>
-   <veljado>
-    2023-12-27
-   </veljado>
-  </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
   <sifraivzizvajalca>
