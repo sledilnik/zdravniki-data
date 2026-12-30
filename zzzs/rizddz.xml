@@ -2,10 +2,10 @@
 <bpi xmlns="http://zzzs.si/b2b/bpi" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemalocation="http://zzzs.si/b2b/bpi bpi.xsd">
  <posiljka>
   <verzijaposiljke>
-   5104
+   5105
   </verzijaposiljke>
   <datumposiljke>
-   2026-12-29
+   2026-12-30
   </datumposiljke>
   <verzijasheme>
    1.0
@@ -241040,6 +241040,71 @@
    </opisvzd>
    <veljaod>
     2026-12-04
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   2734
+  </sifraivzizvajalca>
+  <sifralokacije>
+   0
+  </sifralokacije>
+  <zzzsstevilka>
+   9910236
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    2734
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    VIDA ČREŠNAR S.P.
+   </nazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    RADANA VAS 6 A
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    3214 ZREČE
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    6
+   </pravnistatussifra>
+   <pravnistatusopis>
+    SAMOSTOJNI PODJETNIK - BREZ AMBULANTE
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    1
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    OSNOVNO ZDRAVSTVO
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    144
+   </obcinasifra>
+   <obcinanaziv>
+    ZREČE
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   2026-12-23
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    706
+   </sifravzd>
+   <opisvzd>
+    Urejanje zdr.,iz.,kult., drugih soc.st.
+   </opisvzd>
+   <veljaod>
+    2026-12-23
    </veljaod>
   </vzd>
  </ivzizvajalec>
