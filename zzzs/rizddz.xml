@@ -2,10 +2,10 @@
 <bpi xmlns="http://zzzs.si/b2b/bpi" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemalocation="http://zzzs.si/b2b/bpi bpi.xsd">
  <posiljka>
   <verzijaposiljke>
-   5105
+   5106
   </verzijaposiljke>
   <datumposiljke>
-   2026-12-30
+   2026-12-31
   </datumposiljke>
   <verzijasheme>
    1.0
@@ -235241,10 +235241,10 @@
   </nazivinnaslov>
   <pravnistatus>
    <pravnistatussifra>
-    7
+    2
    </pravnistatussifra>
    <pravnistatusopis>
-    GOSPODARSKA DRUŽBA - BREZ AMBULANTE
+    GOSPODARSKA DRUŽBA / ZASEBNI ZAVOD
    </pravnistatusopis>
   </pravnistatus>
   <tipizvajalca>
@@ -241105,6 +241105,71 @@
    </opisvzd>
    <veljaod>
     2026-12-23
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   2735
+  </sifraivzizvajalca>
+  <sifralokacije>
+   0
+  </sifralokacije>
+  <zzzsstevilka>
+   8394484
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    2735
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    NOVA DENT D.O.O.
+   </nazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    LACKOVA CESTA 41
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    2000 MARIBOR
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    2
+   </pravnistatussifra>
+   <pravnistatusopis>
+    GOSPODARSKA DRUŽBA / ZASEBNI ZAVOD
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    1
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    OSNOVNO ZDRAVSTVO
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    70
+   </obcinasifra>
+   <obcinanaziv>
+    MARIBOR
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   2027-01-01
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    404
+   </sifravzd>
+   <opisvzd>
+    Splošno zobozdravstvo
+   </opisvzd>
+   <veljaod>
+    2027-01-01
    </veljaod>
   </vzd>
  </ivzizvajalec>
@@ -325899,151 +325964,6 @@
    <veljaod>
     1996-10-25
    </veljaod>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   20207
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   2954711
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    20207
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    ZDRAVNIK SPLOŠNE MEDICINE - COLARIĆ MARJAN
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    BISTRIŠKA CESTA 62
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    2319 POLJČANE
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    200
-   </obcinasifra>
-   <obcinanaziv>
-    POLJČANE
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   1998-01-07
-  </veljaod>
-  <veljado>
-   2023-12-30
-  </veljado>
-  <vzd>
-   <sifravzd>
-    302
-   </sifravzd>
-   <opisvzd>
-    Splošna in družinska medicina
-   </opisvzd>
-   <veljaod>
-    1998-01-07
-   </veljaod>
-   <veljado>
-    2023-12-30
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   20207
-  </sifraivzizvajalca>
-  <sifralokacije>
-   1
-  </sifralokacije>
-  <zzzsstevilka>
-   4020802
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    20207
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    ZDRAVNIK SPLOŠNE MEDICINE - COLARIĆ MARJAN
-   </nazivorganizacijskeenote>
-   <dodatninazivorganizacijskeenote>
-    DOM DR. JOŽETA POTRČA MARJAN COLARIĆ DR. MED
-   </dodatninazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    POTRČEVA ULICA 1
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    2319 POLJČANE
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    200
-   </obcinasifra>
-   <obcinanaziv>
-    POLJČANE
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2005-01-01
-  </veljaod>
-  <veljado>
-   2023-12-30
-  </veljado>
-  <vzd>
-   <sifravzd>
-    302
-   </sifravzd>
-   <opisvzd>
-    Splošna in družinska medicina
-   </opisvzd>
-   <veljaod>
-    2005-01-01
-   </veljaod>
-   <veljado>
-    2023-12-30
-   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
