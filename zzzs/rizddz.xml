@@ -2,10 +2,10 @@
 <bpi xmlns="http://zzzs.si/b2b/bpi" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemalocation="http://zzzs.si/b2b/bpi bpi.xsd">
  <posiljka>
   <verzijaposiljke>
-   5106
+   5107
   </verzijaposiljke>
   <datumposiljke>
-   2026-12-31
+   2027-01-01
   </datumposiljke>
   <verzijasheme>
    1.0
@@ -22654,77 +22654,6 @@
  </ivzizvajalec>
  <ivzizvajalec>
   <sifraivzizvajalca>
-   188
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   7956636
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    188
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    NATAŠA DAVID ŠLAJKOVEC, ZASEBNI ZOBOZDRAVNIK
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    ŠMARJETA 66
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    8220 ŠMARJEŠKE TOPLICE
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    206
-   </obcinasifra>
-   <obcinanaziv>
-    ŠMARJEŠKE TOPLICE
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2020-01-01
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    404
-   </sifravzd>
-   <opisvzd>
-    Splošno zobozdravstvo
-   </opisvzd>
-   <veljaod>
-    2020-01-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
    189
   </sifraivzizvajalca>
   <sifralokacije>
@@ -23225,77 +23154,6 @@
    <veljaod>
     2019-05-20
    </veljaod>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   195
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   8016542
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    195
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    PETRINA KRAJNC REPA - ZASEBNA ZOBNA ORDINACIJA
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    KORENSKA CESTA 31
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    2241 SPODNJI DUPLEK
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    26
-   </obcinasifra>
-   <obcinanaziv>
-    DUPLEK
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2020-03-12
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    404
-   </sifravzd>
-   <opisvzd>
-    Splošno zobozdravstvo
-   </opisvzd>
-   <veljaod>
-    2020-03-12
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -25672,77 +25530,6 @@
    <veljaod>
     2020-05-06
    </veljaod>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   221
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   8113236
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    221
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    MARIJA UJEVIĆ ŠALKOVIĆ - ZOBOZDRAVSTVENA DEJAVNOST
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    RACOVNIK 29
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    4228 ŽELEZNIKI
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    146
-   </obcinasifra>
-   <obcinanaziv>
-    ŽELEZNIKI
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2020-08-10
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    404
-   </sifravzd>
-   <opisvzd>
-    Splošno zobozdravstvo
-   </opisvzd>
-   <veljaod>
-    2020-08-10
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -40618,20 +40405,6 @@
   <veljaod>
    1984-01-01
   </veljaod>
-  <vzd>
-   <sifravzd>
-    404
-   </sifravzd>
-   <opisvzd>
-    Splošno zobozdravstvo
-   </opisvzd>
-   <veljaod>
-    1997-02-15
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
-  </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
   <sifraivzizvajalca>
@@ -52035,151 +51808,6 @@
    <veljaod>
     2021-01-04
    </veljaod>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   423
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   8480222
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    423
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    DANIJELA VASIĆ S.P.
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    KOLOMBAN 44 R
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    6280 ANKARAN - ANCARANO
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    5
-   </pravnistatussifra>
-   <pravnistatusopis>
-    SAMOSTOJNI PODJETNIK
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    2
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    SPECIALISTIČNA AMBULANTA
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    50
-   </obcinasifra>
-   <obcinanaziv>
-    KOPER
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2022-01-12
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    706
-   </sifravzd>
-   <opisvzd>
-    Urejanje zdr.,iz.,kult., drugih soc.st.
-   </opisvzd>
-   <veljaod>
-    2022-01-12
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   423
-  </sifraivzizvajalca>
-  <sifralokacije>
-   1
-  </sifralokacije>
-  <zzzsstevilka>
-   8597290
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    423
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    MEDICINSKO SVETOVANJE, RAZISKOVALNA IN  IZOBRAŽEVALNA DEJAVN
-   </nazivorganizacijskeenote>
-   <dodatninazivorganizacijskeenote>
-    LOKACIJA VILHARJEV PODHOD
-   </dodatninazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    VILHARJEV PODHOD 1
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    1000 LJUBLJANA
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    5
-   </pravnistatussifra>
-   <pravnistatusopis>
-    SAMOSTOJNI PODJETNIK
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    2
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    SPECIALISTIČNA AMBULANTA
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    61
-   </obcinasifra>
-   <obcinanaziv>
-    LJUBLJANA
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2022-01-26
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    209
-   </sifravzd>
-   <opisvzd>
-    Interna medicina v spec. ZunajBolDej
-   </opisvzd>
-   <veljaod>
-    2022-01-26
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -67123,151 +66751,6 @@
    <veljaod>
     2022-04-01
    </veljaod>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   583
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   4550154
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    583
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    BOŠTJAN BITEŽNIK S.P.
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    UL JOSIPINE TURNOGRAJSKE 7
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    4205 PREDDVOR
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    5
-   </pravnistatussifra>
-   <pravnistatusopis>
-    SAMOSTOJNI PODJETNIK
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    20
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSTALI, KI OPRAVLJAJO ZDR. DEJ.
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    95
-   </obcinasifra>
-   <obcinanaziv>
-    PREDDVOR
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2022-03-01
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    706
-   </sifravzd>
-   <opisvzd>
-    Urejanje zdr.,iz.,kult., drugih soc.st.
-   </opisvzd>
-   <veljaod>
-    2022-03-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   583
-  </sifraivzizvajalca>
-  <sifralokacije>
-   1
-  </sifralokacije>
-  <zzzsstevilka>
-   8998718
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    583
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    TRŽENJE IN SVETOVANJE BOŠTJAN BITEŽNIK S.P.
-   </nazivorganizacijskeenote>
-   <dodatninazivorganizacijskeenote>
-    FIZIOTERAPIJA IN REHABILITACIJA GALA
-   </dodatninazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    BARJANSKA CESTA 62
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    1000 LJUBLJANA
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    5
-   </pravnistatussifra>
-   <pravnistatusopis>
-    SAMOSTOJNI PODJETNIK
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    20
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSTALI, KI OPRAVLJAJO ZDR. DEJ.
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    61
-   </obcinasifra>
-   <obcinanaziv>
-    LJUBLJANA
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2022-03-01
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    507
-   </sifravzd>
-   <opisvzd>
-    Fizioterapija
-   </opisvzd>
-   <veljaod>
-    2022-03-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -88644,6 +88127,74 @@
  </ivzizvajalec>
  <ivzizvajalec>
   <sifraivzizvajalca>
+   855
+  </sifraivzizvajalca>
+  <sifralokacije>
+   1
+  </sifralokacije>
+  <zzzsstevilka>
+   10113481
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    855
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    SMART SMILE, ZOBOZDRAVSTVENE STORITVE, KRISTIAN BAJEC S.P.
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA KRMELJEVA
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    KRMELJEVA ULICA 3
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    1210 LJUBLJANA - ŠENTVID
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    6
+   </pravnistatussifra>
+   <pravnistatusopis>
+    SAMOSTOJNI PODJETNIK - BREZ AMBULANTE
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    1
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    OSNOVNO ZDRAVSTVO
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    61
+   </obcinasifra>
+   <obcinanaziv>
+    LJUBLJANA
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   1900-01-01
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    550
+   </sifravzd>
+   <opisvzd>
+    Ustna higiena
+   </opisvzd>
+   <veljaod>
+    2016-04-25
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
    856
   </sifraivzizvajalca>
   <sifralokacije>
@@ -89368,6 +88919,74 @@
  </ivzizvajalec>
  <ivzizvajalec>
   <sifraivzizvajalca>
+   867
+  </sifraivzizvajalca>
+  <sifralokacije>
+   1
+  </sifralokacije>
+  <zzzsstevilka>
+   10139980
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    867
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    ZOBOZDRAVSTVENE STORITVE IN SVETOVANJE, KRUNOSLAV PAVLOVIĆ S
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA SAVSKA
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    SAVSKA CESTA 3
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    1000 LJUBLJANA
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    6
+   </pravnistatussifra>
+   <pravnistatusopis>
+    SAMOSTOJNI PODJETNIK - BREZ AMBULANTE
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    1
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    OSNOVNO ZDRAVSTVO
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    61
+   </obcinasifra>
+   <obcinanaziv>
+    LJUBLJANA
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   1900-01-01
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    404
+   </sifravzd>
+   <opisvzd>
+    Splošno zobozdravstvo
+   </opisvzd>
+   <veljaod>
+    2015-02-07
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
    868
   </sifraivzizvajalca>
   <sifralokacije>
@@ -89428,6 +89047,74 @@
    </opisvzd>
    <veljaod>
     2015-01-29
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   868
+  </sifraivzizvajalca>
+  <sifralokacije>
+   2
+  </sifralokacije>
+  <zzzsstevilka>
+   10140010
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    868
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    THERAMOSAIC, CENTER TERAPIJ ZA OTROKE, D.O.O.
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA LJUBLJANSKA
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    LJUBLJANSKA CESTA 3 D
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    1241 KAMNIK
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    2
+   </pravnistatussifra>
+   <pravnistatusopis>
+    GOSPODARSKA DRUŽBA / ZASEBNI ZAVOD
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    1
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    OSNOVNO ZDRAVSTVO
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    43
+   </obcinasifra>
+   <obcinanaziv>
+    KAMNIK
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   2023-03-28
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    506
+   </sifravzd>
+   <opisvzd>
+    Delovna terapija
+   </opisvzd>
+   <veljaod>
+    2023-03-28
    </veljaod>
   </vzd>
  </ivzizvajalec>
@@ -95452,6 +95139,243 @@
  </ivzizvajalec>
  <ivzizvajalec>
   <sifraivzizvajalca>
+   942
+  </sifraivzizvajalca>
+  <sifralokacije>
+   2
+  </sifralokacije>
+  <zzzsstevilka>
+   10112728
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    942
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    ZOBOZDRAVSTVO BINTER, JURE BINTER S.P.
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA PLETERŠNIKOVA
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    PLETERŠNIKOVA ULICA 1
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    8250 BREŽICE
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    5
+   </pravnistatussifra>
+   <pravnistatusopis>
+    SAMOSTOJNI PODJETNIK
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    1
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    OSNOVNO ZDRAVSTVO
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    9
+   </obcinasifra>
+   <obcinanaziv>
+    BREŽICE
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   1900-01-01
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    403
+   </sifravzd>
+   <opisvzd>
+    Paradontologija
+   </opisvzd>
+   <veljaod>
+    2014-04-09
+   </veljaod>
+  </vzd>
+  <vzd>
+   <sifravzd>
+    404
+   </sifravzd>
+   <opisvzd>
+    Splošno zobozdravstvo
+   </opisvzd>
+   <veljaod>
+    2014-04-09
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   942
+  </sifraivzizvajalca>
+  <sifralokacije>
+   3
+  </sifralokacije>
+  <zzzsstevilka>
+   10112759
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    942
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    ZOBOZDRAVSTVO BINTER, JURE BINTER S.P.
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA KOPER
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    VOJKOVO NABREŽJE 27
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    6000 KOPER - CAPODISTRIA
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    5
+   </pravnistatussifra>
+   <pravnistatusopis>
+    SAMOSTOJNI PODJETNIK
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    1
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    OSNOVNO ZDRAVSTVO
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    50
+   </obcinasifra>
+   <obcinanaziv>
+    KOPER
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   2023-10-02
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    403
+   </sifravzd>
+   <opisvzd>
+    Paradontologija
+   </opisvzd>
+   <veljaod>
+    2023-10-02
+   </veljaod>
+  </vzd>
+  <vzd>
+   <sifravzd>
+    404
+   </sifravzd>
+   <opisvzd>
+    Splošno zobozdravstvo
+   </opisvzd>
+   <veljaod>
+    2023-10-02
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   942
+  </sifraivzizvajalca>
+  <sifralokacije>
+   4
+  </sifralokacije>
+  <zzzsstevilka>
+   10140467
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    942
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    ZOBOZDRAVSTVO BINTER, JURE BINTER S.P.
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA KOLEZIJSKA
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    KOLEZIJSKA ULICA 25 A
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    1000 LJUBLJANA
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    5
+   </pravnistatussifra>
+   <pravnistatusopis>
+    SAMOSTOJNI PODJETNIK
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    1
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    OSNOVNO ZDRAVSTVO
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    61
+   </obcinasifra>
+   <obcinanaziv>
+    LJUBLJANA
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   2023-10-02
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    403
+   </sifravzd>
+   <opisvzd>
+    Paradontologija
+   </opisvzd>
+   <veljaod>
+    2023-10-02
+   </veljaod>
+  </vzd>
+  <vzd>
+   <sifravzd>
+    404
+   </sifravzd>
+   <opisvzd>
+    Splošno zobozdravstvo
+   </opisvzd>
+   <veljaod>
+    2023-10-02
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
    944
   </sifraivzizvajalca>
   <sifralokacije>
@@ -96522,6 +96446,221 @@
    </opisvzd>
    <veljaod>
     2022-06-17
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   959
+  </sifraivzizvajalca>
+  <sifralokacije>
+   1
+  </sifralokacije>
+  <zzzsstevilka>
+   10113447
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    959
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    SPLOŠNA ZUNAJBOLNIŠNIČNA ZDRAVSTVENA DEJAVNOST, MOJCA KNEZ S
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA ZADOBROVŠKA
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    ZADOBROVŠKA CESTA 10
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    1000 LJUBLJANA
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    6
+   </pravnistatussifra>
+   <pravnistatusopis>
+    SAMOSTOJNI PODJETNIK - BREZ AMBULANTE
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    2
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    SPECIALISTIČNA AMBULANTA
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    61
+   </obcinasifra>
+   <obcinanaziv>
+    LJUBLJANA
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   1900-01-01
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    215
+   </sifravzd>
+   <opisvzd>
+    Maksilofacialna krg. v spec. ZunajBolDej
+   </opisvzd>
+   <veljaod>
+    2022-06-22
+   </veljaod>
+  </vzd>
+  <vzd>
+   <sifravzd>
+    404
+   </sifravzd>
+   <opisvzd>
+    Splošno zobozdravstvo
+   </opisvzd>
+   <veljaod>
+    2022-06-22
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   959
+  </sifraivzizvajalca>
+  <sifralokacije>
+   2
+  </sifralokacije>
+  <zzzsstevilka>
+   10140973
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    959
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    SPLOŠNA ZUNAJBOLNIŠNIČNA ZDRAVSTVENA DEJAVNOST, MOJCA KNEZ S
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA TRG KOMANDANTA
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    TRG KOMANDANTA STANETA 8
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    1000 LJUBLJANA
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    6
+   </pravnistatussifra>
+   <pravnistatusopis>
+    SAMOSTOJNI PODJETNIK - BREZ AMBULANTE
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    2
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    SPECIALISTIČNA AMBULANTA
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    61
+   </obcinasifra>
+   <obcinanaziv>
+    LJUBLJANA
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   2025-08-29
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    215
+   </sifravzd>
+   <opisvzd>
+    Maksilofacialna krg. v spec. ZunajBolDej
+   </opisvzd>
+   <veljaod>
+    2025-08-29
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   959
+  </sifraivzizvajalca>
+  <sifralokacije>
+   3
+  </sifralokacije>
+  <zzzsstevilka>
+   10114209
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    959
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    SPLOŠNA ZUNAJBOLNIŠNIČNA ZDRAVSTVENA DEJAVNOST, MOJCA KNEZ S
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA GUBČEVA
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    GUBČEVA CESTA 41 A
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    8210 TREBNJE
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    6
+   </pravnistatussifra>
+   <pravnistatusopis>
+    SAMOSTOJNI PODJETNIK - BREZ AMBULANTE
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    2
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    SPECIALISTIČNA AMBULANTA
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    130
+   </obcinasifra>
+   <obcinanaziv>
+    TREBNJE
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   2022-06-22
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    215
+   </sifravzd>
+   <opisvzd>
+    Maksilofacialna krg. v spec. ZunajBolDej
+   </opisvzd>
+   <veljaod>
+    2022-06-22
    </veljaod>
   </vzd>
  </ivzizvajalec>
@@ -101888,6 +102027,74 @@
  </ivzizvajalec>
  <ivzizvajalec>
   <sifraivzizvajalca>
+   1010
+  </sifraivzizvajalca>
+  <sifralokacije>
+   1
+  </sifralokacije>
+  <zzzsstevilka>
+   10141277
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    1010
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    DEJAVNOSTI ZA ZDRAVJE, MANJA VIVOD S.P.
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA DERČEVA
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    DERČEVA ULICA 5
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    1000 LJUBLJANA
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    6
+   </pravnistatussifra>
+   <pravnistatusopis>
+    SAMOSTOJNI PODJETNIK - BREZ AMBULANTE
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    1
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    OSNOVNO ZDRAVSTVO
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    61
+   </obcinasifra>
+   <obcinanaziv>
+    LJUBLJANA
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   2022-10-20
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    302
+   </sifravzd>
+   <opisvzd>
+    Splošna in družinska medicina
+   </opisvzd>
+   <veljaod>
+    2022-10-20
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
    1013
   </sifraivzizvajalca>
   <sifralokacije>
@@ -102222,6 +102429,85 @@
    </opisvzd>
    <veljaod>
     2022-10-14
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   1015
+  </sifraivzizvajalca>
+  <sifralokacije>
+   1
+  </sifralokacije>
+  <zzzsstevilka>
+   10141306
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    1015
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    ZDRAVSTVENI ZAVOD VELIVIT, INTERNISTIČNA IN PSIHIATRIČNA OBR
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA IDRIJSKA
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    IDRIJSKA CESTA 13
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    1360 VRHNIKA
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    7
+   </pravnistatussifra>
+   <pravnistatusopis>
+    GOSPODARSKA DRUŽBA - BREZ AMBULANTE
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    2
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    SPECIALISTIČNA AMBULANTA
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    140
+   </obcinasifra>
+   <obcinanaziv>
+    VRHNIKA
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   1900-01-01
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    209
+   </sifravzd>
+   <opisvzd>
+    Interna medicina v spec. ZunajBolDej
+   </opisvzd>
+   <veljaod>
+    2022-10-28
+   </veljaod>
+  </vzd>
+  <vzd>
+   <sifravzd>
+    230
+   </sifravzd>
+   <opisvzd>
+    Psihiatrija v spec. ZunajBolDej
+   </opisvzd>
+   <veljaod>
+    2022-10-28
    </veljaod>
   </vzd>
  </ivzizvajalec>
@@ -102770,6 +103056,74 @@
    1022
   </sifraivzizvajalca>
   <sifralokacije>
+   1
+  </sifralokacije>
+  <zzzsstevilka>
+   10114564
+  </zzzsstevilka>
+  <organizacijskastruktura>
+   <sifraivzosnovni>
+    1022
+   </sifraivzosnovni>
+  </organizacijskastruktura>
+  <nazivinnaslov>
+   <nazivorganizacijskeenote>
+    ARTHRON, ZAVOD ZA SKLEPE, HRBTENICO IN POŠKODBE
+   </nazivorganizacijskeenote>
+   <dodatninazivorganizacijskeenote>
+    LOKACIJA BOHORIČEVA
+   </dodatninazivorganizacijskeenote>
+   <ulicaorganizacijskeenote>
+    BOHORIČEVA ULICA 5
+   </ulicaorganizacijskeenote>
+   <postaorganizacijskeenote>
+    1000 LJUBLJANA
+   </postaorganizacijskeenote>
+  </nazivinnaslov>
+  <pravnistatus>
+   <pravnistatussifra>
+    2
+   </pravnistatussifra>
+   <pravnistatusopis>
+    GOSPODARSKA DRUŽBA / ZASEBNI ZAVOD
+   </pravnistatusopis>
+  </pravnistatus>
+  <tipizvajalca>
+   <tipizvajalcasifra>
+    2
+   </tipizvajalcasifra>
+   <tipizvajalcaopis>
+    SPECIALISTIČNA AMBULANTA
+   </tipizvajalcaopis>
+  </tipizvajalca>
+  <obcina>
+   <obcinasifra>
+    61
+   </obcinasifra>
+   <obcinanaziv>
+    LJUBLJANA
+   </obcinanaziv>
+  </obcina>
+  <veljaod>
+   2021-11-03
+  </veljaod>
+  <vzd>
+   <sifravzd>
+    234
+   </sifravzd>
+   <opisvzd>
+    Splošna kirurgija v spec. ZunajBolDej
+   </opisvzd>
+   <veljaod>
+    2021-11-03
+   </veljaod>
+  </vzd>
+ </ivzizvajalec>
+ <ivzizvajalec>
+  <sifraivzizvajalca>
+   1022
+  </sifraivzizvajalca>
+  <sifralokacije>
    2
   </sifralokacije>
   <zzzsstevilka>
@@ -102975,80 +103329,6 @@
    <veljaod>
     2016-09-12
    </veljaod>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   1025
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   8779383
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    1025
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    NEJA JURJEC SMOLE - ZOBOZDRAVSTVENA DEJAVNOST - SPLOŠNO
-   </nazivorganizacijskeenote>
-   <dodatninazivorganizacijskeenote>
-    ZOBOZDRAVSTVO
-   </dodatninazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    CELJSKA CESTA 7
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    3250 ROGAŠKA SLATINA
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    106
-   </obcinasifra>
-   <obcinanaziv>
-    ROGAŠKA SLATINA
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2022-10-18
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    404
-   </sifravzd>
-   <opisvzd>
-    Splošno zobozdravstvo
-   </opisvzd>
-   <veljaod>
-    2022-10-18
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -256962,77 +257242,6 @@
  </ivzizvajalec>
  <ivzizvajalec>
   <sifraivzizvajalca>
-   4936
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   2895135
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    4936
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    SAVA TIRES D.O.O. KRANJ
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    ŠKOFJELOŠKA CESTA 6
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    4000 KRANJ
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    4
-   </pravnistatussifra>
-   <pravnistatusopis>
-    OSTALO
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    20
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSTALI, KI OPRAVLJAJO ZDR. DEJ.
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    52
-   </obcinasifra>
-   <obcinanaziv>
-    KRANJ
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   1997-08-22
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    546
-   </sifravzd>
-   <opisvzd>
-    Javno zdravje v drugih dejavnostih
-   </opisvzd>
-   <veljaod>
-    2002-01-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
    4950
   </sifraivzizvajalca>
   <sifralokacije>
@@ -298121,77 +298330,6 @@
  </ivzizvajalec>
  <ivzizvajalec>
   <sifraivzizvajalca>
-   12813
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   3593100
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    12813
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    ISMET MEDJEDOVIĆ - KIRURŠKA AMBULANTA
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    ZALOŠKA CESTA 159
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    1000 LJUBLJANA
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    61
-   </obcinasifra>
-   <obcinanaziv>
-    LJUBLJANA
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   1996-01-01
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    234
-   </sifravzd>
-   <opisvzd>
-    Splošna kirurgija v spec. ZunajBolDej
-   </opisvzd>
-   <veljaod>
-    1996-01-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
    12818
   </sifraivzizvajalca>
   <sifralokacije>
@@ -306662,77 +306800,6 @@
  </ivzizvajalec>
  <ivzizvajalec>
   <sifraivzizvajalca>
-   14561
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   3122404
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    14561
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    DOKTOR STOMATOLOGIJE - KATAVIĆ MIRNA
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    PARTIZANSKA POT 16
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    2380 SLOVENJ GRADEC
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    112
-   </obcinasifra>
-   <obcinanaziv>
-    SLOVENJ GRADEC
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   1994-06-01
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    404
-   </sifravzd>
-   <opisvzd>
-    Splošno zobozdravstvo
-   </opisvzd>
-   <veljaod>
-    1994-06-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
    14565
   </sifraivzizvajalca>
   <sifralokacije>
@@ -308458,20 +308525,6 @@
   <veljaod>
    2003-07-01
   </veljaod>
-  <vzd>
-   <sifravzd>
-    220
-   </sifravzd>
-   <opisvzd>
-    Oftalmologija v spec. ZunajBolDej
-   </opisvzd>
-   <veljaod>
-    2003-07-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
-  </vzd>
   <vzd>
    <sifravzd>
     706
@@ -316014,77 +316067,6 @@
  </ivzizvajalec>
  <ivzizvajalec>
   <sifraivzizvajalca>
-   17145
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   2940350
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    17145
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    ZASEBNA GINEKOLOŠKA ORDINACIJA , INGRID ŠEBÖK - SUKIČ
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    ULICA STANETA ROZMANA 16
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    9000 MURSKA SOBOTA
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    80
-   </obcinasifra>
-   <obcinanaziv>
-    MURSKA SOBOTA
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   1996-10-01
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    306
-   </sifravzd>
-   <opisvzd>
-    Ginekologija v splošni zunajBolDej
-   </opisvzd>
-   <veljaod>
-    1996-10-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
    17148
   </sifraivzizvajalca>
   <sifralokacije>
@@ -317665,77 +317647,6 @@
    </veljaod>
    <veljado>
     2025-04-30
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   17180
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   3226741
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    17180
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    SAVANOVIĆ BILJANA - ZOBOTEHNIČNI LABORATORIJ
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    SLOVENSKA ULICA 42
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    9000 MURSKA SOBOTA
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    80
-   </obcinasifra>
-   <obcinanaziv>
-    MURSKA SOBOTA
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   1999-09-15
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    714
-   </sifravzd>
-   <opisvzd>
-    Zobotehnika
-   </opisvzd>
-   <veljaod>
-    1999-09-15
-   </veljaod>
-   <veljado>
-    2023-12-31
    </veljado>
   </vzd>
  </ivzizvajalec>
@@ -322590,77 +322501,6 @@
    <veljaod>
     1994-05-01
    </veljaod>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   19426
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   3091181
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    19426
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    ZOBNOPROTETIČNI LABORATORIJ - VLADO PUSOVNIK
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    VALENTINIČEVA CESTA 6
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    3270 LAŠKO
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    57
-   </obcinasifra>
-   <obcinanaziv>
-    LAŠKO
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   1994-08-01
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    714
-   </sifravzd>
-   <opisvzd>
-    Zobotehnika
-   </opisvzd>
-   <veljaod>
-    1994-08-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -328040,77 +327880,6 @@
  </ivzizvajalec>
  <ivzizvajalec>
   <sifraivzizvajalca>
-   20251
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   3136538
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    20251
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    VIŠJA FIZIOTERAPEVTKA - KRAMBERGER DARJA
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    PESNICA PRI MARIBORU 42 C
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    2211 PESNICA PRI MARIBORU
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    89
-   </obcinasifra>
-   <obcinanaziv>
-    PESNICA
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   1997-11-01
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    507
-   </sifravzd>
-   <opisvzd>
-    Fizioterapija
-   </opisvzd>
-   <veljaod>
-    1997-11-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
    20252
   </sifraivzizvajalca>
   <sifralokacije>
@@ -328796,77 +328565,6 @@
  </ivzizvajalec>
  <ivzizvajalec>
   <sifraivzizvajalca>
-   20322
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   3168070
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    20322
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    DOKTOR STOMATOLOGIJE - SORŠAK KARIN
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    OBLAKOVA ULICA 4
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    2000 MARIBOR
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    70
-   </obcinasifra>
-   <obcinanaziv>
-    MARIBOR
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   1998-07-01
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    404
-   </sifravzd>
-   <opisvzd>
-    Splošno zobozdravstvo
-   </opisvzd>
-   <veljaod>
-    1998-07-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
    20327
   </sifraivzizvajalca>
   <sifralokacije>
@@ -329004,77 +328702,6 @@
    <veljaod>
     1998-11-01
    </veljaod>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   20332
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   3137607
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    20332
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    ZASEBNA FIZIOTERAPIJA MOJCA SMONKAR
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    ISTRSKA ULICA 60
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    2000 MARIBOR
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    70
-   </obcinasifra>
-   <obcinanaziv>
-    MARIBOR
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   1998-11-01
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    507
-   </sifravzd>
-   <opisvzd>
-    Fizioterapija
-   </opisvzd>
-   <veljaod>
-    1998-11-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -329400,77 +329027,6 @@
  </ivzizvajalec>
  <ivzizvajalec>
   <sifraivzizvajalca>
-   20340
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   3245797
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    20340
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    VIŠJA FIZIOTERAPEVTKA - ŠOBAK BISERKA
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    PESNICA PRI MARIBORU 42 C
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    2211 PESNICA PRI MARIBORU
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    89
-   </obcinasifra>
-   <obcinanaziv>
-    PESNICA
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   1999-07-01
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    507
-   </sifravzd>
-   <opisvzd>
-    Fizioterapija
-   </opisvzd>
-   <veljaod>
-    1999-07-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
    20344
   </sifraivzizvajalca>
   <sifralokacije>
@@ -329693,80 +329249,6 @@
    <veljaod>
     1999-07-01
    </veljaod>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   20357
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   3190121
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    20357
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    MILORAD BUDISAVLJEVIĆ, DR.MED. - INTERNISTIČNO-PULMOLOŠKA
-   </nazivorganizacijskeenote>
-   <dodatninazivorganizacijskeenote>
-    SPECIALISTIČNA ORDINACIJA
-   </dodatninazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    ŠPINDLERJEVA ULICA 1
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    2250 PTUJ
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    2
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    SPECIALISTIČNA AMBULANTA
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    96
-   </obcinasifra>
-   <obcinanaziv>
-    PTUJ
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   1999-07-01
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    229
-   </sifravzd>
-   <opisvzd>
-    Pnevmologija v spec. ZunajBolDej
-   </opisvzd>
-   <veljaod>
-    1999-07-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -330162,77 +329644,6 @@
    <veljaod>
     2000-07-01
    </veljaod>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   20377
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   3445652
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    20377
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    ZASEBNA FIZIOTERAPIJA TATJANA ŠOŠTARIČ
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    ULICA RUŠKE ČETE 14
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    2342 RUŠE
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    108
-   </obcinasifra>
-   <obcinanaziv>
-    RUŠE
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2000-07-01
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    507
-   </sifravzd>
-   <opisvzd>
-    Fizioterapija
-   </opisvzd>
-   <veljaod>
-    2000-07-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -342143,77 +341554,6 @@
    </veljaod>
    <veljado>
     2025-05-31
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   20621
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   4553883
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    20621
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    MATIJA BRVAR DR. DENT. MED.
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    TOMŠIČEVA ULICA 23
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    2000 MARIBOR
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    70
-   </obcinasifra>
-   <obcinanaziv>
-    MARIBOR
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2009-02-01
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    404
-   </sifravzd>
-   <opisvzd>
-    Splošno zobozdravstvo
-   </opisvzd>
-   <veljaod>
-    2009-02-01
-   </veljaod>
-   <veljado>
-    2023-12-31
    </veljado>
   </vzd>
  </ivzizvajalec>
@@ -379453,77 +378793,6 @@
  </ivzizvajalec>
  <ivzizvajalec>
   <sifraivzizvajalca>
-   25191
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   3187856
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    25191
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    ZOBNA AMBULANTA - GLINTIĆ NEBOJŠA
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    ULICA PRI VELIKIH VRATIH 18
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    6000 KOPER - CAPODISTRIA
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    50
-   </obcinasifra>
-   <obcinanaziv>
-    KOPER
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   1999-07-01
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    404
-   </sifravzd>
-   <opisvzd>
-    Splošno zobozdravstvo
-   </opisvzd>
-   <veljaod>
-    1999-07-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
    25194
   </sifraivzizvajalca>
   <sifralokacije>
@@ -391523,77 +390792,6 @@
  </ivzizvajalec>
  <ivzizvajalec>
   <sifraivzizvajalca>
-   27012
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   3112013
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    27012
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    BRANKO KOKOŠINEK
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    CESTA MARŠALA TITA 16
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    4270 JESENICE
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    41
-   </obcinasifra>
-   <obcinanaziv>
-    JESENICE
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   1993-12-01
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    404
-   </sifravzd>
-   <opisvzd>
-    Splošno zobozdravstvo
-   </opisvzd>
-   <veljaod>
-    1993-12-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
    27013
   </sifraivzizvajalca>
   <sifralokacije>
@@ -391660,80 +390858,6 @@
    </veljaod>
    <veljado>
     2025-03-26
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   27016
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   2978460
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    27016
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    ČELESNIK NINA
-   </nazivorganizacijskeenote>
-   <dodatninazivorganizacijskeenote>
-    STOMATOLOG
-   </dodatninazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    PREŠERNOVA 15
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    4260 BLED
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    3
-   </obcinasifra>
-   <obcinanaziv>
-    BLED
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   1998-04-01
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    404
-   </sifravzd>
-   <opisvzd>
-    Splošno zobozdravstvo
-   </opisvzd>
-   <veljaod>
-    1998-04-01
-   </veljaod>
-   <veljado>
-    2023-12-31
    </veljado>
   </vzd>
  </ivzizvajalec>
@@ -392169,80 +391293,6 @@
    <veljaod>
     1995-10-01
    </veljaod>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   27039
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   3110913
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    27039
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    ZASEBNA ZOBOZDRAVNIŠKA ORDINACIJA ZA ODRASLE ALOJZ RENČELJ,
-   </nazivorganizacijskeenote>
-   <dodatninazivorganizacijskeenote>
-    DR.DENT.MED
-   </dodatninazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    GOSPOSVETSKA ULICA 10 A
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    4000 KRANJ
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    52
-   </obcinasifra>
-   <obcinanaziv>
-    KRANJ
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   1996-10-01
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    404
-   </sifravzd>
-   <opisvzd>
-    Splošno zobozdravstvo
-   </opisvzd>
-   <veljaod>
-    1996-10-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -398978,77 +398028,6 @@
    <veljaod>
     2005-10-01
    </veljaod>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   27194
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   4122387
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    27194
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    LEKARNA BLED MARTA POLJANŠEK ZUPAN - V STEČAJU
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    LJUBLJANSKA CESTA 4
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    4260 BLED
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    5
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    LEKARNA
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    3
-   </obcinasifra>
-   <obcinanaziv>
-    BLED
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2005-11-25
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    743
-   </sifravzd>
-   <opisvzd>
-    Lekarniška dejavnost
-   </opisvzd>
-   <veljaod>
-    2005-11-25
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -416661,77 +415640,6 @@
  </ivzizvajalec>
  <ivzizvajalec>
   <sifraivzizvajalca>
-   31027
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   3122219
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    31027
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    ZASEBNA ZOBNA AMBULANTA - REPNIK NADA
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    MESTNI TRG 17
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    3210 SLOVENSKE KONJICE
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    114
-   </obcinasifra>
-   <obcinanaziv>
-    SLOVENSKE KONJICE
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   1996-10-01
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    404
-   </sifravzd>
-   <opisvzd>
-    Splošno zobozdravstvo
-   </opisvzd>
-   <veljaod>
-    1996-10-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
    31031
   </sifraivzizvajalca>
   <sifralokacije>
@@ -422518,77 +421426,6 @@
    <veljaod>
     2005-10-01
    </veljaod>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   31205
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   4108507
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    31205
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    SONJA ĐUKEZ DR.DENT.MED.
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    TRG SVOBODE 14
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    8290 SEVNICA
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    3
-   </pravnistatussifra>
-   <pravnistatusopis>
-    ZASEBNI ZDRAVSTVENI DELAVEC
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    110
-   </obcinasifra>
-   <obcinanaziv>
-    SEVNICA
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2005-10-01
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    404
-   </sifravzd>
-   <opisvzd>
-    Splošno zobozdravstvo
-   </opisvzd>
-   <veljaod>
-    2005-10-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -432152,165 +430989,6 @@
  </ivzizvajalec>
  <ivzizvajalec>
   <sifraivzizvajalca>
-   31330
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   6381804
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    31330
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    MEDICINA BOŽIČEK D.O.O.
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    BISTRICA OB SOTLI 61
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    3256 BISTRICA OB SOTLI
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    2
-   </pravnistatussifra>
-   <pravnistatusopis>
-    GOSPODARSKA DRUŽBA / ZASEBNI ZAVOD
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    149
-   </obcinasifra>
-   <obcinanaziv>
-    BISTRICA OB SOTLI
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2015-01-01
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    706
-   </sifravzd>
-   <opisvzd>
-    Urejanje zdr.,iz.,kult., drugih soc.st.
-   </opisvzd>
-   <veljaod>
-    2015-01-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   31330
-  </sifraivzizvajalca>
-  <sifralokacije>
-   1
-  </sifralokacije>
-  <zzzsstevilka>
-   6519518
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    31330
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    MEDICINA BOŽIČEK D.O.O.
-   </nazivorganizacijskeenote>
-   <dodatninazivorganizacijskeenote>
-    PE BISTRICA OB SOTLI
-   </dodatninazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    BISTRICA OB SOTLI 7 D
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    3256 BISTRICA OB SOTLI
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    2
-   </pravnistatussifra>
-   <pravnistatusopis>
-    GOSPODARSKA DRUŽBA / ZASEBNI ZAVOD
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    149
-   </obcinasifra>
-   <obcinanaziv>
-    BISTRICA OB SOTLI
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2015-01-01
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    302
-   </sifravzd>
-   <opisvzd>
-    Splošna in družinska medicina
-   </opisvzd>
-   <veljaod>
-    2015-01-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
-  </vzd>
-  <vzd>
-   <sifravzd>
-    346
-   </sifravzd>
-   <opisvzd>
-    Javno zdravje v splošni zunajBolDej
-   </opisvzd>
-   <veljaod>
-    2015-01-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
    31331
   </sifraivzizvajalca>
   <sifralokacije>
@@ -432456,77 +431134,6 @@
    </veljaod>
    <veljado>
     2025-11-03
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   31336
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   6658610
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    31336
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    VLADKA MALIGOJ MAČEK S.P.
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    NA VASI 11
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    3205 VITANJE
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    5
-   </pravnistatussifra>
-   <pravnistatusopis>
-    SAMOSTOJNI PODJETNIK
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    137
-   </obcinasifra>
-   <obcinanaziv>
-    VITANJE
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2015-07-01
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    714
-   </sifravzd>
-   <opisvzd>
-    Zobotehnika
-   </opisvzd>
-   <veljaod>
-    2015-07-01
-   </veljaod>
-   <veljado>
-    2023-12-31
    </veljado>
   </vzd>
  </ivzizvajalec>
@@ -442251,105 +440858,6 @@
    <veljaod>
     2014-01-01
    </veljaod>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   50506
-  </sifraivzizvajalca>
-  <sifralokacije>
-   9
-  </sifralokacije>
-  <zzzsstevilka>
-   6341414
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    50506
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    OE RAVNE NA KOROŠKEM
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    OB SUHI 5 B
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    2390 RAVNE NA KOROŠKEM
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    1
-   </pravnistatussifra>
-   <pravnistatusopis>
-    JAVNI ZAVOD
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    8
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    USTANOVA ZA JAVNO ZDRAVJE
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    103
-   </obcinasifra>
-   <obcinanaziv>
-    RAVNE NA KOROŠKEM
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2014-01-01
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    246
-   </sifravzd>
-   <opisvzd>
-    Javno zdravje v spec. ZunajBolDej
-   </opisvzd>
-   <veljaod>
-    2014-01-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
-  </vzd>
-  <vzd>
-   <sifravzd>
-    546
-   </sifravzd>
-   <opisvzd>
-    Javno zdravje v drugih dejavnostih
-   </opisvzd>
-   <veljaod>
-    2014-01-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
-  </vzd>
-  <vzd>
-   <sifravzd>
-    706
-   </sifravzd>
-   <opisvzd>
-    Urejanje zdr.,iz.,kult., drugih soc.st.
-   </opisvzd>
-   <veljaod>
-    2014-01-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -460201,148 +458709,6 @@
    <veljaod>
     2014-01-15
    </veljaod>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   55224
-  </sifraivzizvajalca>
-  <sifralokacije>
-   0
-  </sifralokacije>
-  <zzzsstevilka>
-   6294740
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    55224
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    IGOR MUŽEVIČ S.P.
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    DUNAJSKA CESTA 88
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    1000 LJUBLJANA
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    5
-   </pravnistatussifra>
-   <pravnistatusopis>
-    SAMOSTOJNI PODJETNIK
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    61
-   </obcinasifra>
-   <obcinanaziv>
-    LJUBLJANA
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2014-03-01
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    706
-   </sifravzd>
-   <opisvzd>
-    Urejanje zdr.,iz.,kult., drugih soc.st.
-   </opisvzd>
-   <veljaod>
-    2014-03-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   55224
-  </sifraivzizvajalca>
-  <sifralokacije>
-   1
-  </sifralokacije>
-  <zzzsstevilka>
-   6312840
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivzosnovni>
-    55224
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    LOKACIJA DSO KAMNIK
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    NEVELJSKA POT 26
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    1240 KAMNIK
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    5
-   </pravnistatussifra>
-   <pravnistatusopis>
-    SAMOSTOJNI PODJETNIK
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    43
-   </obcinasifra>
-   <obcinanaziv>
-    KAMNIK
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2014-04-01
-  </veljaod>
-  <veljado>
-   2023-12-31
-  </veljado>
-  <vzd>
-   <sifravzd>
-    302
-   </sifravzd>
-   <opisvzd>
-    Splošna in družinska medicina
-   </opisvzd>
-   <veljaod>
-    2014-04-01
-   </veljaod>
-   <veljado>
-    2023-12-31
-   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
