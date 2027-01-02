@@ -2,10 +2,10 @@
 <bpi xmlns="http://zzzs.si/b2b/bpi" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemalocation="http://zzzs.si/b2b/bpi bpi.xsd">
  <posiljka>
   <verzijaposiljke>
-   5107
+   5108
   </verzijaposiljke>
   <datumposiljke>
-   2027-01-01
+   2027-01-02
   </datumposiljke>
   <verzijasheme>
    1.0
@@ -474166,20 +474166,6 @@
   </veljaod>
   <vzd>
    <sifravzd>
-    211
-   </sifravzd>
-   <opisvzd>
-    Kardio. in vask.med. v spec. ZunajBolDej
-   </opisvzd>
-   <veljaod>
-    2001-01-03
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
-  </vzd>
-  <vzd>
-   <sifravzd>
     220
    </sifravzd>
    <opisvzd>
@@ -474188,34 +474174,6 @@
    <veljaod>
     1994-01-01
    </veljaod>
-  </vzd>
-  <vzd>
-   <sifravzd>
-    230
-   </sifravzd>
-   <opisvzd>
-    Psihiatrija v spec. ZunajBolDej
-   </opisvzd>
-   <veljaod>
-    1997-01-01
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
-  </vzd>
-  <vzd>
-   <sifravzd>
-    231
-   </sifravzd>
-   <opisvzd>
-    Radiologija v spec. ZunajBolDej
-   </opisvzd>
-   <veljaod>
-    1984-01-01
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
   </vzd>
   <vzd>
    <sifravzd>
@@ -474969,80 +474927,6 @@
    5030
   </sifraivzizvajalca>
   <sifralokacije>
-   13
-  </sifralokacije>
-  <zzzsstevilka>
-   5942722
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivznadrejeni>
-    5011
-   </sifraivznadrejeni>
-   <sifraivzosnovni>
-    5030
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    LOKACIJA AMBULANTA DSO ČRNUČE
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    CESTA CENETA ŠTUPARJA 141
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    1231 LJUBLJANA - ČRNUČE
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    1
-   </pravnistatussifra>
-   <pravnistatusopis>
-    JAVNI ZAVOD
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    61
-   </obcinasifra>
-   <obcinanaziv>
-    LJUBLJANA
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2012-12-01
-  </veljaod>
-  <veljado>
-   2024-01-01
-  </veljado>
-  <vzd>
-   <sifravzd>
-    302
-   </sifravzd>
-   <opisvzd>
-    Splošna in družinska medicina
-   </opisvzd>
-   <veljaod>
-    2012-12-01
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   5030
-  </sifraivzizvajalca>
-  <sifralokacije>
    14
   </sifralokacije>
   <zzzsstevilka>
@@ -475189,20 +475073,6 @@
   </vzd>
   <vzd>
    <sifravzd>
-    210
-   </sifravzd>
-   <opisvzd>
-    Internist.onkologija v spec. ZunajBolDej
-   </opisvzd>
-   <veljaod>
-    1998-01-01
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
-  </vzd>
-  <vzd>
-   <sifravzd>
     211
    </sifravzd>
    <opisvzd>
@@ -475225,20 +475095,6 @@
   </vzd>
   <vzd>
    <sifravzd>
-    221
-   </sifravzd>
-   <opisvzd>
-    Onkolog. z radioter. v spec.ZunajBolDej
-   </opisvzd>
-   <veljaod>
-    2005-01-01
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
-  </vzd>
-  <vzd>
-   <sifravzd>
     223
    </sifravzd>
    <opisvzd>
@@ -475247,20 +475103,6 @@
    <veljaod>
     1984-04-11
    </veljaod>
-  </vzd>
-  <vzd>
-   <sifravzd>
-    227
-   </sifravzd>
-   <opisvzd>
-    Pediatrija v spec. ZunajBolDej
-   </opisvzd>
-   <veljaod>
-    1999-08-01
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
   </vzd>
   <vzd>
    <sifravzd>
@@ -475928,97 +475770,6 @@
    5150
   </sifraivzizvajalca>
   <sifralokacije>
-   11
-  </sifralokacije>
-  <zzzsstevilka>
-   95420
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivznadrejeni>
-    5011
-   </sifraivznadrejeni>
-   <sifraivzosnovni>
-    5150
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    ZDRAVSTVENI DOM LJUBLJANA
-   </nazivorganizacijskeenote>
-   <dodatninazivorganizacijskeenote>
-    OBRATNA AMBULANTA RTV
-   </dodatninazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    ČUFARJEVA ULICA 2
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    1000 LJUBLJANA
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    1
-   </pravnistatussifra>
-   <pravnistatusopis>
-    JAVNI ZAVOD
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    61
-   </obcinasifra>
-   <obcinanaziv>
-    LJUBLJANA
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   1984-04-11
-  </veljaod>
-  <veljado>
-   2024-01-01
-  </veljado>
-  <vzd>
-   <sifravzd>
-    404
-   </sifravzd>
-   <opisvzd>
-    Splošno zobozdravstvo
-   </opisvzd>
-   <veljaod>
-    1992-01-01
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
-  </vzd>
-  <vzd>
-   <sifravzd>
-    714
-   </sifravzd>
-   <opisvzd>
-    Zobotehnika
-   </opisvzd>
-   <veljaod>
-    1998-10-01
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   5150
-  </sifraivzizvajalca>
-  <sifralokacije>
    12
   </sifralokacije>
   <zzzsstevilka>
@@ -476254,83 +476005,6 @@
    5150
   </sifraivzizvajalca>
   <sifralokacije>
-   17
-  </sifralokacije>
-  <zzzsstevilka>
-   3957080
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivznadrejeni>
-    5011
-   </sifraivznadrejeni>
-   <sifraivzosnovni>
-    5150
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    ZDRAVSTVENI DOM LJUBLJANA
-   </nazivorganizacijskeenote>
-   <dodatninazivorganizacijskeenote>
-    LOKACIJA NJEGOŠEVA
-   </dodatninazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    NJEGOŠEVA 4
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    1000 LJUBLJANA
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    1
-   </pravnistatussifra>
-   <pravnistatusopis>
-    JAVNI ZAVOD
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    61
-   </obcinasifra>
-   <obcinanaziv>
-    LJUBLJANA
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2004-10-01
-  </veljaod>
-  <veljado>
-   2024-01-01
-  </veljado>
-  <vzd>
-   <sifravzd>
-    302
-   </sifravzd>
-   <opisvzd>
-    Splošna in družinska medicina
-   </opisvzd>
-   <veljaod>
-    2004-10-01
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   5150
-  </sifraivzizvajalca>
-  <sifralokacije>
    18
   </sifralokacije>
   <zzzsstevilka>
@@ -476521,154 +476195,6 @@
    <veljaod>
     2009-02-01
    </veljaod>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   5150
-  </sifraivzizvajalca>
-  <sifralokacije>
-   20
-  </sifralokacije>
-  <zzzsstevilka>
-   7182942
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivznadrejeni>
-    5011
-   </sifraivznadrejeni>
-   <sifraivzosnovni>
-    5150
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    ZD LJUBLJANA - CENTER
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    METELKOVA ULICA 11
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    1000 LJUBLJANA
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    1
-   </pravnistatussifra>
-   <pravnistatusopis>
-    JAVNI ZAVOD
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    61
-   </obcinasifra>
-   <obcinanaziv>
-    LJUBLJANA
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2017-04-01
-  </veljaod>
-  <veljado>
-   2024-01-01
-  </veljado>
-  <vzd>
-   <sifravzd>
-    306
-   </sifravzd>
-   <opisvzd>
-    Ginekologija v splošni zunajBolDej
-   </opisvzd>
-   <veljaod>
-    2017-04-01
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   5150
-  </sifraivzizvajalca>
-  <sifralokacije>
-   21
-  </sifralokacije>
-  <zzzsstevilka>
-   7762454
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivznadrejeni>
-    5011
-   </sifraivznadrejeni>
-   <sifraivzosnovni>
-    5150
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    ZD LJUBLJANA - CENTER
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    METELKOVA ULICA 15
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    1000 LJUBLJANA
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    1
-   </pravnistatussifra>
-   <pravnistatusopis>
-    JAVNI ZAVOD
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    61
-   </obcinasifra>
-   <obcinanaziv>
-    LJUBLJANA
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2019-04-01
-  </veljaod>
-  <veljado>
-   2024-01-01
-  </veljado>
-  <vzd>
-   <sifravzd>
-    306
-   </sifravzd>
-   <opisvzd>
-    Ginekologija v splošni zunajBolDej
-   </opisvzd>
-   <veljaod>
-    2019-04-01
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -478333,20 +477859,6 @@
   </veljaod>
   <vzd>
    <sifravzd>
-    231
-   </sifravzd>
-   <opisvzd>
-    Radiologija v spec. ZunajBolDej
-   </opisvzd>
-   <veljaod>
-    1998-06-26
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
-  </vzd>
-  <vzd>
-   <sifravzd>
     249
    </sifravzd>
    <opisvzd>
@@ -478547,20 +478059,6 @@
   </veljaod>
   <vzd>
    <sifravzd>
-    211
-   </sifravzd>
-   <opisvzd>
-    Kardio. in vask.med. v spec. ZunajBolDej
-   </opisvzd>
-   <veljaod>
-    2000-03-01
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
-  </vzd>
-  <vzd>
-   <sifravzd>
     220
    </sifravzd>
    <opisvzd>
@@ -478591,20 +478089,6 @@
    <veljaod>
     1984-01-01
    </veljaod>
-  </vzd>
-  <vzd>
-   <sifravzd>
-    230
-   </sifravzd>
-   <opisvzd>
-    Psihiatrija v spec. ZunajBolDej
-   </opisvzd>
-   <veljaod>
-    1998-10-01
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
   </vzd>
   <vzd>
    <sifravzd>
@@ -478784,20 +478268,6 @@
   </vzd>
   <vzd>
    <sifravzd>
-    512
-   </sifravzd>
-   <opisvzd>
-    Psihologija
-   </opisvzd>
-   <veljaod>
-    2021-12-01
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
-  </vzd>
-  <vzd>
-   <sifravzd>
     544
    </sifravzd>
    <opisvzd>
@@ -478970,83 +478440,6 @@
    <veljaod>
     1984-02-15
    </veljaod>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   5470
-  </sifraivzizvajalca>
-  <sifralokacije>
-   4
-  </sifralokacije>
-  <zzzsstevilka>
-   2807628
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivznadrejeni>
-    5011
-   </sifraivznadrejeni>
-   <sifraivzosnovni>
-    5470
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    ZDRAVSTVENI DOM ŠIŠKA
-   </nazivorganizacijskeenote>
-   <dodatninazivorganizacijskeenote>
-    LOKACIJA VEROVŠKOVA
-   </dodatninazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    VEROVŠKOVA 57
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    1000 LJUBLJANA
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    1
-   </pravnistatussifra>
-   <pravnistatusopis>
-    JAVNI ZAVOD
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    61
-   </obcinasifra>
-   <obcinanaziv>
-    LJUBLJANA
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   1983-12-30
-  </veljaod>
-  <veljado>
-   2024-01-01
-  </veljado>
-  <vzd>
-   <sifravzd>
-    302
-   </sifravzd>
-   <opisvzd>
-    Splošna in družinska medicina
-   </opisvzd>
-   <veljaod>
-    1996-01-01
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -479249,20 +478642,6 @@
   </veljaod>
   <vzd>
    <sifravzd>
-    211
-   </sifravzd>
-   <opisvzd>
-    Kardio. in vask.med. v spec. ZunajBolDej
-   </opisvzd>
-   <veljaod>
-    2001-10-01
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
-  </vzd>
-  <vzd>
-   <sifravzd>
     220
    </sifravzd>
    <opisvzd>
@@ -479282,20 +478661,6 @@
    <veljaod>
     1984-01-01
    </veljaod>
-  </vzd>
-  <vzd>
-   <sifravzd>
-    230
-   </sifravzd>
-   <opisvzd>
-    Psihiatrija v spec. ZunajBolDej
-   </opisvzd>
-   <veljaod>
-    1997-01-01
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
   </vzd>
   <vzd>
    <sifravzd>
@@ -479596,34 +478961,6 @@
   </veljaod>
   <vzd>
    <sifravzd>
-    211
-   </sifravzd>
-   <opisvzd>
-    Kardio. in vask.med. v spec. ZunajBolDej
-   </opisvzd>
-   <veljaod>
-    2005-04-05
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
-  </vzd>
-  <vzd>
-   <sifravzd>
-    229
-   </sifravzd>
-   <opisvzd>
-    Pnevmologija v spec. ZunajBolDej
-   </opisvzd>
-   <veljaod>
-    2005-04-01
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
-  </vzd>
-  <vzd>
-   <sifravzd>
     249
    </sifravzd>
    <opisvzd>
@@ -479643,20 +478980,6 @@
    <veljaod>
     1984-01-01
    </veljaod>
-  </vzd>
-  <vzd>
-   <sifravzd>
-    306
-   </sifravzd>
-   <opisvzd>
-    Ginekologija v splošni zunajBolDej
-   </opisvzd>
-   <veljaod>
-    1984-01-01
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
   </vzd>
   <vzd>
    <sifravzd>
@@ -479838,433 +479161,6 @@
    <veljaod>
     1984-02-13
    </veljaod>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   5600
-  </sifraivzizvajalca>
-  <sifralokacije>
-   4
-  </sifralokacije>
-  <zzzsstevilka>
-   95650
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivznadrejeni>
-    5011
-   </sifraivznadrejeni>
-   <sifraivzosnovni>
-    5600
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    ZDRAVSTVENI DOM LJUBLJANA
-   </nazivorganizacijskeenote>
-   <dodatninazivorganizacijskeenote>
-    AMBULANTA DOBRAVA
-   </dodatninazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    ULICA VLADIMIRJA DOLNIČARJA 11
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    1356 DOBROVA
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    1
-   </pravnistatussifra>
-   <pravnistatusopis>
-    JAVNI ZAVOD
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    21
-   </obcinasifra>
-   <obcinanaziv>
-    DOBROVA-POLHOV GRADEC
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   1984-02-13
-  </veljaod>
-  <veljado>
-   2024-01-01
-  </veljado>
-  <vzd>
-   <sifravzd>
-    302
-   </sifravzd>
-   <opisvzd>
-    Splošna in družinska medicina
-   </opisvzd>
-   <veljaod>
-    1984-02-13
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   5600
-  </sifraivzizvajalca>
-  <sifralokacije>
-   5
-  </sifralokacije>
-  <zzzsstevilka>
-   95664
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivznadrejeni>
-    5011
-   </sifraivznadrejeni>
-   <sifraivzosnovni>
-    5600
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    ZDRAVSTVENI DOM LJUBLJANA
-   </nazivorganizacijskeenote>
-   <dodatninazivorganizacijskeenote>
-    AMBULANTA HORJUL
-   </dodatninazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    HORJUL 57
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    1354 HORJUL
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    1
-   </pravnistatussifra>
-   <pravnistatusopis>
-    JAVNI ZAVOD
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    162
-   </obcinasifra>
-   <obcinanaziv>
-    HORJUL
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   1984-01-01
-  </veljaod>
-  <veljado>
-   2024-01-01
-  </veljado>
-  <vzd>
-   <sifravzd>
-    510
-   </sifravzd>
-   <opisvzd>
-    Patronažno varstvo
-   </opisvzd>
-   <veljaod>
-    1984-01-01
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   5600
-  </sifraivzizvajalca>
-  <sifralokacije>
-   6
-  </sifralokacije>
-  <zzzsstevilka>
-   95710
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivznadrejeni>
-    5011
-   </sifraivznadrejeni>
-   <sifraivzosnovni>
-    5600
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    ZDRAVSTVENI DOM LJUBLJANA
-   </nazivorganizacijskeenote>
-   <dodatninazivorganizacijskeenote>
-    ENOTA VELIKE LAŠČE
-   </dodatninazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    JAVORŠKOVA ULICA 9
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    1315 VELIKE LAŠČE
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    1
-   </pravnistatussifra>
-   <pravnistatusopis>
-    JAVNI ZAVOD
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    134
-   </obcinasifra>
-   <obcinanaziv>
-    VELIKE LAŠČE
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   1984-02-13
-  </veljaod>
-  <veljado>
-   2024-01-01
-  </veljado>
-  <vzd>
-   <sifravzd>
-    302
-   </sifravzd>
-   <opisvzd>
-    Splošna in družinska medicina
-   </opisvzd>
-   <veljaod>
-    1984-02-13
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
-  </vzd>
-  <vzd>
-   <sifravzd>
-    327
-   </sifravzd>
-   <opisvzd>
-    Pediatrija v splošni zunajBolDej
-   </opisvzd>
-   <veljaod>
-    1984-02-13
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
-  </vzd>
-  <vzd>
-   <sifravzd>
-    505
-   </sifravzd>
-   <opisvzd>
-    Medicinska biokemija
-   </opisvzd>
-   <veljaod>
-    1998-10-01
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
-  </vzd>
-  <vzd>
-   <sifravzd>
-    510
-   </sifravzd>
-   <opisvzd>
-    Patronažno varstvo
-   </opisvzd>
-   <veljaod>
-    1984-02-13
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   5600
-  </sifraivzizvajalca>
-  <sifralokacije>
-   7
-  </sifralokacije>
-  <zzzsstevilka>
-   95724
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivznadrejeni>
-    5011
-   </sifraivznadrejeni>
-   <sifraivzosnovni>
-    5600
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    ZDRAVSTVENI DOM LJUBLJANA
-   </nazivorganizacijskeenote>
-   <dodatninazivorganizacijskeenote>
-    AMBULANTA VNANJE GORICE
-   </dodatninazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    NOVA POT 5
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    1351 BREZOVICA PRI LJUBLJANI
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    1
-   </pravnistatussifra>
-   <pravnistatusopis>
-    JAVNI ZAVOD
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    8
-   </obcinasifra>
-   <obcinanaziv>
-    BREZOVICA
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   1984-02-13
-  </veljaod>
-  <veljado>
-   2024-01-01
-  </veljado>
-  <vzd>
-   <sifravzd>
-    302
-   </sifravzd>
-   <opisvzd>
-    Splošna in družinska medicina
-   </opisvzd>
-   <veljaod>
-    1984-02-13
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   5600
-  </sifraivzizvajalca>
-  <sifralokacije>
-   8
-  </sifralokacije>
-  <zzzsstevilka>
-   95681
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivznadrejeni>
-    5011
-   </sifraivznadrejeni>
-   <sifraivzosnovni>
-    5600
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    ZDRAVSTVENI DOM LJUBLJANA
-   </nazivorganizacijskeenote>
-   <dodatninazivorganizacijskeenote>
-    AMBULANTA PODPEČ
-   </dodatninazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    JEZERO 1
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    1352 PRESERJE
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    1
-   </pravnistatussifra>
-   <pravnistatusopis>
-    JAVNI ZAVOD
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    8
-   </obcinasifra>
-   <obcinanaziv>
-    BREZOVICA
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   1984-01-01
-  </veljaod>
-  <veljado>
-   2024-01-01
-  </veljado>
-  <vzd>
-   <sifravzd>
-    510
-   </sifravzd>
-   <opisvzd>
-    Patronažno varstvo
-   </opisvzd>
-   <veljaod>
-    1984-01-01
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -480482,111 +479378,6 @@
    5600
   </sifraivzizvajalca>
   <sifralokacije>
-   14
-  </sifralokacije>
-  <zzzsstevilka>
-   4170954
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivznadrejeni>
-    5011
-   </sifraivznadrejeni>
-   <sifraivzosnovni>
-    5600
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    ZDRAVSTVENI DOM LJUBLJANA
-   </nazivorganizacijskeenote>
-   <dodatninazivorganizacijskeenote>
-    AMBULANTA POLHOV GRADEC
-   </dodatninazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    POLHOV GRADEC 13
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    1355 POLHOV GRADEC
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    1
-   </pravnistatussifra>
-   <pravnistatusopis>
-    JAVNI ZAVOD
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    21
-   </obcinasifra>
-   <obcinanaziv>
-    DOBROVA-POLHOV GRADEC
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2006-05-01
-  </veljaod>
-  <veljado>
-   2024-01-01
-  </veljado>
-  <vzd>
-   <sifravzd>
-    302
-   </sifravzd>
-   <opisvzd>
-    Splošna in družinska medicina
-   </opisvzd>
-   <veljaod>
-    2006-05-01
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
-  </vzd>
-  <vzd>
-   <sifravzd>
-    404
-   </sifravzd>
-   <opisvzd>
-    Splošno zobozdravstvo
-   </opisvzd>
-   <veljaod>
-    2006-05-01
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
-  </vzd>
-  <vzd>
-   <sifravzd>
-    510
-   </sifravzd>
-   <opisvzd>
-    Patronažno varstvo
-   </opisvzd>
-   <veljaod>
-    2006-05-01
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   5600
-  </sifraivzizvajalca>
-  <sifralokacije>
    16
   </sifralokacije>
   <zzzsstevilka>
@@ -480651,157 +479442,6 @@
    <veljaod>
     2009-04-01
    </veljaod>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   5600
-  </sifraivzizvajalca>
-  <sifralokacije>
-   17
-  </sifralokacije>
-  <zzzsstevilka>
-   4662773
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivznadrejeni>
-    5011
-   </sifraivznadrejeni>
-   <sifraivzosnovni>
-    5600
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    ZD LJUBLJANA VIČ-RUDNIK
-   </nazivorganizacijskeenote>
-   <dodatninazivorganizacijskeenote>
-    OBRATNA AMBULANTA
-   </dodatninazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    DEVINSKEGA ULICA 1
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    1000 LJUBLJANA
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    1
-   </pravnistatussifra>
-   <pravnistatusopis>
-    JAVNI ZAVOD
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    61
-   </obcinasifra>
-   <obcinanaziv>
-    LJUBLJANA
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2009-10-01
-  </veljaod>
-  <veljado>
-   2024-01-01
-  </veljado>
-  <vzd>
-   <sifravzd>
-    302
-   </sifravzd>
-   <opisvzd>
-    Splošna in družinska medicina
-   </opisvzd>
-   <veljaod>
-    2009-10-01
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   5600
-  </sifraivzizvajalca>
-  <sifralokacije>
-   18
-  </sifralokacije>
-  <zzzsstevilka>
-   6920974
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivznadrejeni>
-    5011
-   </sifraivznadrejeni>
-   <sifraivzosnovni>
-    5600
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    ZD LJUBLJANA - VIČ - RUDNIK LOKACIJA ŠKOFLJICA
-   </nazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    OB POTOKU 11
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    1291 ŠKOFLJICA
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    1
-   </pravnistatussifra>
-   <pravnistatusopis>
-    JAVNI ZAVOD
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    123
-   </obcinasifra>
-   <obcinanaziv>
-    ŠKOFLJICA
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2016-05-01
-  </veljaod>
-  <veljado>
-   2024-01-01
-  </veljado>
-  <vzd>
-   <sifravzd>
-    302
-   </sifravzd>
-   <opisvzd>
-    Splošna in družinska medicina
-   </opisvzd>
-   <veljaod>
-    2016-05-01
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
@@ -481043,83 +479683,6 @@
    <veljaod>
     2003-01-01
    </veljaod>
-  </vzd>
- </ivzizvajalec>
- <ivzizvajalec>
-  <sifraivzizvajalca>
-   50500
-  </sifraivzizvajalca>
-  <sifralokacije>
-   1
-  </sifralokacije>
-  <zzzsstevilka>
-   4130806
-  </zzzsstevilka>
-  <organizacijskastruktura>
-   <sifraivznadrejeni>
-    5011
-   </sifraivznadrejeni>
-   <sifraivzosnovni>
-    50500
-   </sifraivzosnovni>
-  </organizacijskastruktura>
-  <nazivinnaslov>
-   <nazivorganizacijskeenote>
-    ZD LJUBLJANA
-   </nazivorganizacijskeenote>
-   <dodatninazivorganizacijskeenote>
-    SNMP-LJUBLJANA-šENTVID
-   </dodatninazivorganizacijskeenote>
-   <ulicaorganizacijskeenote>
-    OB ZDRAVSTVENEM DOMU 1
-   </ulicaorganizacijskeenote>
-   <postaorganizacijskeenote>
-    1210 LJUBLJANA - ŠENTVID
-   </postaorganizacijskeenote>
-  </nazivinnaslov>
-  <pravnistatus>
-   <pravnistatussifra>
-    1
-   </pravnistatussifra>
-   <pravnistatusopis>
-    JAVNI ZAVOD
-   </pravnistatusopis>
-  </pravnistatus>
-  <tipizvajalca>
-   <tipizvajalcasifra>
-    1
-   </tipizvajalcasifra>
-   <tipizvajalcaopis>
-    OSNOVNO ZDRAVSTVO
-   </tipizvajalcaopis>
-  </tipizvajalca>
-  <obcina>
-   <obcinasifra>
-    61
-   </obcinasifra>
-   <obcinanaziv>
-    LJUBLJANA
-   </obcinanaziv>
-  </obcina>
-  <veljaod>
-   2005-11-07
-  </veljaod>
-  <veljado>
-   2024-01-01
-  </veljado>
-  <vzd>
-   <sifravzd>
-    338
-   </sifravzd>
-   <opisvzd>
-    Urgentna medicina v splošni zunajBolDej
-   </opisvzd>
-   <veljaod>
-    2005-11-07
-   </veljaod>
-   <veljado>
-    2024-01-01
-   </veljado>
   </vzd>
  </ivzizvajalec>
  <ivzizvajalec>
